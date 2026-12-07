@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bem-Vista Óptica · Prove armações e teste sua visão</title>
+<meta name="description" content="Monte seu look no provador de armações, brinque com o teste de visão e agende um exame de verdade. Óptica de bairro com cara de hoje.">
+<meta name="theme-color" content="#f2efe6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#provador">Pular para o provador</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Bem-Vista Óptica, início">
+    <svg viewBox="0 0 48 24" aria-hidden="true"><circle cx="13" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="35" cy="12" r="9.5" fill="#d9ff3f" stroke="currentColor" stroke-width="2.4"/><path d="M22.5 11c1-1.4 2.9-1.4 3 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span>Bem-Vista<small>óptica</small></span>
+  </a>
+  <nav class="pill" aria-label="Seções">
+    <a href="#teste" data-sec="teste">Teste de visão</a>
+    <a href="#provador" data-sec="provador">Provador</a>
+    <a href="#lentes" data-sec="lentes">Lentes</a>
+    <a href="#atendimento" data-sec="atendimento">Atendimento</a>
+    <a href="#recados" data-sec="recados">Recados</a>
+  </nav>
+  <div class="top-r">
+    <a class="btn btn-lime btn-sm" href="#loja">Agendar exame</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+  </div>
+  <i class="bar" id="bar"></i>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#inicio">Início</a>
+    <a href="#teste">Teste de visão</a>
+    <a href="#provador">Provador de armações</a>
+    <a href="#lentes">Lentes</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#recados">Recados</a>
+    <a href="#loja">Agendar exame</a>
+  </nav>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="optos" aria-hidden="true"><b>E</b><b>Ǝ</b><b>Ш</b><b>Ǝ</b><b>E</b><b>Ш</b></div>
+  <div class="hero-in">
+    <p class="eyebrow"><span class="dot"></span> Óptica de bairro · exame na hora</p>
+    <div class="focus" id="focus">
+      <h1 class="f-sharp" id="fSharp">O mundo em foco.<br><em>E você bem-vista.</em></h1>
+      <div class="f-blur" id="fBlur" aria-hidden="true">O mundo em foco.<br><em>E você bem-vista.</em></div>
+      <svg class="lens-ring" id="lensRing" aria-hidden="true" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="none" stroke="#2a3bff" stroke-width="5"/><circle cx="100" cy="100" r="88" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><path d="M40 70a62 62 0 0 1 36-32" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-opacity=".8"/></svg>
+    </div>
+    <p class="hero-sub">Armações escolhidas a dedo, lentes explicadas sem juridiquês e um provador que cabe no seu celular. Experimente tudo antes de sair de casa.</p>
+    <div class="hero-cta">
+      <a class="btn btn-ink" href="#provador">Provar armações</a>
+      <a class="btn btn-line" href="#teste">Fazer o teste de visão</a>
+    </div>
+    <p class="hint" id="hint">Passe o mouse ou o dedo no título: a lente deixa tudo nítido.</p>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="tk-track"><span>Exame de vista na hora</span><span>Lentes simples prontas em 1 hora</span><span>Ajuste grátis pra sempre</span><span>Troca em 30 dias</span><span>Parcelamento sem juros</span><span>Exame de vista na hora</span><span>Lentes simples prontas em 1 hora</span><span>Ajuste grátis pra sempre</span><span>Troca em 30 dias</span><span>Parcelamento sem juros</span></div></div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto" aria-label="Nosso jeito">
+  <div class="man-stick">
+    <p class="man-tag">Nosso jeito</p>
+    <p class="man-text" id="manText">Óculos não são só uma receita: são a primeira coisa que as pessoas veem em você. Por isso a gente mede com cuidado, conversa com calma e deixa você errar de armação antes de acertar. Aqui ninguém empurra lente cara. Aqui enxergar bem vem junto com se sentir bem.</p>
+    <div class="man-note"><span class="bar-mini"></span> role devagar e acompanhe o foco</div>
+  </div>
+</section>
+
+<!-- TESTE DE VISAO -->
+<section class="teste" id="teste">
+  <div class="teste-grid">
+    <div class="teste-copy">
+      <p class="kicker">Brincadeira séria · 1 minuto</p>
+      <h2>Quantas linhas <em>você lê?</em></h2>
+      <p>Afaste o celular ou o computador mais ou menos um braço e meio. Conforme a tabela entra em foco, toque na <strong>última linha</strong> que você consegue ler sem apertar os olhos.</p>
+      <div class="result" id="result" aria-live="polite">
+        <div class="r-score" id="rScore">—</div>
+        <div class="r-body">
+          <strong id="rTitle">Escolha uma linha na tabela</strong>
+          <span id="rText">A gente conta o que significa o seu resultado, de brincadeira.</span>
+        </div>
+      </div>
+      <p class="fine">Isso é um joguinho, não um exame. Só um profissional de verdade, com os equipamentos certos, diz como está a sua visão.</p>
+      <a class="btn btn-lime" href="#loja">Quero um exame de verdade</a>
+    </div>
+    <div class="chart-wrap">
+      <div class="chart" id="chart" role="radiogroup" aria-label="Tabela de letras: escolha a última linha que você consegue ler">
+        <div class="chart-focus" id="chartFocus"><span id="focusLbl">foco 0%</span><i><b id="focusBar"></b></i></div>
+        <button class="row" role="radio" aria-checked="false" data-row="1" data-acu="20/200" type="button"><em>20/200</em><span class="ltr" style="--s:1">E</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="2" data-acu="20/100" type="button"><em>20/100</em><span class="ltr" style="--s:.74">F P</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="3" data-acu="20/70" type="button"><em>20/70</em><span class="ltr" style="--s:.56">T O Z</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="4" data-acu="20/50" type="button"><em>20/50</em><span class="ltr" style="--s:.42">L P E D</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="5" data-acu="20/40" type="button"><em>20/40</em><span class="ltr" style="--s:.32">P E C F D</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="6" data-acu="20/30" type="button"><em>20/30</em><span class="ltr" style="--s:.25">E D F C Z P</span></button>
+        <button class="row" role="radio" aria-checked="false" data-row="7" data-acu="20/20" type="button"><em>20/20</em><span class="ltr" style="--s:.19">F E L O P Z D</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVADOR -->
+<section class="prov" id="provador">
+  <div class="prov-head">
+    <p class="kicker">Provador de armações</p>
+    <h2>Teste a cara <em>antes</em> de testar a lente.</h2>
+    <p>Sem câmera, sem cadastro: escolha o formato, a cor e a lente e veja o rosto trocar na hora. Quando bater aquele “é esse”, a gente separa na loja.</p>
+  </div>
+  <div class="prov-grid">
+    <div class="stage" id="stage">
+      <svg id="face" viewBox="0 0 440 480" role="img" aria-label="Rosto ilustrado usando a armação escolhida" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="g-clear" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".18"/></linearGradient>
+          <linearGradient id="g-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ab4ff" stop-opacity=".55"/><stop offset="1" stop-color="#d9ff3f" stop-opacity=".28"/></linearGradient>
+          <linearGradient id="g-photo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d36" stop-opacity=".92"/><stop offset="1" stop-color="#4a4f5c" stop-opacity=".85"/></linearGradient>
+          <linearGradient id="g-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3f22" stop-opacity=".85"/><stop offset="1" stop-color="#e9c9a4" stop-opacity=".12"/></linearGradient>
+          <linearGradient id="g-mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd8a8"/><stop offset=".5" stop-color="#e0749a"/><stop offset="1" stop-color="#4f5dff"/></linearGradient>
+          <clipPath id="clipL"><path id="clipLp" d=""/></clipPath>
+          <clipPath id="clipR"><path id="clipRp" d=""/></clipPath>
+        </defs>
+        <g id="body">
+          <path id="shirt" d="M70 480C74 410 130 388 220 388S366 410 370 480Z"/>
+          <path id="neck" d="M180 360h80v50c-16 14-64 14-80 0z"/>
+        </g>
+        <g id="hairBack"><path id="hairB" d="M92 235C60 120 130 50 220 48S384 116 348 235C346 300 330 320 322 330L118 330C110 320 94 300 92 235Z"/></g>
+        <path id="earL" d="M104 205c-22-6-26 32-4 40 4 2 8 0 12-4z"/>
+        <path id="earR" d="M336 205c22-6 26 32 4 40-4 2-8 0-12-4z"/>
+        <ellipse id="head" cx="220" cy="228" rx="122" ry="150"/>
+        <g id="hairF"><path id="hairFp" d="M98 215C92 108 150 70 224 70S350 112 342 215C336 170 308 134 262 126C230 150 160 148 120 178 108 188 102 200 98 215Z"/></g>
+        <g id="brows" fill="none" stroke-linecap="round" stroke-width="7"><path id="browL" d="M122 172q36-20 70-4"/><path id="browR" d="M248 168q34-16 70 4"/></g>
+        <g id="eyes">
+          <g><ellipse cx="160" cy="225" rx="23" ry="13" fill="#fff"/><g class="iris"><circle cx="160" cy="225" r="9" fill="#3a2a22"/><circle cx="160" cy="225" r="4" fill="#0e1233"/><circle cx="163" cy="222" r="2" fill="#fff"/></g><path class="lid" d="M135 225q25-22 50 0" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+          <g><ellipse cx="280" cy="225" rx="23" ry="13" fill="#fff"/><g class="iris"><circle cx="280" cy="225" r="9" fill="#3a2a22"/><circle cx="280" cy="225" r="4" fill="#0e1233"/><circle cx="283" cy="222" r="2" fill="#fff"/></g><path class="lid" d="M255 225q25-22 50 0" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+        </g>
+        <path id="nose" d="M220 236c-4 22-12 38-18 46 8 6 28 6 36 0-6-8-14-24-18-46z" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="mouth" d="M180 318q40 34 80 0" fill="none" stroke="#7a2e3b" stroke-width="5" stroke-linecap="round"/>
+        <circle id="chkL" cx="136" cy="290" r="16" fill="#ff6b4a" opacity=".16"/><circle id="chkR" cx="304" cy="290" r="16" fill="#ff6b4a" opacity=".16"/>
+        <g id="glasses">
+          <path id="tL" d="M110 225L98 228" fill="none" stroke-linecap="round"/>
+          <path id="tR" d="M330 225L342 228" fill="none" stroke-linecap="round"/>
+          <path id="bridge" d="M204 215Q220 205 236 215" fill="none" stroke-linecap="round"/>
+          <path id="lensL" d=""/><path id="lensR" d=""/>
+          <g id="shine"><g clip-path="url(#clipL)"><path d="M100 170L140 170L100 260Z" fill="#fff" opacity=".55"/><path d="M146 170L158 170L118 260L106 260Z" fill="#fff" opacity=".35"/></g><g clip-path="url(#clipR)"><path d="M240 170L280 170L240 260Z" fill="#fff" opacity=".55"/><path d="M286 170L298 170L258 260L246 260Z" fill="#fff" opacity=".35"/></g></g>
+          <path id="frameL" d="" fill="none"/><path id="frameR" d="" fill="none"/>
+        </g>
+      </svg>
+      <div class="stage-tag" id="stageTag" aria-live="polite">Redondo · Preto · Transparente</div>
+    </div>
+
+    <div class="ctrls">
+      <fieldset class="grp">
+        <legend><span>1</span> Formato</legend>
+        <div class="opts shapes" id="optShape"></div>
+      </fieldset>
+      <fieldset class="grp">
+        <legend><span>2</span> Cor da armação</legend>
+        <div class="opts colors" id="optColor"></div>
+      </fieldset>
+      <fieldset class="grp">
+        <legend><span>3</span> Lente</legend>
+        <div class="opts lenses" id="optLens"></div>
+      </fieldset>
+      <fieldset class="grp">
+        <legend><span>4</span> Quem está provando</legend>
+        <div class="opts people">
+          <div class="mini" id="optSkin" role="radiogroup" aria-label="Tom de pele"></div>
+          <div class="mini" id="optHair" role="radiogroup" aria-label="Cor do cabelo"></div>
+        </div>
+      </fieldset>
+      <div class="sum">
+        <div class="sum-l"><span>Seu look</span><strong id="sumName">Redondo Preto</strong><small id="sumLens">Lente transparente</small></div>
+        <div class="sum-r"><small>a partir de</small><b id="sumPrice">R$ 289</b><small id="sumInst">ou 6x de R$ 48</small></div>
+      </div>
+      <div class="sum-actions">
+        <button class="btn btn-line" id="shuffle" type="button">Sortear um look</button>
+        <a class="btn btn-ink" id="wa" href="#" target="_blank" rel="noopener">Separar esse na loja</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LENTES -->
+<section class="lentes" id="lentes">
+  <div class="lentes-head">
+    <p class="kicker">Lentes sem juridiquês</p>
+    <h2>O que cada lente <em>faz por você.</em></h2>
+  </div>
+  <div class="stack">
+    <article class="lcard" style="--c:#2a3bff;--t:#fff">
+      <div class="lc-n">01</div>
+      <div class="lc-t"><h3>Visão simples</h3><p>Para quem precisa corrigir miopia, hipermetropia ou astigmatismo. É a lente mais direta e a que fica pronta mais rápido. A gente mostra o material e o grau do índice sem empurrar o mais caro.</p><ul><li>Pronta em até 1 hora</li><li>Resina leve, bordas finas</li></ul></div>
+      <svg class="lc-v" viewBox="0 0 220 160" aria-hidden="true"><path d="M20 80h60" stroke="#d9ff3f" stroke-width="3" stroke-linecap="round" class="ray r1"/><path d="M20 55h62M20 105h62" stroke="#d9ff3f" stroke-width="3" stroke-linecap="round" class="ray r2"/><path d="M96 20c-22 36-22 84 0 120 22-36 22-84 0-120z" fill="#ffffff22" stroke="#fff" stroke-width="3"/><path d="M110 56L190 80M110 104L190 80" stroke="#d9ff3f" stroke-width="3" stroke-linecap="round" class="ray r3"/><circle cx="190" cy="80" r="7" fill="#fff"/></svg>
+    </article>
+    <article class="lcard" style="--c:#d9ff3f;--t:#0e1233">
+      <div class="lc-n">02</div>
+      <div class="lc-t"><h3>Multifocal</h3><p>Longe, meio e perto na mesma lente, sem aquela linha que denuncia a idade. Tem um período de adaptação e a gente acompanha você nele, com ajuste e conversa sem pressa.</p><ul><li>Ajuste de adaptação incluso</li><li>Campo de visão generoso</li></ul></div>
+      <svg class="lc-v" viewBox="0 0 220 160" aria-hidden="true"><rect x="40" y="14" width="140" height="132" rx="46" fill="#0e123311" stroke="#0e1233" stroke-width="3"/><path d="M62 54h96" stroke="#0e1233" stroke-width="5" stroke-linecap="round" opacity=".35"/><path d="M72 82h76" stroke="#0e1233" stroke-width="5" stroke-linecap="round" opacity=".6"/><path d="M86 112h48" stroke="#0e1233" stroke-width="5" stroke-linecap="round"/><text x="190" y="58" font-family="DM Mono" font-size="11" fill="#0e1233">longe</text><text x="190" y="86" font-family="DM Mono" font-size="11" fill="#0e1233">meio</text><text x="190" y="116" font-family="DM Mono" font-size="11" fill="#0e1233">perto</text></svg>
+    </article>
+    <article class="lcard" style="--c:#ff6b4a;--t:#0e1233">
+      <div class="lc-n">03</div>
+      <div class="lc-t"><h3>Filtro de luz azul</h3><p>Para quem passa o dia no computador e no celular. Ajuda a reduzir o brilho incômodo e o reflexo, então fica mais confortável ficar horas na frente da tela. Não é remédio, é conforto.</p><ul><li>Antirreflexo incluso</li><li>Tom levemente azulado</li></ul></div>
+      <svg class="lc-v" viewBox="0 0 220 160" aria-hidden="true"><rect x="40" y="30" width="130" height="86" rx="10" fill="#0e1233"/><rect x="48" y="38" width="114" height="70" rx="4" fill="#2a3bff"/><path d="M82 128h48M106 116v12" stroke="#0e1233" stroke-width="4" stroke-linecap="round"/><g class="waves" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M180 52q14 28 0 56"/><path d="M194 44q22 36 0 72"/><path d="M208 36q30 44 0 88" opacity=".6"/></g></svg>
+    </article>
+    <article class="lcard" style="--c:#0e1233;--t:#f2efe6">
+      <div class="lc-n">04</div>
+      <div class="lc-t"><h3>Fotocromática</h3><p>Clara dentro de casa, escura quando o sol aparece. Para quem vive tirando e colocando óculos de sol e perde um dos dois toda semana. Escurece em segundos e clareia um pouco mais devagar.</p><ul><li>Proteção UV 100%</li><li>Um par para tudo</li></ul></div>
+      <svg class="lc-v" viewBox="0 0 220 160" aria-hidden="true"><circle cx="150" cy="40" r="22" fill="#d9ff3f" class="sun"/><g stroke="#d9ff3f" stroke-width="3" stroke-linecap="round" class="sunrays"><path d="M150 4v10M150 66v10M114 40h10M176 40h10M124 14l7 7M169 59l7 7M176 14l-7 7M131 59l-7 7"/></g><ellipse cx="90" cy="102" rx="58" ry="40" fill="#fff" stroke="#f2efe6" stroke-width="4" class="pc"/></svg>
+    </article>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="atend" id="atendimento">
+  <div class="atend-in">
+    <div class="atend-head">
+      <p class="kicker">Como é aqui dentro</p>
+      <h2>Do “nem sei o que quero” ao <em>“já saio com ele”.</em></h2>
+    </div>
+    <ol class="steps" id="steps">
+      <li><span class="sn">1</span><h3>Conversa e exame</h3><p>A gente pergunta da sua rotina antes de ligar qualquer aparelho. O exame leva em média uns 20 minutos, sem pressa e sem plateia.</p></li>
+      <li><span class="sn">2</span><h3>Prova sem culpa</h3><p>Pode experimentar quantas armações quiser. A gente tira foto se você pedir, dá opinião se você deixar e se cala se você preferir.</p></li>
+      <li><span class="sn">3</span><h3>Montagem na hora</h3><p>Lentes simples ficam prontas em cerca de uma hora. Fique por perto, tome um café, resolva a vida e volte para buscar.</p></li>
+      <li><span class="sn">4</span><h3>Ajuste para sempre</h3><p>Apertou na orelha? Escorregou no nariz? Passa aqui. Regular os óculos é com a gente e nunca tem custo.</p></li>
+    </ol>
+    <div class="stats">
+      <div><b data-n="20">0</b><span>min de exame, em média</span></div>
+      <div><b data-n="60">0</b><span>min para lentes simples</span></div>
+      <div><b data-n="30">0</b><span>dias para trocar sem drama</span></div>
+      <div><b data-n="0" data-fix="R$ 0">0</b><span>para regular quando precisar</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECADOS -->
+<section class="recados" id="recados">
+  <div class="rec-head">
+    <p class="kicker">Recados de quem já passou por aqui</p>
+    <h2>Gente que agora <em>enxerga as folhas das árvores.</em></h2>
+  </div>
+  <div class="mq"><div class="mq-track" id="mq">
+    <figure class="rc"><blockquote>“Eu achava que não ficava bem de óculos. Provei onze armações no celular antes de ir à loja e, quando cheguei, já sabia qual era a minha.”</blockquote><figcaption><i style="--a:#2a3bff">M</i>Marina, 29 anos<small>armação gatinho</small></figcaption></figure>
+    <figure class="rc"><blockquote>“Nunca me senti apressado. Fizeram o exame, explicaram cada lente e me falaram qual não valia a pena. Isso eu nunca tinha visto.”</blockquote><figcaption><i style="--a:#ff6b4a">R</i>Roberto, 54 anos<small>lente multifocal</small></figcaption></figure>
+    <figure class="rc"><blockquote>“Meu filho de 8 anos fez o teste de letras como se fosse um jogo e adorou. Saímos com um óculos que ele chama de ‘de super-herói’.”</blockquote><figcaption><i style="--a:#0e1233">C</i>Camila, 36 anos<small>mãe do Théo</small></figcaption></figure>
+    <figure class="rc"><blockquote>“Trabalho doze horas na frente do computador. Depois da lente com filtro, minha cabeça parou de doer no fim do dia. Ponto.”</blockquote><figcaption><i style="--a:#6b8f00">D</i>Diego, 33 anos<small>lente filtro azul</small></figcaption></figure>
+    <figure class="rc"><blockquote>“Perdi o sol dos meus óculos de sol e a fotocromática me salvou. Agora é um par só, e não perco mais nenhum.”</blockquote><figcaption><i style="--a:#b4458a">L</i>Letícia, 41 anos<small>lente fotocromática</small></figcaption></figure>
+    <figure class="rc"><blockquote>“Apertou na orelha uma semana depois e eu fui lá meio sem jeito. Ajustaram em dois minutos, com sorriso e tudo.”</blockquote><figcaption><i style="--a:#2a3bff">J</i>José, 62 anos<small>ajuste grátis</small></figcaption></figure>
+  </div></div>
+</section>
+
+<!-- LOJA -->
+<section class="loja" id="loja">
+  <div class="loja-grid">
+    <div class="loja-copy">
+      <p class="kicker k-lime">Agende seu exame</p>
+      <h2>Vamos <em>olhar</em> isso juntos?</h2>
+      <p>Conte o que você precisa e a gente responde pelo WhatsApp para combinar o melhor horário. Sem fila e sem cadastro enorme.</p>
+      <dl class="info">
+        <div><dt>Loja</dt><dd>Rua das Lentes, 120 · Centro<br>Cidade Exemplo</dd></div>
+        <div><dt>Horário</dt><dd>Seg a sex, 9h às 19h<br>Sábados, 9h às 14h</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">(00) 00000-0000</a></dd></div>
+      </dl>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label for="fNome">Seu nome</label>
+      <input id="fNome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+      <label for="fTipo">O que você precisa?</label>
+      <select id="fTipo" name="tipo">
+        <option>Exame de vista</option>
+        <option>Óculos novos</option>
+        <option>Trocar as lentes</option>
+        <option>Ajuste ou conserto</option>
+        <option>Só quero tirar dúvidas</option>
+      </select>
+      <label for="fQuando">Melhor período</label>
+      <select id="fQuando" name="quando">
+        <option>Manhã</option>
+        <option>Tarde</option>
+        <option>Sábado de manhã</option>
+        <option>Qualquer um, me sugiram</option>
+      </select>
+      <label for="fMsg">Algo que a gente deva saber?</label>
+      <textarea id="fMsg" name="msg" rows="3" placeholder="Ex.: uso óculos desde criança e queria experimentar armação nova."></textarea>
+      <p class="form-err" id="formErr" role="alert" hidden>Preencha seu nome para a gente saber com quem falar.</p>
+      <button class="btn btn-lime btn-block" type="submit">Continuar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <a class="brand" href="#inicio" aria-label="Bem-Vista Óptica, voltar ao topo"><svg viewBox="0 0 48 24" aria-hidden="true"><circle cx="13" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="35" cy="12" r="9.5" fill="#d9ff3f" stroke="currentColor" stroke-width="2.4"/><path d="M22.5 11c1-1.4 2.9-1.4 3 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Bem-Vista<small>óptica</small></span></a>
+    <nav aria-label="Rodapé"><a href="#teste">Teste de visão</a><a href="#provador">Provador</a><a href="#lentes">Lentes</a><a href="#loja">Agendar</a></nav>
+  </div>
+  <p class="demo">Site demonstrativo. A marca “Bem-Vista Óptica”, os preços, os números, os depoimentos e o endereço são fictícios, criados só para este exemplo. O teste de visão é uma brincadeira e não substitui o exame feito por um profissional.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

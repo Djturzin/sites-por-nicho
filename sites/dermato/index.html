@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lume · Dermatologia & Estética</title>
+<meta name="description" content="Dermatologia clínica e estética com consulta sem pressa: primeiro diagnóstico, depois procedimento. Explore o mapa do rosto e entenda cada tratamento com honestidade.">
+<meta name="theme-color" content="#eef1ec">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#mapa">Pular para o mapa do rosto</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Lume Dermatologia, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/><circle cx="20" cy="20" r="4.2" fill="#ee7d5e"/><path d="M31 31l6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span>Lume<small>dermatologia &amp; estética</small></span>
+  </a>
+  <nav class="menu" id="menu" aria-label="Seções">
+    <a href="#camadas">A pele</a>
+    <a href="#mapa">Mapa do rosto</a>
+    <a href="#antes-depois">Antes e depois</a>
+    <a href="#consulta">Consulta</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-sm" href="#agendar" data-wa="Olá! Gostaria de agendar uma avaliação na Lume.">Agendar</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i> Dermatologia clínica e estética</p>
+    <h1 id="h1"><span class="ln">Pele boa</span> <span class="ln">começa numa</span> <span class="ln"><em>conversa calma.</em></span></h1>
+    <p class="lead">Na Lume, primeiro a gente olha — de perto, com dermatoscópio, sem relógio na parede. Só depois conversamos sobre procedimentos, e só se fizerem sentido para a sua pele e a sua rotina.</p>
+    <div class="cta">
+      <a class="btn" href="#agendar" data-wa="Olá! Gostaria de agendar uma avaliação na Lume.">Agendar avaliação</a>
+      <a class="btn btn-ghost" href="#mapa">Explorar o mapa do rosto</a>
+    </div>
+    <ul class="ticks">
+      <li>Primeira consulta de 45 min</li>
+      <li>Plano por escrito</li>
+      <li>Sem promessa de resultado</li>
+    </ul>
+  </div>
+  <div class="hero-lens">
+    <div class="arch" id="lens" aria-label="Ilustração de pele vista por um dermatoscópio. Mova o cursor para aumentar uma região." role="img">
+      <div class="tex tex-base" id="texBase"></div>
+      <div class="zoomwrap" id="zoomWrap"><div class="tex tex-zoom" id="texZoom"></div></div>
+      <div class="ring" id="ring"><span>40×</span></div>
+    </div>
+    <p class="lens-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> passe a lente sobre a pele</p>
+    <div class="chip-float c1"><b>Olhar de perto</b><span>dermatoscopia na consulta</span></div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="strip-in"><span>Diagnóstico antes de procedimento</span><i>✦</i><span>Fotoproteção é tratamento</span><i>✦</i><span>Naturalidade como regra</span><i>✦</i><span>Você decide, a gente explica</span><i>✦</i><span>Diagnóstico antes de procedimento</span><i>✦</i><span>Fotoproteção é tratamento</span><i>✦</i><span>Naturalidade como regra</span><i>✦</i><span>Você decide, a gente explica</span><i>✦</i></div></div>
+
+<!-- ============ CAMADAS (sticky) ============ -->
+<section class="layers" id="camadas" aria-labelledby="camT">
+  <div class="layers-pin">
+    <div class="layers-inner">
+      <div class="layers-art">
+        <svg id="skinSvg" viewBox="0 0 420 470" role="img" aria-label="Corte ilustrado da pele mostrando epiderme, derme e hipoderme" data-active="0">
+          <defs>
+            <linearGradient id="gEpi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d3bf"/><stop offset="1" stop-color="#eeb9a0"/></linearGradient>
+            <linearGradient id="gDer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9a496"/><stop offset="1" stop-color="#d98a80"/></linearGradient>
+            <linearGradient id="gHip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3a9"/><stop offset="1" stop-color="#efce7c"/></linearGradient>
+          </defs>
+          <!-- hipoderme -->
+          <g class="lay" data-l="3">
+            <path d="M0 292 Q70 280 140 292 T280 290 T420 288 V420 Q350 432 280 420 T140 424 T0 418Z" fill="url(#gHip)"/>
+            <g fill="#fbefc6" stroke="#dcb85a" stroke-width="1.6">
+              <circle cx="40" cy="330" r="22"/><circle cx="92" cy="350" r="26"/><circle cx="150" cy="330" r="21"/><circle cx="206" cy="354" r="27"/><circle cx="268" cy="334" r="23"/><circle cx="326" cy="356" r="26"/><circle cx="384" cy="332" r="22"/><circle cx="64" cy="392" r="18"/><circle cx="126" cy="394" r="19"/><circle cx="238" cy="396" r="18"/><circle cx="300" cy="398" r="17"/><circle cx="364" cy="394" r="18"/>
+            </g>
+            <path d="M0 420 Q70 432 140 424 T280 420 T420 418 V470 H0Z" fill="#b9766f" opacity=".85"/>
+            <text x="12" y="452" class="lbl lbl-light">hipoderme</text>
+          </g>
+          <!-- derme -->
+          <g class="lay" data-l="2">
+            <path d="M0 112 Q60 100 120 112 T240 110 T420 108 V288 Q350 300 280 290 T140 292 T0 290Z" fill="url(#gDer)"/>
+            <g fill="none" stroke="#fbd9cc" stroke-width="1.5" opacity=".75" stroke-linecap="round">
+              <path d="M10 150c40-14 70 14 110 0s70-14 110 0 70 14 110 0 50-8 70 0"/>
+              <path d="M0 190c40-14 80 14 120 0s70-14 110 0 80 14 120 0 50-6 70 0"/>
+              <path d="M10 236c40-12 70 12 110 0s70-12 110 0 70 12 110 0 50-6 70 0"/>
+              <path d="M0 262c30-8 60 8 100 0s70-8 110 0 90 8 130 0 50-4 80 0"/>
+            </g>
+            <!-- vasos -->
+            <path d="M0 214c50 6 80-10 140-4s100 14 160 6 90-6 120-2" fill="none" stroke="#b5342f" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+            <path d="M300 216c8-30 4-60 14-86" fill="none" stroke="#b5342f" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+            <circle cx="60" cy="256" r="7" fill="#b5342f"/><circle cx="60" cy="256" r="3" fill="#f0a6a0"/>
+            <!-- glândula sudorípara -->
+            <path d="M360 120v70c0 18-14 14-14 28s16 8 14 24-18 8-16 24 16 6 14 18" fill="none" stroke="#8a4b6a" stroke-width="3" stroke-linecap="round"/>
+            <!-- folículo -->
+            <path d="M178 100c-2 40 4 90 10 130 6 20 26 20 32 0 6-40 12-90 10-130" fill="#cf7b72" stroke="#9c4f4a" stroke-width="2"/>
+            <ellipse cx="204" cy="244" rx="20" ry="17" fill="#e8bd8f" stroke="#9c4f4a" stroke-width="2"/>
+            <path d="M204 236V104" stroke="#3a2a30" stroke-width="3.2" stroke-linecap="round"/>
+            <ellipse cx="160" cy="170" rx="17" ry="24" fill="#f3d474" stroke="#caa243" stroke-width="2"/>
+            <ellipse cx="248" cy="164" rx="15" ry="21" fill="#f3d474" stroke="#caa243" stroke-width="2"/>
+            <text x="12" y="276" class="lbl lbl-light">derme</text>
+          </g>
+          <!-- epiderme -->
+          <g class="lay" data-l="1">
+            <path d="M0 78 Q30 70 60 78 T120 78 T180 76 T240 78 T300 76 T360 78 T420 76 V112 Q350 124 280 112 T140 114 T0 112Z" fill="url(#gEpi)"/>
+            <path d="M0 78 Q30 70 60 78 T120 78 T180 76 T240 78 T300 76 T360 78 T420 76" fill="none" stroke="#d99a7d" stroke-width="3" stroke-linecap="round"/>
+            <path d="M0 106 Q70 118 140 108 T280 106 T420 104" fill="none" stroke="#c87b66" stroke-width="1.6" stroke-dasharray="3 5"/>
+            <g fill="#8e5a3c"><circle cx="30" cy="104" r="3"/><circle cx="84" cy="108" r="3"/><circle cx="136" cy="106" r="3"/><circle cx="260" cy="104" r="3"/><circle cx="330" cy="106" r="3"/><circle cx="388" cy="102" r="3"/></g>
+            <path d="M204 104V28" stroke="#3a2a30" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0"/>
+            <path d="M204 28c10-12 22-14 30-10" stroke="#3a2a30" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <text x="12" y="62" class="lbl lbl-dark">epiderme</text>
+          </g>
+          <circle class="drop" cx="330" cy="40" r="5" fill="#ee7d5e"/><circle class="drop d2" cx="92" cy="30" r="4" fill="#ee7d5e"/>
+        </svg>
+      </div>
+      <div class="layers-copy">
+        <p class="eyebrow light"><i></i> Entenda antes de tratar</p>
+        <h2 id="camT">Cada tratamento age em <em>uma camada</em> diferente.</h2>
+        <div class="steps" id="steps">
+          <article class="stp on" data-i="0">
+            <h3>Um corte da pele, de ponta a ponta</h3>
+            <p>Três camadas, cada uma com um trabalho. Quando a gente entende onde está o seu incômodo, fica mais fácil escolher — e dispensar — procedimento. Role para descer pela pele.</p>
+          </article>
+          <article class="stp" data-i="1">
+            <h3>Epiderme: a camada que você vê</h3>
+            <p>Mais fina que uma folha de papel. É barreira, é onde a melanina vive e onde nascem as manchas e a acne superficial. Fotoproteção, ácidos e peelings agem aqui.</p>
+          </article>
+          <article class="stp" data-i="2">
+            <h3>Derme: onde mora o colágeno</h3>
+            <p>Firmeza, vasos, glândulas e folículos. Cicatrizes de acne, flacidez leve e rosácea passam por aqui — é a camada de laser, microagulhamento e bioestimuladores.</p>
+          </article>
+          <article class="stp" data-i="3">
+            <h3>Hipoderme: o suporte</h3>
+            <p>Gordura que dá volume e amortece. Quando o rosto perde sustentação, o problema costuma estar aqui, e preenchedores bem indicados reposicionam sem exagero.</p>
+          </article>
+        </div>
+        <ol class="dots" id="dots" aria-hidden="true"><li class="on"></li><li></li><li></li><li></li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA DO ROSTO ============ -->
+<section class="map" id="mapa" aria-labelledby="mapT">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><i></i> Mapa do rosto</p>
+      <h2 id="mapT">Toque em uma região e veja <em>o que de fato se trata ali.</em></h2>
+      <p>Cada ponto abre os cuidados mais comuns da região — da consulta ao procedimento — e um lembrete honesto do que cada um pode (e não pode) fazer.</p>
+    </header>
+    <div class="map-grid">
+      <div class="face-wrap rv">
+        <div class="face" id="face">
+          <svg viewBox="0 0 400 500" role="img" aria-label="Ilustração de um rosto com regiões clicáveis">
+            <path d="M160 430 L148 500 H252 L240 430Z" fill="#efc7b2" stroke="#14251f" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M82 200c-16-6-22 14-16 34 6 18 20 20 28 12M318 200c16-6 22 14 16 34-6 18-20 20-28 12" fill="#f4d4c1" stroke="#14251f" stroke-width="2" stroke-linecap="round"/>
+            <path d="M200 40C280 40 322 100 322 190c0 90-32 180-67 220-20 22-40 30-55 30s-35-8-55-30C110 370 78 280 78 190 78 100 120 40 200 40Z" fill="#f4d4c1" stroke="#14251f" stroke-width="2.4"/>
+            <path d="M74 200C70 110 110 36 200 34s130 76 126 166c-10-38-30-70-52-86-30 10-70 14-148 0-22 16-42 48-52 86Z" fill="#2c3d36"/>
+            <g id="regions" fill="#ee7d5e" fill-opacity="0">
+              <path data-r="testa" d="M126 104c40-22 108-22 148 0 8 10 8 26-4 34-40-14-100-14-140 0-12-8-12-24-4-34Z"/>
+              <g data-r="olhos"><ellipse cx="148" cy="216" rx="40" ry="24"/><ellipse cx="252" cy="216" rx="40" ry="24"/></g>
+              <g data-r="macas"><ellipse cx="128" cy="292" rx="42" ry="36"/><ellipse cx="272" cy="292" rx="42" ry="36"/></g>
+              <ellipse data-r="nariz" cx="200" cy="274" rx="26" ry="54"/>
+              <path data-r="boca" d="M138 372c20-22 104-22 124 0-6 30-30 46-62 46s-56-16-62-46Z"/>
+              <g data-r="mandibula"><path d="M96 330c-6 26 6 56 28 74 8-4 12-14 8-30-14-6-24-24-36-44Z"/><path d="M304 330c6 26-6 56-28 74-8-4-12-14-8-30 14-6 24-24 36-44Z"/></g>
+              <rect data-r="pescoco" x="158" y="440" width="84" height="56" rx="14"/>
+            </g>
+            <g fill="none" stroke="#14251f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M112 196c14-12 36-14 54-6M288 196c-14-12-36-14-54-6" stroke-width="3.4"/>
+              <path d="M120 218c14-10 34-10 56 0-18 10-40 10-56 0ZM224 218c22-10 42-10 56 0-16 10-38 10-56 0Z"/>
+              <circle cx="148" cy="218" r="5" fill="#14251f"/><circle cx="252" cy="218" r="5" fill="#14251f"/>
+              <path d="M200 226c-4 24-10 46-14 62 8 8 20 8 28 0-4-16-10-38-14-62M186 292c4 6 10 8 14 8s10-2 14-8"/>
+              <path d="M164 376c14-6 24-4 36 0 12-4 22-6 36 0-8 14-20 22-36 22s-28-8-36-22Z" fill="#e88f7c" fill-opacity=".55"/>
+              <path d="M164 376c12 4 24 4 36 0 12 4 24 4 36 0"/>
+              <path d="M150 316c-8 22-6 40 4 54M250 316c8 22 6 40-4 54" stroke-width="1.4" opacity=".45"/>
+            </g>
+          </svg>
+          <button type="button" class="hs" data-r="testa" style="left:50%;top:22%" aria-label="Testa"><i></i></button>
+          <button type="button" class="hs" data-r="olhos" style="left:27%;top:43%" aria-label="Região dos olhos"><i></i></button>
+          <button type="button" class="hs" data-r="macas" style="left:68%;top:58%" aria-label="Maçãs do rosto"><i></i></button>
+          <button type="button" class="hs" data-r="nariz" style="left:50%;top:58%" aria-label="Nariz"><i></i></button>
+          <button type="button" class="hs" data-r="boca" style="left:50%;top:77%" aria-label="Boca e sulcos"><i></i></button>
+          <button type="button" class="hs" data-r="mandibula" style="left:25%;top:75%" aria-label="Mandíbula e contorno"><i></i></button>
+          <button type="button" class="hs" data-r="pescoco" style="left:50%;top:92%" aria-label="Pescoço"><i></i></button>
+        </div>
+      </div>
+      <div class="map-side rv">
+        <div class="chips" id="chips" role="group" aria-label="Regiões do rosto"></div>
+        <article class="panel" id="panel" aria-live="polite">
+          <p class="panel-k" id="pK"></p>
+          <h3 id="pT"></h3>
+          <p class="panel-d" id="pD"></p>
+          <ul class="proc" id="pL"></ul>
+          <p class="panel-n" id="pN"></p>
+          <a class="btn btn-sm" id="pBtn" href="#agendar">Conversar sobre esta região</a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANTES E DEPOIS ============ -->
+<section class="ba" id="antes-depois" aria-labelledby="baT">
+  <div class="wrap ba-grid">
+    <div class="ba-copy rv">
+      <p class="eyebrow"><i></i> Antes e depois (ilustrado)</p>
+      <h2 id="baT">Arraste e veja a <em>diferença possível</em> — sem fantasia.</h2>
+      <p>Não publicamos fotos de pacientes. Estas ilustrações mostram, de forma esquemática, o tipo de melhora que costumamos buscar. Cada pele responde de um jeito.</p>
+      <div class="tabs" id="baTabs" role="tablist" aria-label="Tipo de tratamento"></div>
+      <div class="ba-info" id="baInfo" aria-live="polite"></div>
+    </div>
+    <div class="ba-stage rv">
+      <div class="ba-box" id="baBox">
+        <div class="ba-layer ba-after" id="baAfter"></div>
+        <div class="ba-layer ba-before" id="baBefore"></div>
+        <span class="tag tag-b">Antes</span><span class="tag tag-a">Depois</span>
+        <div class="ba-handle" id="baHandle" aria-hidden="true"><span class="grip"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: arraste para revelar">
+      </div>
+      <p class="ba-note">Ilustração esquemática, sem pessoas reais. Resultados individuais variam e não são garantidos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSULTA (cards empilhados) ============ -->
+<section class="journey" id="consulta" aria-labelledby="jT">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><i></i> Como funciona a consulta</p>
+      <h2 id="jT">Quatro passos, <em>nenhum deles apressado.</em></h2>
+    </header>
+    <div class="stack" id="stack">
+      <article class="card" style="--i:0;--c:#f7d6c8">
+        <span class="num">01</span>
+        <div><h3>Escuta</h3><p>Antes de olhar para a pele, a gente ouve a sua história: rotina, sol, sono, o que já tentou e o que de fato incomoda. Metade do diagnóstico está nesta conversa.</p></div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 14h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H30l-12 10V44h-6a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 26h24M20 34h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </article>
+      <article class="card" style="--i:1;--c:#dbe8df">
+        <span class="num">02</span>
+        <div><h3>Exame de perto</h3><p>Dermatoscopia, luz especial e, quando precisa, exames complementares. Mapeamos pintas, avaliamos barreira e conferimos se há algo que pede atenção médica antes da estética.</p></div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="28" r="16" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="28" cy="28" r="8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 3"/><path d="M40 40l16 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </article>
+      <article class="card" style="--i:2;--c:#f3e6b8">
+        <span class="num">03</span>
+        <div><h3>Plano por escrito</h3><p>Você sai com um plano em linguagem clara: o que é prioridade, o que pode esperar, o que não vale a pena. Com prazos realistas e, se for o caso, a opção de não fazer nada.</p></div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M22 22h20M22 31h20M22 40h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </article>
+      <article class="card" style="--i:3;--c:#cfd9f0">
+        <span class="num">04</span>
+        <div><h3>Acompanhamento</h3><p>Retorno marcado, canal aberto para dúvidas e ajuste de rota quando a pele pedir. Procedimento bom é aquele que a gente consegue acompanhar de perto.</p></div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="48" height="42" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 26h48M20 8v12M44 8v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M22 41l7 7 14-15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOUTORA / COMBINADO ============ -->
+<section class="doc" id="doutora" aria-labelledby="dT">
+  <div class="wrap doc-grid">
+    <div class="doc-art rv" aria-hidden="true">
+      <div class="monogram"><svg viewBox="0 0 320 400"><path d="M0 400V170C0 70 70 0 160 0s160 70 160 170v230Z" fill="#2f5d4e"/><path d="M40 400V176c0-76 52-130 120-130s120 54 120 130v224Z" fill="#3b7260"/><path d="M80 400V182c0-54 36-92 80-92s80 38 80 92v218Z" fill="#f7d6c8"/><circle cx="160" cy="210" r="46" fill="#ee7d5e" opacity=".9"/><path d="M60 340c40-30 80-30 100-6s60 26 100-4" fill="none" stroke="#14251f" stroke-width="2" opacity=".35"/></svg><span>H·A</span></div>
+    </div>
+    <div class="doc-copy rv">
+      <p class="eyebrow"><i></i> Quem cuida de você</p>
+      <h2 id="dT">Dra. Helena Arantes<br><em>e uma equipe que explica.</em></h2>
+      <p>Dermatologista com atuação em clínica e estética. Acredita que a melhor intervenção é a menor possível — e que paciente informado costuma querer menos procedimento, não mais.</p>
+      <ul class="pact">
+        <li><b>Não prometemos resultado.</b> Prometemos indicação criteriosa e acompanhamento.</li>
+        <li><b>Não indicamos o que você não precisa</b>, mesmo que seja o que está na moda.</li>
+        <li><b>Mostramos riscos e alternativas</b> antes de qualquer assinatura.</li>
+        <li><b>Naturalidade é critério</b>, não slogan: se ficou “feito”, a gente ajusta.</li>
+      </ul>
+      <div class="nums">
+        <div><strong data-n="18">0</strong><span>anos de prática clínica</span></div>
+        <div><strong data-n="45">0</strong><span>minutos na primeira consulta</span></div>
+        <div><strong data-n="0">0</strong><span>promessas de resultado</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section class="voices" aria-labelledby="vT">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow"><i></i> Relatos de pacientes (fictícios)</p>
+      <h2 id="vT">O que mais ouvimos <em>ao final da consulta.</em></h2>
+    </header>
+    <div class="vgrid" id="vgrid" tabindex="0" aria-label="Depoimentos, role para o lado em telas pequenas">
+      <figure class="v rv"><blockquote>“Saí com um plano de três coisas simples e uma lista do que eu NÃO precisava comprar. Nunca tinha acontecido.”</blockquote><figcaption><span class="av" style="--a:#f7d6c8">MS</span><b>Marina S.</b><small>acne adulta · 34 anos</small></figcaption></figure>
+      <figure class="v rv"><blockquote>“Perguntei se dava para ‘ficar com 25 de novo’. A doutora riu, explicou o que é possível e o resultado ficou natural.”</blockquote><figcaption><span class="av" style="--a:#dbe8df">RC</span><b>Renata C.</b><small>manchas · 47 anos</small></figcaption></figure>
+      <figure class="v rv"><blockquote>“Fui por causa de uma pinta e descobri que meu maior problema era protetor solar errado. Simples, direto, sem susto.”</blockquote><figcaption><span class="av" style="--a:#f3e6b8">PT</span><b>Paulo T.</b><small>check-up de pintas · 52 anos</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="faq" id="duvidas" aria-labelledby="fT">
+  <div class="wrap faq-grid">
+    <header class="rv">
+      <p class="eyebrow"><i></i> Dúvidas frequentes</p>
+      <h2 id="fT">Perguntas que <em>vale fazer</em> antes de decidir.</h2>
+    </header>
+    <div class="acc rv">
+      <details><summary>Preciso fazer procedimento para ser atendido?</summary><p>Não. Muita gente vem só para cuidar da pele no dia a dia, tratar acne, olhar pintas ou entender uma rotina. A parte estética é uma conversa, nunca uma obrigação.</p></details>
+      <details><summary>O resultado fica natural?</summary><p>Esse é o nosso critério principal. Trabalhamos com a menor quantidade que resolve e com retornos para ajuste. Ainda assim, resultados variam de pessoa para pessoa e não podem ser garantidos.</p></details>
+      <details><summary>Dói? Tem tempo de recuperação?</summary><p>Depende do procedimento. Usamos anestesia tópica quando indicado e explicamos, antes, o que esperar: vermelhidão, inchaço e quanto tempo costumam durar. Você decide se a agenda comporta.</p></details>
+      <details><summary>Quanto custa e como funciona o pagamento?</summary><p>Valores são informados na consulta, depois de entender o que você realmente precisa. Nada de orçamento por mensagem sem avaliação.</p></details>
+      <details><summary>Atendem gestantes e pessoas com pele sensível?</summary><p>Sim, com protocolos adaptados. Alguns procedimentos são adiados com segurança; dizemos isso com clareza e sugerimos alternativas.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AGENDAR ============ -->
+<section class="book" id="agendar" aria-labelledby="bT">
+  <div class="wrap book-grid">
+    <div class="book-copy rv">
+      <p class="eyebrow light"><i></i> Agendar</p>
+      <h2 id="bT">Vamos <em>olhar de perto</em> juntos?</h2>
+      <p>Conte um pouco do que te trouxe aqui. A recepção responde pelo WhatsApp, em horário comercial, com opções de data para a primeira avaliação.</p>
+      <dl class="info">
+        <div><dt>Endereço</dt><dd>Rua das Acácias, 120 · sala 42<br>(endereço fictício)</dd></div>
+        <div><dt>Horários</dt><dd>Seg a sex, 8h às 19h<br>Sáb, 8h às 12h</dd></div>
+      </dl>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <label>Seu nome<input type="text" id="fNome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required></label>
+      <label>O que te traz aqui?
+        <select id="fMot" name="motivo">
+          <option>Cuidar da pele no dia a dia</option>
+          <option>Acne</option>
+          <option>Manchas</option>
+          <option>Sinais de expressão / rejuvenescimento</option>
+          <option>Check-up de pintas</option>
+          <option>Ainda não sei, quero conversar</option>
+        </select>
+      </label>
+      <label>Melhor período
+        <select id="fPer" name="periodo"><option>Manhã</option><option>Tarde</option><option>Final do dia</option><option>Sábado</option></select>
+      </label>
+      <button class="btn btn-block" type="submit">Enviar pelo WhatsApp</button>
+      <p class="form-note">Ao enviar, abrimos o WhatsApp com sua mensagem pronta. Não pedimos dados de saúde por aqui.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="#inicio" aria-label="Lume, voltar ao topo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="4.2" fill="#ee7d5e"/></svg><span>Lume<small>dermatologia &amp; estética</small></span></a>
+      <nav aria-label="Rodapé"><a href="#camadas">A pele</a><a href="#mapa">Mapa do rosto</a><a href="#antes-depois">Antes e depois</a><a href="#consulta">Consulta</a><a href="#agendar">Agendar</a></nav>
+    </div>
+    <p class="demo"><strong>Site demonstrativo.</strong> Marca, profissionais, endereço, números e depoimentos são fictícios e servem apenas como exemplo de design. As ilustrações são esquemáticas e não representam resultados reais de nenhum tratamento. Procedimentos estéticos e dermatológicos exigem avaliação médica individual.</p>
+  </div>
+</footer>
+
+<a class="wafab" id="wafab" href="#agendar" data-wa="Olá! Gostaria de agendar uma avaliação na Lume." aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 8.6c.3 3 2.6 5.5 5.7 6.4l1.3-1.5-2-1-1 .6c-.8-.4-1.6-1.2-2-2l.6-1-1-2Z" fill="currentColor"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

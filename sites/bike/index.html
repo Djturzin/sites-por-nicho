@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tranco Bikes — monte a sua, regule a sua, pedale a sua</title>
+<meta name="description" content="Bicicletaria com configurador: escolha o tipo, o quadro pela sua altura, cor, grupo e acessórios e veja a bike mudar na hora. Oficina com agenda de revisão.">
+<meta name="theme-color" content="#ECE9E1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23FF4D1C%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+<a class="skip" href="#montar">Pular para o configurador</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#hero" aria-label="Tranco Bikes — início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="11" cy="27" r="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="31" cy="27" r="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 27 18 12h8l5 15M18 12l6 15H11" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <span>TRANCO<em>bikes</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#modelos">Modelos</a><a href="#montar">Monte a sua</a><a href="#oficina">Oficina</a><a href="#clube">Clube de domingo</a>
+  </nav>
+  <a class="btn btn-wa" href="https://wa.me/5500000000000" target="_blank" rel="noopener" data-wa>WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="hero">
+  <p class="hero-tag mono rv">Bicicletaria + oficina · fundada em 2014 (de mentirinha)</p>
+  <h1 class="hero-title"><span class="line"><span>Pedala</span></span><span class="line"><span>que o resto</span></span><span class="line"><span class="ol">se ajeita.</span></span></h1>
+  <p class="hero-sub rv">Aqui você monta a bike do seu jeito, vê ela ganhar forma na tela e leva pronta, regulada e com a chave de roda na mão. Sem papo de vendedor.</p>
+  <div class="hero-cta rv">
+    <a class="btn btn-big" href="#montar" data-go="#montar">Montar minha bike</a>
+    <a class="btn btn-ghost" href="#oficina" data-go="#oficina">Agendar revisão</a>
+  </div>
+  <div class="hero-road" aria-hidden="true">
+    <div class="hero-bike" id="heroBike"></div>
+    <div class="road-line"></div>
+  </div>
+  <div class="word-bg" aria-hidden="true">TRANCO</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track"><span>Entrega montada ✺ Revisão grátis em 30 dias ✺ Troca de câmara na hora ✺ Parcelamos em 10x ✺ Café na oficina ✺ </span><span>Entrega montada ✺ Revisão grátis em 30 dias ✺ Troca de câmara na hora ✺ Parcelamos em 10x ✺ Café na oficina ✺ </span></div></div>
+
+<!-- MODELOS: cards empilhados -->
+<section class="modelos" id="modelos">
+  <div class="sec-head">
+    <p class="mono kicker">01 / Modelos</p>
+    <h2 class="h2">Quatro jeitos de <span class="hl">fugir do trânsito.</span></h2>
+  </div>
+  <div class="stack" id="stack"></div>
+</section>
+
+<!-- MANIFESTO scrub -->
+<section class="manifesto" id="manifesto" aria-labelledby="mani-t">
+  <div class="mani-pin">
+    <p class="mono kicker" id="mani-t">Nosso jeito</p>
+    <p class="mani-text" id="maniText">Bike boa não é a mais cara da vitrine. É a que cabe no seu corpo, na sua rotina e no seu orçamento, e que você sente vontade de tirar da garagem toda manhã. A gente só tira o atrito do caminho.</p>
+  </div>
+</section>
+
+<!-- CONFIGURADOR -->
+<section class="cfg" id="montar">
+  <div class="sec-head">
+    <p class="mono kicker">02 / Configurador</p>
+    <h2 class="h2">Monte a sua. <span class="hl">A gente confere o quadro.</span></h2>
+  </div>
+  <div class="cfg-grid">
+    <div class="cfg-stage-wrap">
+      <div class="cfg-stage" id="stage">
+        <div class="blob" id="blob"></div>
+        <div class="stage-label mono" id="stageLabel">Urbana · Quadro M</div>
+        <div class="stage-bike" id="stageBike" role="img" aria-label="Pré-visualização da bicicleta montada"></div>
+        <div class="stage-floor"></div>
+      </div>
+      <div class="total-card">
+        <div>
+          <p class="mono small">Total estimado</p>
+          <p class="total" id="total" aria-live="polite">R$ 0</p>
+          <p class="small" id="parcel">ou 10x de R$ 0 sem juros</p>
+        </div>
+        <a class="btn btn-big" id="waCfg" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="cfg-panel">
+      <fieldset class="step">
+        <legend><b>1</b> Tipo de bike</legend>
+        <div class="opts opts-4" id="optType" role="radiogroup" aria-label="Tipo de bike"></div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><b>2</b> Tamanho do quadro</legend>
+        <label class="height" for="height">Sua altura: <output id="heightOut">172 cm</output></label>
+        <input type="range" id="height" min="148" max="200" value="172" step="1">
+        <p class="small hint" id="sizeHint">Pela sua altura, o quadro M é o ideal.</p>
+        <div class="opts opts-4" id="optSize" role="radiogroup" aria-label="Tamanho do quadro"></div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><b>3</b> Cor do quadro</legend>
+        <div class="swatches" id="optColor" role="radiogroup" aria-label="Cor do quadro"></div>
+        <p class="small" id="colorName"></p>
+      </fieldset>
+      <fieldset class="step">
+        <legend><b>4</b> Grupo (câmbio e freios)</legend>
+        <div class="opts opts-3" id="optGroup" role="radiogroup" aria-label="Grupo"></div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><b>5</b> Acessórios</legend>
+        <div class="accs" id="optAcc"></div>
+      </fieldset>
+      <ul class="breakdown" id="breakdown" aria-label="Resumo dos itens"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- OFICINA -->
+<section class="oficina" id="oficina">
+  <div class="of-grid">
+    <div class="of-left">
+      <p class="mono kicker">03 / Oficina</p>
+      <h2 class="h2">Ela está <span class="hl2">rangendo?</span> Traz aqui.</h2>
+      <p class="lead">Mecânicos que pedalam de verdade, peças originais e orçamento antes de apertar o primeiro parafuso. Escolha o serviço, o dia e o horário; a gente confirma pelo WhatsApp.</p>
+      <ol class="check" id="checkList">
+        <li>Quadro e garfo sem trincas</li><li>Rodas centradas e raios tensionados</li><li>Freios: pastilha, disco e cabo</li><li>Câmbio indexado e corrente medida</li><li>Caixa de direção e movimento central</li><li>Pneus, pressão e teste de rua</li>
+      </ol>
+      <div class="gear" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><g id="gearSvg" fill="none" stroke="currentColor" stroke-width="6"><circle cx="100" cy="100" r="54"/><circle cx="100" cy="100" r="16"/><path d="M100 6v28M100 166v28M6 100h28M166 100h28M39 39l20 20M141 141l20 20M161 39l-20 20M59 141l-20 20" stroke-linecap="round"/></g></svg>
+      </div>
+    </div>
+    <form class="sched" id="sched" onsubmit="return false">
+      <fieldset class="s-step"><legend>Qual serviço?</legend><div class="svc" id="svcList" role="radiogroup" aria-label="Serviço"></div></fieldset>
+      <fieldset class="s-step"><legend>Qual dia?</legend><div class="days" id="dayList" role="radiogroup" aria-label="Dia"></div></fieldset>
+      <fieldset class="s-step"><legend>Qual horário?</legend><div class="slots" id="slotList" role="radiogroup" aria-label="Horário"></div></fieldset>
+      <div class="s-step"><label for="nome" class="legend-like">Seu nome</label><input id="nome" type="text" placeholder="Como te chamamos?" autocomplete="given-name"></div>
+      <div class="s-sum"><p id="sSum" aria-live="polite"></p><a class="btn btn-big" id="waSched" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Agendar pelo WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+
+<!-- CLUBE -->
+<section class="clube" id="clube">
+  <div class="sec-head">
+    <p class="mono kicker">04 / Clube de domingo</p>
+    <h2 class="h2">Todo domingo, <span class="hl">7h, saindo da loja.</span></h2>
+    <p class="lead">Ritmo de conversa, parada pro café e ninguém fica pra trás. Quem não tem bike ainda empresta uma da oficina.</p>
+  </div>
+  <div class="routes" id="routes"></div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="voz" id="voz">
+  <div class="sec-head">
+    <p class="mono kicker">05 / Quem pedala</p>
+    <h2 class="h2">Gente de verdade <span class="hl">(fictícia, mas de verdade).</span></h2>
+  </div>
+  <div class="quotes">
+    <blockquote class="q q1 rv"><p>“Entrei achando que ia gastar o triplo. Saí com a urbana do tamanho certo e o Beto ainda regulou o banco na calçada.”</p><footer><span class="av">MC</span> Marina C. · vai de bike pro trabalho</footer></blockquote>
+    <blockquote class="q q2 rv"><p>“O configurador me poupou de uma discussão com meu marido. Mandei o resumo no zap e ele só respondeu: fechado.”</p><footer><span class="av">LP</span> Larissa P. · speed de fim de semana</footer></blockquote>
+    <blockquote class="q q3 rv"><p>“Revisão na terça, bike de volta na quarta e câmbio trocando marcha sem drama. A trilha agradece.”</p><footer><span class="av">RT</span> Rafael T. · MTB e barro</footer></blockquote>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-big" aria-hidden="true">TRANCO</div>
+  <div class="foot-grid">
+    <div><h3>Loja e oficina</h3><p>Rua das Pedaleiras, 123 · Centro<br>Seg a sex 9h–19h · Sáb 9h–15h<br>Domingo: só o clube, 7h</p></div>
+    <div><h3>Fala com a gente</h3><p>WhatsApp (placeholder): +55 00 0000-0000<br>oi@tranco.example</p><a class="btn btn-wa" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+    <div><h3>Segue o rolê</h3><p>@trancobikes (fictício)<br>Roteiros, dicas de manutenção e fotos de bike suja.</p></div>
+  </div>
+  <p class="demo">Site demonstrativo. A marca Tranco Bikes, os preços, números, endereços e depoimentos são fictícios e foram criados apenas para exibir o conceito.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

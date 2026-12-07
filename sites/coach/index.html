@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travessia · Mentoria de carreira e vida com Helena Duarte</title>
+<meta name="description" content="Mentoria individual para quem quer mudar de rota com clareza. Faça o teste de perfil e veja a trilha que a Travessia desenha para você.">
+<meta name="theme-color" content="#F3E7D2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="bar" id="bar" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Travessia, início">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 5 L24 20 L20 35 L16 20 Z" fill="var(--sun)"/><path d="M5 20 L20 16 L35 20 L20 24 Z" fill="currentColor" opacity=".35"/><circle cx="20" cy="20" r="2.2" fill="var(--paper)"/></svg>
+    <span>Travessia</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#metodo">Método</a>
+    <a href="#teste">Teste de perfil</a>
+    <a href="#trilha">Sua trilha</a>
+    <a href="#formatos">Formatos</a>
+    <a href="#relatos">Relatos</a>
+  </nav>
+  <a class="btn btn-sun sm" href="#teste">Fazer o teste</a>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+</header>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="#metodo">Método</a>
+  <a href="#teste">Teste de perfil</a>
+  <a href="#trilha">Sua trilha</a>
+  <a href="#formatos">Formatos</a>
+  <a href="#relatos">Relatos</a>
+  <a href="#conversa">Agendar conversa</a>
+</div>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="hero-stage">
+    <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="gSun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE29A"/><stop offset="1" stop-color="#EE7A45"/></radialGradient>
+        <radialGradient id="gHalo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD58A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD3DE"/><stop offset=".55" stop-color="#F6DDBB"/><stop offset="1" stop-color="#F3C7A0"/></linearGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#gSky)"/>
+      <g id="sunG"><circle cx="1010" cy="560" r="300" fill="url(#gHalo)"/><circle cx="1010" cy="560" r="112" fill="url(#gSun)"/></g>
+      <g class="cloud" id="cl1" opacity=".7"><path d="M180 200 q30 -34 70 -10 q26 -26 60 0 q38 -6 40 22 h-190 q-10 -8 20 -12z" fill="#FBF1E1"/></g>
+      <g class="cloud" id="cl2" opacity=".55"><path d="M760 130 q26 -28 60 -8 q22 -22 52 0 q32 -4 34 18 h-160 q-8 -6 14 -10z" fill="#FBF1E1"/></g>
+      <path id="h1" d="M0 640 C 160 560 300 600 440 540 C 580 480 700 560 860 520 C 1020 480 1200 560 1440 500 L1440 900 L0 900Z" fill="#D9A98B"/>
+      <path id="h2" d="M0 720 C 200 640 360 700 560 640 C 760 580 900 680 1100 630 C 1260 592 1360 640 1440 610 L1440 900 L0 900Z" fill="#8FA98F"/>
+      <path id="h3" d="M0 800 C 220 740 420 790 640 740 C 860 690 1060 770 1240 730 C 1340 710 1400 724 1440 716 L1440 900 L0 900Z" fill="#2F5A55"/>
+      <path d="M640 900 C 720 840 840 800 960 742 L1020 742 C 960 800 930 850 920 900Z" fill="#EBD9B8"/>
+      <path id="heroRoad" d="M780 900 C 840 840 930 800 990 742" fill="none" stroke="#C9553A" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 16"/>
+    </svg>
+    <div class="hero-in">
+      <p class="eyebrow">Mentoria de carreira e vida · Helena Duarte</p>
+      <h1 class="h1"><span class="ln"><span>Você já sabe</span></span> <span class="ln"><span>que quer mudar.</span></span> <span class="ln"><em><span>Falta o mapa.</span></em></span></h1>
+      <p class="lead">A Travessia é um espaço de conversa franca, plano pequeno e prática semanal para quem está num ponto de virada e quer escolher a próxima rota com calma, sem pressa e sem fórmula pronta.</p>
+      <div class="cta-row">
+        <a class="btn btn-sun" href="#teste">Descobrir meu perfil <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#metodo">Como funciona</a>
+      </div>
+      <p class="fine">Teste de 5 perguntas · cerca de 2 minutos · sem cadastro</p>
+    </div>
+    <div class="scrollcue" aria-hidden="true"><span></span>role</div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manif" id="manifesto" aria-label="Manifesto">
+  <div class="manif-pin">
+    <svg class="topo" viewBox="0 0 800 600" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <ellipse cx="400" cy="300" rx="90" ry="50"/><ellipse cx="400" cy="300" rx="150" ry="88"/><ellipse cx="400" cy="300" rx="215" ry="128"/><ellipse cx="400" cy="300" rx="285" ry="170"/><ellipse cx="400" cy="300" rx="360" ry="215"/><ellipse cx="400" cy="300" rx="440" ry="262"/><ellipse cx="400" cy="300" rx="520" ry="310"/>
+      </g>
+    </svg>
+    <p class="manif-text" id="manifText">Mudar de rota não é voltar ao zero. É olhar o que você já carrega, nomear o que importa agora e dar o próximo passo, um de cada vez. Eu não prometo atalhos. Prometo companhia, clareza e um plano que cabe na sua semana.</p>
+  </div>
+</section>
+
+<!-- ============ MÉTODO (cards empilhados) ============ -->
+<section class="metodo" id="metodo" aria-labelledby="mt-h">
+  <div class="wrap">
+    <p class="eyebrow">O método</p>
+    <h2 class="h2" id="mt-h">Três movimentos,<br><em>nessa ordem.</em></h2>
+  </div>
+  <div class="stack">
+    <article class="pc c1">
+      <span class="pc-n" aria-hidden="true">01</span>
+      <div class="pc-body">
+        <h3>Escutar</h3>
+        <p>Começamos pelo que está barulhento: dúvidas, cansaço, expectativas dos outros. Eu pergunto bastante e comento pouco. A ideia é você se ouvir com mais nitidez.</p>
+        <ul><li>Mapa de valores e energia</li><li>Linha do tempo da sua história</li><li>O que sobra quando tiramos o "deveria"</li></ul>
+      </div>
+      <svg class="pc-art" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="30" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="100" cy="100" r="58" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/><circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="2" opacity=".3"/><circle cx="100" cy="100" r="8" fill="var(--sun)"/></svg>
+    </article>
+    <article class="pc c2">
+      <span class="pc-n" aria-hidden="true">02</span>
+      <div class="pc-body">
+        <h3>Desenhar</h3>
+        <p>Com a clareza na mesa, montamos uma rota com etapas pequenas, prazos honestos e critérios para saber se está funcionando. Nada de plano de cinco anos que ninguém cumpre.</p>
+        <ul><li>Objetivo em uma frase</li><li>Três apostas de 30 dias</li><li>Combinados claros de acompanhamento</li></ul>
+      </div>
+      <svg class="pc-art" viewBox="0 0 200 200" aria-hidden="true"><path d="M20 160 C 60 160 60 100 100 100 S 140 40 180 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round"/><circle cx="20" cy="160" r="8" fill="currentColor"/><circle cx="180" cy="40" r="10" fill="var(--sun)"/></svg>
+    </article>
+    <article class="pc c3">
+      <span class="pc-n" aria-hidden="true">03</span>
+      <div class="pc-body">
+        <h3>Praticar</h3>
+        <p>A mudança acontece entre as sessões. Você testa, erra pequeno, ajusta e traz o que viu na prática. Eu ajudo a transformar tentativa em aprendizado, sem cobrança dura.</p>
+        <ul><li>Experimentos semanais</li><li>Registro leve do que aprendeu</li><li>Revisão do caminho a cada ciclo</li></ul>
+      </div>
+      <svg class="pc-art" viewBox="0 0 200 200" aria-hidden="true"><path d="M30 150 l30 -40 l28 22 l36 -62 l46 80z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M124 70 v-34 l22 8 l-22 9" fill="var(--sun)"/></svg>
+    </article>
+  </div>
+</section>
+
+<!-- ============ TESTE ============ -->
+<section class="quiz" id="teste" aria-labelledby="q-h">
+  <div class="wrap quiz-grid">
+    <div class="quiz-intro">
+      <p class="eyebrow on-dark">Teste de perfil</p>
+      <h2 class="h2" id="q-h">Cinco perguntas<br>para achar <em>seu ponto de partida.</em></h2>
+      <p>Não existe resposta certa. O teste é só um jeito gentil de começar a conversa: ele identifica o seu momento e monta a trilha que aparece logo abaixo.</p>
+      <svg class="compass" id="compass" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+        <circle cx="80" cy="80" r="74" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+        <circle cx="80" cy="80" r="62" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6" opacity=".5"/>
+        <g id="needle"><path d="M80 18 L90 80 L80 142 L70 80Z" fill="#fff" opacity=".18"/><path d="M80 18 L90 80 L70 80Z" fill="var(--sun)"/></g>
+        <circle cx="80" cy="80" r="4" fill="var(--paper)"/>
+        <text x="80" y="13" text-anchor="middle" font-size="10" fill="currentColor" font-family="Figtree">N</text>
+      </svg>
+    </div>
+
+    <div class="qcard" id="qcard">
+      <div class="qhead">
+        <span class="qcount" id="qcount" aria-live="polite">Pergunta 1 de 5</span>
+        <div class="qdots" id="qdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="qbody" id="qbody">
+        <h3 class="qtitle" id="qtitle" tabindex="-1"></h3>
+        <div class="qopts" id="qopts" role="group" aria-labelledby="qtitle"></div>
+      </div>
+      <div class="qfoot">
+        <button class="linkbtn" id="qback" type="button" disabled>← Voltar</button>
+        <span class="qhint">Escolha a que mais soa como você hoje.</span>
+      </div>
+
+      <div class="qload" id="qload" hidden aria-live="polite"><div class="spinner" aria-hidden="true"></div><p>Desenhando sua trilha…</p></div>
+
+      <div class="qres" id="qres" hidden tabindex="-1">
+        <p class="eyebrow">Seu perfil</p>
+        <h3 class="res-name" id="resName"></h3>
+        <p class="res-desc" id="resDesc"></p>
+        <div class="res-tags" id="resTags"></div>
+        <div class="cta-row">
+          <a class="btn btn-sun" href="#trilha" id="resGo">Ver minha trilha <span aria-hidden="true">↓</span></a>
+          <button class="btn btn-line" id="qredo" type="button">Refazer o teste</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRILHA ============ -->
+<section class="trail" id="trilha" aria-labelledby="tr-h">
+  <div class="wrap">
+    <div class="trail-head">
+      <p class="eyebrow">Sua trilha</p>
+      <h2 class="h2" id="tr-h">Perfil <em id="trName">Bússola</em>: cinco paradas, um passo de cada vez.</h2>
+      <p class="trail-note" id="trNote">Esta é uma trilha de exemplo. <a href="#teste">Faça o teste</a> para ver a sua.</p>
+    </div>
+    <div class="road" id="road">
+      <svg class="road-svg" id="roadSvg" aria-hidden="true" focusable="false">
+        <path id="roadGhost" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" opacity=".4"/>
+        <path id="roadBase" fill="none" stroke="var(--road)" stroke-width="16" stroke-linecap="round" opacity="0"/>
+        <path id="roadDrawn" fill="none" stroke="var(--pc)" stroke-width="6" stroke-linecap="round"/>
+        <g id="traveler"><circle r="16" fill="var(--pc)" opacity=".22"/><circle r="8" fill="var(--pc)" stroke="var(--paper)" stroke-width="3"/></g>
+      </svg>
+      <ol class="stops" id="stops"></ol>
+      <div class="flag" id="flag"><span>Seu próximo capítulo</span></div>
+    </div>
+    <div class="trail-end">
+      <p>Cada trilha é só um rascunho. Na primeira conversa a gente ajusta paradas, ritmo e tempo disponível ao que cabe na sua vida real.</p>
+      <a class="btn btn-sun" href="#conversa">Conversar sobre minha trilha</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMATOS ============ -->
+<section class="formatos" id="formatos" aria-labelledby="fm-h">
+  <div class="wrap">
+    <p class="eyebrow">Formatos</p>
+    <h2 class="h2" id="fm-h">Escolha o ritmo<br>que cabe <em>na sua vida.</em></h2>
+    <div class="fm-grid">
+      <article class="fm">
+        <p class="fm-k">Para começar</p>
+        <h3>Sessão de clareza</h3>
+        <p class="fm-p">90 minutos online, um tema, um plano de próximos passos por escrito.</p>
+        <p class="fm-v"><span>R$</span> 290</p>
+        <ul><li>Roteiro prévio de reflexão</li><li>Resumo da conversa em até 48 h</li><li>Um retorno rápido por mensagem</li></ul>
+        <a class="btn btn-line" href="#conversa">Quero esta</a>
+      </article>
+      <article class="fm hot">
+        <span class="fm-badge">Mais procurado</span>
+        <p class="fm-k">Para atravessar</p>
+        <h3>Jornada de 12 semanas</h3>
+        <p class="fm-p">Seis encontros quinzenais, trilha do seu perfil e acompanhamento entre as sessões.</p>
+        <p class="fm-v"><span>R$</span> 2.400 <small>ou 6x sem juros</small></p>
+        <ul><li>6 sessões de 60 minutos</li><li>Experimentos semanais combinados</li><li>Canal de apoio em dias úteis</li><li>Encerramento com plano dos 90 dias seguintes</li></ul>
+        <a class="btn btn-sun" href="#conversa">Quero a jornada</a>
+      </article>
+      <article class="fm">
+        <p class="fm-k">Para ir junto</p>
+        <h3>Roda em grupo</h3>
+        <p class="fm-p">Grupo fechado de 8 pessoas, quatro encontros ao vivo e troca de experiências.</p>
+        <p class="fm-v"><span>R$</span> 690</p>
+        <ul><li>4 encontros de 2 horas</li><li>Material de apoio em PDF</li><li>Grupo com sigilo combinado</li></ul>
+        <a class="btn btn-line" href="#conversa">Quero entrar</a>
+      </article>
+    </div>
+    <p class="fm-note">Valores ilustrativos deste site demonstrativo. Mentoria não substitui terapia, tratamento de saúde mental ou aconselhamento financeiro e jurídico.</p>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="sobre" id="sobre" aria-labelledby="sb-h">
+  <div class="wrap sobre-grid">
+    <div class="sobre-art" aria-hidden="true">
+      <svg viewBox="0 0 400 480" focusable="false">
+        <rect width="400" height="480" rx="200" ry="200" fill="#E9D3B3"/>
+        <circle cx="270" cy="150" r="54" fill="#F2A55C"/>
+        <path d="M0 330 C 80 290 140 330 220 300 C 300 270 340 300 400 280 L400 480 L0 480Z" fill="#8FA98F"/>
+        <path d="M0 390 C 100 350 180 400 260 370 C 330 345 370 360 400 350 L400 480 L0 480Z" fill="#2F5A55"/>
+        <g transform="translate(150 250)"><circle cx="30" cy="22" r="22" fill="#1E2145"/><path d="M-10 118 C -10 70 8 54 30 54 C 52 54 70 70 70 118Z" fill="#1E2145"/></g>
+      </svg>
+      <span class="sobre-tag">Helena Duarte</span>
+    </div>
+    <div class="sobre-txt">
+      <p class="eyebrow">Quem conduz</p>
+      <h2 class="h2" id="sb-h">Quinze anos em empresas.<br><em>Hoje, ouvindo gente.</em></h2>
+      <p>Trabalhei em operações e gestão de pessoas antes de entender que minha parte favorita do trabalho era sentar com alguém e ajudar a enxergar a próxima porta. Hoje acompanho pessoas em transição de carreira, retomada profissional e primeiras lideranças.</p>
+      <p>Sou formada em Psicologia, com formação em coaching e mentoria. Não atendo clínica: meu trabalho é prático, voltado a decisões e ações, e sempre combinado com você, sem receita única.</p>
+      <ul class="nums">
+        <li><b data-n="480" data-s="+">0</b><span>conversas conduzidas</span></li>
+        <li><b data-n="15" data-s="">0</b><span>anos de estrada</span></li>
+        <li><b data-n="92" data-s="%">0</b><span>recomendariam a um amigo</span></li>
+      </ul>
+      <p class="fine-dark">Números ilustrativos de site demonstrativo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RELATOS ============ -->
+<section class="relatos" id="relatos" aria-labelledby="rl-h">
+  <div class="wrap">
+    <div class="rl-head">
+      <div>
+        <p class="eyebrow">Relatos</p>
+        <h2 class="h2" id="rl-h">Quem já fez <em>a travessia.</em></h2>
+      </div>
+      <div class="rl-ctrl">
+        <button class="round" id="rlPrev" type="button" aria-label="Relato anterior">←</button>
+        <button class="round" id="rlNext" type="button" aria-label="Próximo relato">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="rl-track" id="rlTrack" tabindex="0" aria-label="Relatos de clientes, role para o lado">
+    <figure class="note n1"><blockquote>Eu achava que precisava de coragem para largar tudo. Descobri que precisava de um plano pequeno para o primeiro mês. Foi isso que a gente fez.</blockquote><figcaption><b>Marina S.</b> · analista em transição para UX</figcaption></figure>
+    <figure class="note n2"><blockquote>Cheguei cansada e cheia de opiniões dos outros. Saí com três decisões minhas e uma semana de teste já marcada na agenda.</blockquote><figcaption><b>Renata P.</b> · retomada profissional</figcaption></figure>
+    <figure class="note n3"><blockquote>Virei gestor de uma hora para outra. As sessões me deram palavras para conversar com o time e menos medo de errar.</blockquote><figcaption><b>Lucas A.</b> · primeira liderança</figcaption></figure>
+    <figure class="note n4"><blockquote>Não teve milagre e eu agradeço por isso. Teve escuta, tarefa de casa e retorno honesto. Em três meses eu estava em outro lugar.</blockquote><figcaption><b>Camila R.</b> · mudança de área</figcaption></figure>
+    <figure class="note n5"><blockquote>O teste de perfil me fez rir porque acertou em cheio. A trilha virou o quadro que ficou colado na minha parede.</blockquote><figcaption><b>Diego F.</b> · empreendedor iniciante</figcaption></figure>
+  </div>
+  <p class="wrap fine-dark">Depoimentos fictícios, criados para este site demonstrativo.</p>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq" aria-labelledby="fq-h">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="eyebrow">Dúvidas</p>
+      <h2 class="h2" id="fq-h">Antes de<br><em>começar.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>Mentoria é a mesma coisa que terapia?</summary><p>Não. A terapia cuida de questões emocionais e de saúde mental com profissional habilitado. A mentoria é prática e voltada a decisões e ações. Se perceber que precisa de cuidado terapêutico, eu aviso e indico caminhos.</p></details>
+      <details><summary>Vocês garantem resultado?</summary><p>Não prometo resultado, porque ele depende de muita coisa fora da sessão. O que garanto é método, escuta e acompanhamento sério. O seu esforço entre os encontros faz a maior diferença.</p></details>
+      <details><summary>Preciso saber exatamente o que quero?</summary><p>De jeito nenhum. Muita gente chega com mais perguntas do que respostas. Esse é justamente o ponto de partida.</p></details>
+      <details><summary>Como funcionam as sessões?</summary><p>São online, por vídeo, com horário combinado. Você recebe um roteiro antes e um resumo depois, com os próximos passos por escrito.</p></details>
+      <details><summary>E se eu quiser pausar no meio?</summary><p>Tudo bem. A jornada tem flexibilidade de remarcação e a gente conversa sobre o melhor ritmo sempre que a vida apertar.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONVERSA ============ -->
+<section class="final" id="conversa" aria-labelledby="fn-h">
+  <svg class="final-art" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <path d="M0 260 C 240 190 420 270 700 220 C 980 170 1180 250 1440 200 L1440 400 L0 400Z" fill="#8FA98F" opacity=".6"/>
+    <path d="M0 320 C 260 270 480 330 760 290 C 1040 250 1220 310 1440 280 L1440 400 L0 400Z" fill="#2F5A55"/>
+  </svg>
+  <div class="wrap final-in">
+    <p class="eyebrow on-dark">Primeira conversa</p>
+    <h2 class="h2" id="fn-h">Vamos olhar o seu mapa<br><em>juntos?</em></h2>
+    <p class="final-p">Mande uma mensagem e combinamos uma conversa inicial de 20 minutos, sem custo e sem compromisso. Se você já fez o teste, eu levo seu perfil no recado.</p>
+    <a class="btn btn-sun big" id="waBtn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <p class="final-s" id="waHint">Resposta em até um dia útil.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-brand">Travessia <span>· mentoria de carreira e vida</span></p>
+    <p class="demo"><strong>Site demonstrativo.</strong> Marca, profissional, números, valores e depoimentos são fictícios e foram criados apenas para exibir um modelo de página. Mentoria não substitui acompanhamento psicológico, médico, financeiro ou jurídico.</p>
+    <p class="foot-c">© 2026 Travessia (fictícia) · WhatsApp ilustrativo +55 00 0000-0000</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

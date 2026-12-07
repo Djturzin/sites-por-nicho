@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noite Sonora · Banda ao vivo para casamentos, festas e eventos</title>
+<meta name="description" content="Banda ao vivo com repertório sob medida, som e luz próprios. Monte o setlist do seu evento e peça a proposta em 24h.">
+<meta name="theme-color" content="#090612">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header class="top">
+  <a class="brand" href="#t01" data-go="t01" aria-label="Noite Sonora, início"><i></i>Noite Sonora</a>
+  <nav class="tnav" aria-label="Principal">
+    <a href="#t02" data-go="t02">Repertório</a><a href="#t03" data-go="t03">Formatos</a><a href="#t04" data-go="t04">Palco</a><a href="#t05" data-go="t05">Agenda</a><a href="#t07" data-go="t07">Aplausos</a>
+  </nav>
+  <div class="top-r">
+    <a class="btn sm hide-m" href="#t06" data-go="t06">Montar setlist</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span>Faixas</span><b></b></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Lista de faixas" aria-hidden="true">
+  <p class="menu-k">Álbum · Noite Sonora ao vivo</p>
+  <ol id="menuList"></ol>
+</nav>
+
+<main id="main">
+
+<!-- 01 -->
+<section class="track hero" id="t01" data-title="Intro">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="k"><span class="dot"></span>Faixa 01 · Intro · Banda ao vivo para eventos</p>
+    <h1>Som que faz<br>o salão <em>parar</em><br>e cantar junto.</h1>
+    <p class="lead">Repertório, energia e profissionalismo do soundcheck ao último bis. A gente transforma o seu casamento, festa ou bar numa noite que ninguém esquece (e que ninguém quer que acabe).</p>
+    <div class="cta-row">
+      <a class="btn" href="#t06" data-go="t06">Montar o setlist do meu evento</a>
+      <a class="btn ghost" href="#t02" data-go="t02">Ouvir repertório</a>
+    </div>
+    <dl class="spec">
+      <div><dt>+400</dt><dd>shows</dd></div>
+      <div><dt>12</dt><dd>anos de estrada</dd></div>
+      <div><dt>6</dt><dd>músicos no palco</dd></div>
+    </dl>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">role para dar o play</div>
+</section>
+
+<!-- 02 -->
+<section class="track t-rep" id="t02" data-title="Repertório">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap">
+    <header class="th"><span class="num">02</span><div><p class="k">Repertório</p><h2>Mais de 300 músicas.<br>Você escolhe o clima.</h2></div></header>
+    <p class="sub">Abra uma faixa para ver onde ela funciona melhor. Use os filtros para descobrir o que toca na cerimônia, no jantar ou quando a pista pede mais.</p>
+    <div class="filters" id="repFilters" role="group" aria-label="Filtrar por momento"></div>
+    <ol class="tl" id="tracklist"></ol>
+    <p class="note">Sem tempo para lista? Mande as suas favoritas, a gente encaixa. Pedido especial não é problema, é regra da casa.</p>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="track t-fmt alt" id="t03" data-title="Formatos">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap split">
+    <div class="sticky-l">
+      <header class="th"><span class="num">03</span><div><p class="k">Casamentos &amp; festas</p><h2>O formato certo para o tamanho da sua noite.</h2></div></header>
+      <p class="sub">Cada evento pede uma intensidade. A gente conversa, entende o público e indica o formato que entrega mais emoção pelo seu orçamento.</p>
+      <a class="btn ghost" href="#t06" data-go="t06">Já sei o que quero</a>
+    </div>
+    <div class="fmt-stack">
+      <article class="fmt"><span class="tag">Cerimônia</span><h3>Voz &amp; violão</h3><p>Dois músicos, repertório delicado e arranjos que arrepiam na entrada. Chegamos, afinamos e desaparecemos na paisagem até a hora do beijo.</p><ul><li>1 a 2 músicos</li><li>Som compacto</li><li>Até 150 convidados</li></ul></article>
+      <article class="fmt"><span class="tag">Jantar &amp; coquetel</span><h3>Trio acústico</h3><p>Conversa fluindo, taça na mão e uma trilha que acompanha sem atrapalhar. Dá para pedir um "parabéns" surpresa no meio da noite.</p><ul><li>3 músicos</li><li>MPB, jazz e pop suave</li><li>Volume de ambiente</li></ul></article>
+      <article class="fmt hot"><span class="tag">Pista &amp; festa</span><h3>Banda completa</h3><p>Seis músicos, metais opcionais, luz cênica e leitura de pista em tempo real. É aqui que o salão vira show e ninguém sobra na mesa.</p><ul><li>6 músicos + técnico</li><li>Som e luz próprios</li><li>3 a 4 horas de música</li></ul></article>
+      <article class="fmt"><span class="tag">Bar &amp; corporativo</span><h3>Pocket show</h3><p>Um show enxuto, de 60 a 90 minutos, para inauguração, confraternização ou happy hour. Energia de palco em espaço pequeno.</p><ul><li>4 músicos</li><li>Montagem rápida</li><li>Repertório da marca</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="track t-stage" id="t04" data-title="Palco">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap">
+    <header class="th"><span class="num">04</span><div><p class="k">Estrutura</p><h2>Do palco ao último cabo, tudo é nosso.</h2></div></header>
+    <p class="sub">Toque em cada ponto do mapa de palco. É assim que a gente chega ao seu evento: montado, testado e sem dor de cabeça para você ou para o cerimonial.</p>
+    <div class="stage-grid">
+      <figure class="plot">
+        <svg id="plot" viewBox="0 0 600 360" role="group" aria-label="Mapa de palco interativo">
+          <defs><linearGradient id="gst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".05"/></linearGradient></defs>
+          <path d="M40 60 H560 L590 330 H10 Z" fill="url(#gst)" stroke="rgba(243,238,252,.28)" stroke-dasharray="6 6"/>
+          <text x="300" y="350" text-anchor="middle" class="pl-lbl">PÚBLICO</text>
+          <g id="plotPts"></g>
+        </svg>
+      </figure>
+      <div class="plot-info" id="plotInfo" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="track t-agenda alt" id="t05" data-title="Agenda">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap">
+    <header class="th"><span class="num">05</span><div><p class="k">Agenda</p><h2>Datas que já têm palco. E as que ainda têm lugar.</h2></div></header>
+    <p class="sub">Um ingresso por data. Se a sua está livre, a gente reserva com sinal e contrato digital. Exemplo ilustrativo de como a agenda aparece para você.</p>
+    <div class="tickets" id="tickets"></div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="track t-set" id="t06" data-title="Seu setlist">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap">
+    <header class="th"><span class="num">06</span><div><p class="k">Monte o setlist</p><h2>Escolha os momentos. A gente cuida da trilha.</h2></div></header>
+    <p class="sub">Marque o que você quer no seu evento. O resumo vira uma mensagem pronta para o nosso WhatsApp, sem formulário chato.</p>
+    <div class="builder">
+      <form class="bf" id="bf" onsubmit="return false">
+        <fieldset><legend>1 · Tipo de evento</legend>
+          <div class="chips" data-single="evt" id="evtChips"></div></fieldset>
+        <fieldset><legend>2 · Momentos com música ao vivo</legend>
+          <div class="chips" data-multi="moments" id="momChips"></div></fieldset>
+        <fieldset><legend>3 · Estilos que combinam com vocês</legend>
+          <div class="chips" data-multi="styles" id="styChips"></div></fieldset>
+        <div class="row2">
+          <label>Data prevista<input type="text" id="fDate" placeholder="ex.: 14/03/2027" autocomplete="off"></label>
+          <label>Convidados (aprox.)<input type="number" id="fGuests" min="10" max="5000" placeholder="ex.: 150" inputmode="numeric"></label>
+        </div>
+      </form>
+      <aside class="paper" aria-live="polite">
+        <p class="paper-h">SETLIST · <span id="pEvt">seu evento</span></p>
+        <ol id="pList"></ol>
+        <p class="paper-m" id="pMeta"></p>
+        <a class="btn full" id="sendWa" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Enviar setlist pelo WhatsApp</a>
+        <small>Sem compromisso. Respondemos com proposta em até 24h.</small>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="track t-apl alt" id="t07" data-title="Aplausos">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap">
+    <header class="th"><span class="num">07</span><div><p class="k">Aplausos &amp; bastidores</p><h2>Quem dançou, indica.</h2></div></header>
+    <div class="apl">
+      <div class="quote-box">
+        <blockquote id="qText"></blockquote>
+        <p class="who" id="qWho"></p>
+        <div class="q-ctl"><div class="dots" id="qDots" role="tablist" aria-label="Depoimentos"></div></div>
+        <p class="ill">Depoimentos ilustrativos.</p>
+      </div>
+      <div class="faq" id="faq">
+        <h3>Bastidores · dúvidas comuns</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="track t-bis" id="t08" data-title="Bis">
+  <div class="curtain" aria-hidden="true"><i class="cl"></i><i class="cr"></i></div>
+  <div class="wrap bis-in">
+    <p class="k">Faixa 08 · Bis</p>
+    <h2>Vamos fazer a sua noite <em>soar épica.</em></h2>
+    <p class="sub">Reserve a data antes que alguém reserve. Conte o básico e respondemos em até 24 horas, de gente para gente.</p>
+    <a class="btn big" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20consultar%20a%20disponibilidade%20da%20banda%20Noite%20Sonora." target="_blank" rel="noopener">Consultar disponibilidade</a>
+    <footer class="foot">
+      <p><b>Noite Sonora</b> · Banda &amp; Produção</p>
+      <p>Site demonstrativo, criado para fins de apresentação. Números, datas, preços, depoimentos e contatos são ilustrativos e não representam clientes ou eventos reais.</p>
+    </footer>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 0 1 16 5.4Zm-4 5.2c-.3 0-.7.1-1 .5-.4.4-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.300 2.600 4.100 6.400 5.600 3.100 1.200 3.700 1 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.3-1.600.2-1.800-.1-.2-.4-.3-.8-.5l-2.700-1.300c-.4-.1-.6-.2-.9.200-.3.400-1 1.300-1.200 1.500-.2.300-.4.300-.8.100-.4-.2-1.600-.6-3-1.900-1.100-1-1.900-2.300-2.100-2.700-.2-.4 0-.6.200-.8l.6-.7c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1.200-3c-.3-.7-.6-.7-.9-.7Z"/></svg>
+</a>
+
+<div class="player" id="player" role="region" aria-label="Player das faixas">
+  <div class="pbar" id="pbar" aria-hidden="true"><i id="pfill"></i><span id="pticks"></span></div>
+  <div class="pc">
+    <button class="pb" id="prev" aria-label="Faixa anterior"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6 5h2v14H6zM20 5v14L9.500 12z"/></svg></button>
+    <button class="pb play" id="play" aria-label="Tocar automaticamente" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.500v15l12-7.500z"/></svg><svg class="i-pause" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <button class="pb" id="next" aria-label="Próxima faixa"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M16 5h2v14h-2zM4 5v14l10.500-7z"/></svg></button>
+    <div class="pinfo"><span class="pn" id="pNum">01 / 08</span><strong id="pName">Intro</strong></div>
+    <canvas id="mini" width="160" height="40" aria-hidden="true"></canvas>
+    <a class="btn sm pcta" href="#t06" data-go="t06">Setlist</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body></html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forja · Personal trainer e nutrição esportiva</title>
+<meta name="description" content="Treino e dieta que cabem na sua vida real. Monte seu plano semanal na hora e fale com o personal pelo WhatsApp.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M10 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dumb" viewBox="0 0 24 24"><path d="M2 9v6M5 6v12M19 6v12M22 9v6M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-macro" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15 2.5A9 9 0 0 1 21.5 9H15z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H10l-5 4v-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.3A9.5 9.5 0 1 0 12 2.5zm5.3 13.4c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.300 2.400 1.500.3.1.500.1.600-.1l.8-1c.2-.2.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.100 1.300z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- HUD fixo -->
+<header class="hud" id="hud">
+  <a class="hud-brand" href="#inicio" data-nav>FORJA<i></i></a>
+  <nav class="hud-links" aria-label="Navegação principal">
+    <a href="#plano" data-nav>Plano</a><a href="#treino" data-nav>Treino</a><a href="#macros" data-nav>Macros</a><a href="#evolucao" data-nav>Evolução</a><a href="#contato" data-nav>Contato</a>
+  </nav>
+  <div class="hud-stats" aria-label="Painel de progresso">
+    <div class="stat"><span>Semana</span><b id="hudWeek">01</b></div>
+    <div class="stat"><span>Dia</span><b><em id="hudDay">1</em><small>/90</small></b></div>
+    <div class="stat hot"><span>Streak</span><b><svg class="ico"><use href="#i-bolt"/></svg><em id="hudStreak">12</em></b></div>
+  </div>
+  <a class="btn sm hud-cta" href="https://wa.me/5500000000000?text=Oi!%20Quero%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener">Avaliação</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mmenu"><i></i><i></i><i></i></button>
+  <div class="hud-bar" aria-hidden="true"><i id="hudBar"></i></div>
+</header>
+<div class="mmenu" id="mmenu" hidden>
+  <a href="#inicio" data-nav>Início</a><a href="#plano" data-nav>Monte seu plano</a><a href="#treino" data-nav>Treino do dia</a><a href="#macros" data-nav>Calorias e proteína</a><a href="#evolucao" data-nav>Evolução</a><a href="#contato" data-nav>Contato</a>
+  <a class="btn wide" href="https://wa.me/5500000000000?text=Oi!%20Quero%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener">Avaliação gratuita</a>
+</div>
+
+<!-- Dock: sidebar no desktop, tab bar no mobile -->
+<nav class="dock" aria-label="Seções">
+  <a href="#inicio" data-nav class="on"><svg class="ico"><use href="#i-bolt"/></svg><span>Início</span></a>
+  <a href="#plano" data-nav><svg class="ico"><use href="#i-plan"/></svg><span>Plano</span></a>
+  <a href="#treino" data-nav><svg class="ico"><use href="#i-dumb"/></svg><span>Treino</span></a>
+  <a href="#macros" data-nav><svg class="ico"><use href="#i-macro"/></svg><span>Macros</span></a>
+  <a href="#evolucao" data-nav><svg class="ico"><use href="#i-chart"/></svg><span>Evolução</span></a>
+  <a href="#contato" data-nav><svg class="ico"><use href="#i-chat"/></svg><span>Falar</span></a>
+</nav>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Oi!%20Vi%20o%20site%20da%20Forja%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg class="ico"><use href="#i-wa"/></svg><span>WhatsApp</span>
+</a>
+
+<main id="app">
+
+<!-- 1. HERO / contador -->
+<section class="hero-wrap" id="inicio">
+  <div class="hero" id="hero">
+    <div class="hero-copy">
+      <p class="tag"><b>01</b> Personal trainer · Nutrição esportiva</p>
+      <h1>Treino e dieta que <em>cabem</em> na sua vida real.</h1>
+      <p class="lead">Sem dieta maluca e sem treino de 2 horas. Um plano feito para a sua rotina, com alguém do lado para você ver o resultado e <strong>manter</strong>.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#plano" data-nav>Monte seu plano <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="https://wa.me/5500000000000?text=Oi!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener">Avaliação gratuita</a>
+      </div>
+      <ul class="chips"><li>Treino + dieta</li><li>Acompanhamento diário</li><li>Presencial ou online</li></ul>
+    </div>
+
+    <div class="counter" id="counter" aria-live="off">
+      <div class="counter-mode" role="tablist" aria-label="Modo do contador">
+        <button role="tab" class="on" data-mode="reps" aria-selected="true">Repetições</button>
+        <button role="tab" data-mode="plank" aria-selected="false">Prancha</button>
+      </div>
+      <div class="ring-box">
+        <svg viewBox="0 0 100 100" class="ring-big" aria-hidden="true">
+          <circle class="trk" cx="50" cy="50" r="46"/>
+          <circle class="val" id="ringBig" cx="50" cy="50" r="46" pathLength="100"/>
+        </svg>
+        <div class="num" id="num" role="status" aria-label="Contador">00</div>
+        <div class="unit" id="unit">reps · meta 30</div>
+      </div>
+      <div class="counter-ctl">
+        <button class="btn sm" id="btnPlus">+1 rep</button>
+        <button class="btn sm ghost" id="btnMinus" aria-label="Menos uma repetição">−1</button>
+        <button class="btn sm ghost" id="btnReset">Zerar</button>
+      </div>
+      <p class="counter-hint" id="counterHint">Clique, aperte espaço ou role a página: cada rolada conta uma repetição.</p>
+      <div class="flash" id="flash" aria-hidden="true">Série completa</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. PLANO -->
+<section class="panel" id="plano">
+  <div class="head"><span class="num-tag">02</span><h2>Monte seu <em>plano</em></h2><p>Três escolhas, um plano semanal na hora. É um ponto de partida: na avaliação eu ajusto tudo com você.</p></div>
+  <div class="plan-grid">
+    <form class="builder" id="builder" onsubmit="return false">
+      <fieldset>
+        <legend>1 · Objetivo</legend>
+        <div class="seg" data-key="goal">
+          <button type="button" data-v="emagrecer" class="on">Emagrecer</button>
+          <button type="button" data-v="hipertrofia">Hipertrofia</button>
+          <button type="button" data-v="saude">Saúde</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>2 · Dias por semana <b id="daysOut">4</b></legend>
+        <div class="seg days" data-key="days">
+          <button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4" class="on">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>3 · Tempo por treino</legend>
+        <div class="seg" data-key="time">
+          <button type="button" data-v="30">30′</button><button type="button" data-v="45" class="on">45′</button><button type="button" data-v="60">60′</button><button type="button" data-v="90">90′</button>
+        </div>
+      </fieldset>
+      <div class="summary" id="planSummary"></div>
+      <a class="btn wide" id="planWa" href="#" target="_blank" rel="noopener">Enviar meu plano no WhatsApp <span aria-hidden="true">→</span></a>
+      <p class="fine">Abre o WhatsApp com a sua seleção já escrita. Nada é enviado sem você apertar enviar.</p>
+    </form>
+    <div class="week" id="week" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 3. TREINO DO DIA -->
+<section class="panel alt" id="treino">
+  <div class="head"><span class="num-tag">03</span><h2>Treino do <em>dia</em></h2><p>É assim que você recebe: cartões objetivos, séries para marcar, sem planilha. Toque nas séries conforme faz.</p></div>
+  <div class="day-grid">
+    <aside class="day-side">
+      <div class="day-ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="val" id="dayRing" cx="60" cy="60" r="52" pathLength="100"/></svg>
+        <div><b id="dayPct">0%</b><span>do treino</span></div>
+      </div>
+      <h3>Quinta · Full body</h3>
+      <p class="mut">5 exercícios · ~45 min · carga moderada, técnica primeiro.</p>
+      <p class="done-msg" id="doneMsg" hidden>Treino fechado. Streak +1, bebe água e come bem hoje.</p>
+      <button class="btn ghost sm" id="dayReset">Reiniciar treino</button>
+    </aside>
+    <div class="ex-list" id="exList"></div>
+  </div>
+</section>
+
+<!-- 4. CALCULADORA -->
+<section class="panel" id="macros">
+  <div class="head"><span class="num-tag">04</span><h2>Calorias e <em>proteína</em></h2><p>Uma estimativa rápida para ter noção de ordem de grandeza. Sem fórmula mágica.</p></div>
+  <div class="calc-grid">
+    <form class="calc" id="calc" onsubmit="return false">
+      <div class="row2">
+        <label>Sexo
+          <div class="seg" data-key="sex"><button type="button" data-v="m" class="on">Masc.</button><button type="button" data-v="f">Fem.</button></div>
+        </label>
+        <label>Idade <input type="number" id="cAge" value="30" min="16" max="80" inputmode="numeric"></label>
+      </div>
+      <div class="row2">
+        <label>Peso (kg) <input type="number" id="cW" value="75" min="35" max="200" inputmode="decimal"></label>
+        <label>Altura (cm) <input type="number" id="cH" value="172" min="130" max="215" inputmode="numeric"></label>
+      </div>
+      <label>Nível de atividade
+        <select id="cAct">
+          <option value="1.2">Sedentário (pouco ou nenhum treino)</option>
+          <option value="1.375">Leve (1 a 3 treinos/sem)</option>
+          <option value="1.55" selected>Moderado (3 a 5 treinos/sem)</option>
+          <option value="1.725">Intenso (6 a 7 treinos/sem)</option>
+        </select>
+      </label>
+      <label>Objetivo
+        <div class="seg" data-key="cgoal"><button type="button" data-v="cut">Emagrecer</button><button type="button" data-v="keep" class="on">Manter</button><button type="button" data-v="bulk">Ganhar</button></div>
+      </label>
+    </form>
+    <div class="result">
+      <div class="big-kcal"><span>Meta diária estimada</span><b><em id="rKcal">0</em><small>kcal</small></b></div>
+      <div class="macro"><div class="mh"><span>Proteína</span><b><em id="rP">0</em> g</b></div><div class="bar"><i id="bP"></i></div></div>
+      <div class="macro o"><div class="mh"><span>Carboidrato</span><b><em id="rC">0</em> g</b></div><div class="bar"><i id="bC"></i></div></div>
+      <div class="macro w"><div class="mh"><span>Gordura</span><b><em id="rF">0</em> g</b></div><div class="bar"><i id="bF"></i></div></div>
+      <p class="fine warn">Estimativa baseada na fórmula de Mifflin-St Jeor. Não substitui avaliação individual com profissional de saúde, principalmente se você tem alguma condição clínica.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. EVOLUÇÃO -->
+<section class="panel alt" id="evolucao">
+  <div class="head"><span class="num-tag">05</span><h2>12 semanas, <em>sem mágica</em></h2><p>Progresso real tem semana ruim no meio. O que importa é a linha geral subir e você voltar rápido quando falhar.</p></div>
+  <div class="chart-card">
+    <div class="chart-top">
+      <div class="legend"><span class="l1">Adesão ao plano (%)</span><span class="l2">Carga média (índice)</span></div>
+      <div class="tip" id="tip" aria-live="polite">Passe o mouse ou toque nos pontos.</div>
+    </div>
+    <div class="chart" id="chart"></div>
+    <p class="fine">Gráfico ilustrativo de um aluno fictício. Resultados variam de pessoa para pessoa e não há garantia de resultado.</p>
+  </div>
+
+  <div class="phases">
+    <article><b>Sem 1–2</b><h3>Adaptação</h3><p>Treino leve, comida sem terror. O objetivo é criar o hábito, não suar sangue.</p></article>
+    <article><b>Sem 3–6</b><h3>Ritmo</h3><p>Aumentamos carga e volume. É aqui que a maioria desiste, então o acompanhamento aperta.</p></article>
+    <article><b>Sem 7–12</b><h3>Evolução</h3><p>Ajustes finos de treino e cardápio. Você começa a entender o que funciona pro seu corpo.</p></article>
+  </div>
+
+  <div class="inbox">
+    <h3>Check-ins da semana <span>mensagens ilustrativas</span></h3>
+    <div class="msg"><i>RD</i><div><b>Rafael D. <small>Emagrecimento</small></b><p>Perdi 14 kg sem passar fome e sem deixar de sair com amigos. O método é leve e funciona.</p></div></div>
+    <div class="msg"><i>CT</i><div><b>Camila T. <small>Reeducação + treino</small></b><p>Nunca consegui ficar mais de um mês na academia. Estou há 9 meses e não quero parar.</p></div></div>
+    <div class="msg"><i>JM</i><div><b>Juliana M. <small>Hipertrofia</small></b><p>O acompanhamento é o diferencial. Me senti cuidada, não cobrada.</p></div></div>
+  </div>
+</section>
+
+<!-- 6. CONTATO -->
+<section class="panel contact" id="contato">
+  <div class="head"><span class="num-tag">06</span><h2>Seu corpo muda quando <em>você decide.</em></h2><p>Faça a avaliação gratuita e descubra o plano certo para você. Sem compromisso, sem pressão.</p></div>
+  <div class="contact-grid">
+    <div class="faq">
+      <details><summary>Preciso ir à academia?</summary><p>Não necessariamente. Monto treinos para academia, casa ou ao ar livre, conforme a sua realidade.</p></details>
+      <details><summary>A dieta é muito restritiva?</summary><p>De jeito nenhum. É flexível, com substituições fáceis e espaço para refeição livre.</p></details>
+      <details><summary>Quanto tempo para ver resultado?</summary><p>Em geral as primeiras mudanças aparecem entre 3 e 6 semanas, de forma saudável. Varia de pessoa para pessoa.</p></details>
+      <details><summary>O acompanhamento é online?</summary><p>Pode ser presencial ou 100% online, com suporte diário no WhatsApp.</p></details>
+      <details><summary>E se eu falhar um dia?</summary><p>A gente ajusta no dia seguinte. Aqui ninguém te julga, só te ajuda a voltar.</p></details>
+    </div>
+    <div class="cta-box">
+      <p class="cta-big">Dia 1 começa <em>agora.</em></p>
+      <a class="btn wide" href="https://wa.me/5500000000000?text=Oi!%20Quero%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener">Quero minha avaliação <span aria-hidden="true">→</span></a>
+      <p class="fine">Resposta em horário comercial. Primeira conversa sem compromisso.</p>
+    </div>
+  </div>
+  <footer class="foot">
+    <b>FORJA</b>
+    <p>Site demonstrativo. Nomes, números, gráficos e depoimentos são ilustrativos e não representam resultados garantidos. Estimativas de calorias e planos mostrados aqui não substituem avaliação individual por profissional habilitado.</p>
+  </footer>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

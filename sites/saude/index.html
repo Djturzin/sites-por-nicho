@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vida Plena · Clínica integrada de medicina, odontologia e psicologia</title>
+<meta name="description" content="Consultas de 50 minutos, sem pressa. Médico, dentista e psicólogo que conversam entre si para cuidar da pessoa inteira. Site demonstrativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hdr" id="top">
+  <div class="in">
+    <a class="logo" href="#hero" data-go="#hero" aria-label="Vida Plena, início"><i></i>Vida Plena</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#especialidades" data-go="#especialidades">Especialidades</a>
+      <a href="#consulta" data-go="#consulta">A consulta</a>
+      <a href="#equipe" data-go="#equipe">Equipe</a>
+      <a href="#duvidas" data-go="#duvidas">Dúvidas</a>
+      <a class="btn" href="#agendar" data-go="#agendar">Agendar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheetmenu"><span></span></button>
+  </div>
+</header>
+<div class="sheetmenu" id="sheetmenu">
+  <a href="#especialidades" data-go="#especialidades">Especialidades</a>
+  <a href="#consulta" data-go="#consulta">A consulta</a>
+  <a href="#equipe" data-go="#equipe">Equipe</a>
+  <a href="#duvidas" data-go="#duvidas">Dúvidas</a>
+  <a class="btn" href="#agendar" data-go="#agendar">Agendar minha consulta</a>
+</div>
+
+<ol class="rail" aria-label="Paradas da jornada" id="rail">
+  <li data-i="0"><span>Primeira consulta</span><b></b></li>
+  <li data-i="1"><span>O exame</span><b></b></li>
+  <li data-i="2"><span>O plano</span><b></b></li>
+  <li data-i="3"><span>O retorno</span><b></b></li>
+</ol>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3 3.5 6.5 6.5 6.5l1.3-1.5-2-1-1 .7c-1-.5-2-1.5-2.5-2.5l.7-1-1-2L9 8.5z" fill="#fff"/></svg>
+  <span>Falar no WhatsApp</span>
+</a>
+
+<main id="main">
+  <svg class="path" id="path" aria-hidden="true" preserveAspectRatio="none">
+    <path class="under" id="pUnder"/>
+    <path class="draw" id="pDraw"/>
+    <circle class="pen" id="pPen" r="8" cx="-20" cy="-20"/>
+  </svg>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow rv">Clínica integrada · Medicina · Odontologia · Psicologia</span>
+        <h1 id="h1">Cuidar de você começa por <em>escutar</em> você.</h1>
+        <p class="lead rv">Consultas de 50 minutos, sem olhar para o relógio e sem sala de espera interminável. Médico, dentista e psicólogo que conversam entre si, para cuidar da pessoa inteira e não só do sintoma.</p>
+        <div class="hero-act rv">
+          <a class="btn" href="#agendar" data-go="#agendar" data-mag>Agendar minha consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="#equipe" data-go="#equipe">Conhecer a equipe</a>
+        </div>
+        <ul class="chips rv"><li>Consultas de 50 min</li><li>Atendimento online</li><li>Prontuário compartilhado com sua autorização</li></ul>
+      </div>
+      <div class="hero-art rv" id="heroArt">
+        <div class="hero-blob">
+          <svg viewBox="0 0 400 400" role="img" aria-label="Ilustração: profissional e paciente conversando à mesa, com uma planta entre eles">
+            <path class="s-line s-coral" d="M178 244h44l-6 36h-32z" transform="translate(0 56)"/>
+            <path class="s-line s-dark" d="M200 300c-26-4-38-28-34-52 22 4 36 22 34 52zM200 300c26-4 38-28 34-52-22 4-36 22-34 52z" transform="translate(0 -10)"/>
+            <path class="s-line s-cream" d="M72 150a40 28 0 0 1 40-28h86a40 28 0 0 1 40 28 40 28 0 0 1-40 28h-60l-24 18v-18a40 28 0 0 1-42-28z" transform="translate(-6 -78) scale(.95)"/>
+            <g fill="#1d2b26"><circle cx="102" cy="66" r="5"/><circle cx="130" cy="66" r="5"/><circle cx="158" cy="66" r="5"/></g>
+            <path class="s-line s-cream" d="M236 84h96a36 26 0 0 1 0 52h-34l-18 16v-16h-44a36 26 0 0 1 0-52z" transform="translate(4 -10)"/>
+            <path class="beat s-line s-coral" d="M284 118c-14-10-20-18-16-26 4-6 12-5 16 2 4-7 12-8 16-2 4 8-2 16-16 26z" transform="translate(4 -6)"/>
+            <path class="s-line s-dark" d="M56 372c0-90 52-124 100-124 24 0 38 8 46 20v104z"/>
+            <circle class="s-line s-coral" cx="112" cy="206" r="32" style="fill:#f9d5c8"/>
+            <path class="s-line" d="M82 200c4-22 34-30 54-14" />
+            <path class="s-line s-coral" d="M214 372c0-86 40-116 80-116 34 0 52 24 54 116z"/>
+            <circle class="s-line s-butter" cx="284" cy="220" r="30"/>
+            <path class="s-line" d="M258 212c6-20 38-24 52-2"/>
+            <path class="s-line" d="M30 372h340"/>
+          </svg>
+        </div>
+        <div class="float f1"><i>🌿</i>Sem pressa</div>
+        <div class="float f2"><i>♡</i>Escuta ativa</div>
+      </div>
+    </div>
+    <div class="cue"><div class="wrap"><p><span class="dot dd start" data-stop="s"></span><span class="dot dm" data-stop="s"></span>Role para começar a jornada</p></div></div>
+  </section>
+
+  <!-- PARADA 1 -->
+  <section class="sec stop" id="parada1" data-stop-i="0">
+    <div class="wrap">
+      <div class="stop-copy">
+        <div class="stop-tag rv"><span class="dot dm" data-stop="1"></span><b>Parada 01</b> Primeira consulta</div>
+        <h2 class="rv">Antes da consulta, uma <em>conversa.</em></h2>
+        <p class="lead rv">Você escolhe o profissional e o horário pelo WhatsApp, em poucos minutos. Sem formulário de dez páginas: só o que a gente precisa para te receber bem.</p>
+        <p class="lead rv">Quando você chega, já sabemos o seu nome, o motivo da visita e se existe algum receio, de agulha, de cadeira de dentista, de falar de si. Tudo bem ter. A gente combina o ritmo juntos.</p>
+        <ul class="rv"><li>Horário combinado com você, sem encaixe apertado</li><li>Recepção que lembra da sua última visita</li><li>Água, chá e um canto silencioso para respirar</li></ul>
+      </div>
+      <div class="scene rv">
+        <span class="dot dd" data-stop="1"></span>
+        <svg viewBox="0 0 400 320" role="img" aria-label="Ilustração: janela com sol, vaso de planta e duas xícaras sobre a mesa">
+          <g class="dr">
+            <path class="s-line s-cream" d="M110 258V128a70 70 0 0 1 140 0v130z"/>
+            <path class="s-line" d="M180 58v200M110 150h140"/>
+            <circle class="s-line s-coral" cx="212" cy="108" r="17"/>
+            <path class="s-line s-coral" d="M282 258l10-48h58l10 48z"/>
+            <path class="s-line s-dark" d="M321 210c-18-34-18-56 0-84 18 28 18 50 0 84z"/>
+            <path class="s-line s-sage" d="M321 204c-30-4-46-24-42-50 28 4 42 20 42 50z"/>
+            <path class="s-line s-sage" d="M321 196c28-2 42-20 40-44-26 2-40 18-40 44z"/>
+            <path class="s-line" d="M40 258h330"/>
+            <rect class="s-line s-butter" x="52" y="222" width="34" height="36" rx="8"/>
+            <path class="s-line" d="M86 232h8a9 9 0 0 1 0 18h-8"/>
+            <rect class="s-line s-coral" x="108" y="228" width="30" height="30" rx="8" style="fill:#f9d5c8"/>
+          </g>
+          <g class="steam" fill="none" stroke="#1d2b26" stroke-width="3" stroke-linecap="round"><path d="M64 206c-6-8 6-12 0-20M76 206c-6-8 6-12 0-20"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIALIDADES -->
+  <section class="sec esp" id="especialidades">
+    <i class="sheet"></i>
+    <div class="wrap">
+      <div class="esp-head">
+        <div>
+          <span class="eyebrow rv">Três olhares, um só cuidado</span>
+          <h2 class="rv" style="margin-top:16px">Escolha por onde <em>começar.</em></h2>
+        </div>
+        <div class="tabs rv" role="tablist" aria-label="Especialidades" id="tabs">
+          <span class="ind" id="ind"></span>
+          <button role="tab" aria-selected="true" data-t="0" id="tab0" aria-controls="bento">Medicina</button>
+          <button role="tab" aria-selected="false" data-t="1" id="tab1" aria-controls="bento" tabindex="-1">Odontologia</button>
+          <button role="tab" aria-selected="false" data-t="2" id="tab2" aria-controls="bento" tabindex="-1">Psicologia</button>
+        </div>
+      </div>
+      <div class="bento rv" id="bento" data-t="0" role="tabpanel" aria-labelledby="tab0" aria-live="polite">
+        <div class="b-main">
+          <div class="swap k" id="bK">Clínica geral e check-up</div>
+          <h3 class="swap" id="bH">Uma consulta que começa pela sua história, não pelo prontuário.</h3>
+          <p class="swap" id="bP">Dor de cabeça que não passa, exames que você não entendeu, check-up anual ou aquele cansaço sem nome. A gente investiga com calma, explica em português claro e combina o que fazer a seguir.</p>
+          <ul class="swap" id="bL"><li>Check-up e prevenção</li><li>Acompanhamento de condições crônicas</li><li>Leitura de exames, explicada com calma</li><li>Encaminhamento quando precisa de outro olhar</li></ul>
+          <p class="note swap" id="bN">Quando faz sentido, conversamos com o dentista e a psicóloga da clínica, sempre com a sua autorização.</p>
+          <a class="btn sm" href="#agendar" data-go="#agendar" id="bBtn">Marcar com a médica</a>
+        </div>
+        <div class="b-art" aria-hidden="true">
+          <svg class="a0" viewBox="0 0 200 200"><path class="s-line" fill="none" stroke="#1d2b26" stroke-width="4" stroke-linecap="round" d="M60 30c0 50 40 50 40 90M140 30c0 50-40 50-40 90"/><path d="M100 120c0 40 50 50 50 14" fill="none" stroke="#1d2b26" stroke-width="4" stroke-linecap="round"/><circle cx="150" cy="130" r="22" fill="#2f6f5e" stroke="#1d2b26" stroke-width="4"/><circle cx="150" cy="130" r="8" fill="#f5f0e8"/><circle cx="60" cy="28" r="7" fill="#f08a6c" stroke="#1d2b26" stroke-width="3"/><circle cx="140" cy="28" r="7" fill="#f08a6c" stroke="#1d2b26" stroke-width="3"/><path class="beat" d="M50 178c-22-16-30-28-24-38 6-8 18-6 24 4 6-10 18-12 24-4 6 10-2 22-24 38z" fill="#f08a6c" stroke="#1d2b26" stroke-width="3"/></svg>
+          <svg class="a1" viewBox="0 0 200 200"><path d="M60 50c0-18 20-20 40-12 20-8 40-6 40 12 0 30-8 40-12 70-3 22-8 36-14 36-8 0-6-30-14-30s-6 30-14 30c-6 0-11-14-14-36-4-30-12-40-12-70z" fill="#fbf8f2" stroke="#1d2b26" stroke-width="4" stroke-linejoin="round"/><path d="M150 36l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#f08a6c" stroke="#1d2b26" stroke-width="3" stroke-linejoin="round"/><path d="M76 66c6 6 16 8 26 6" fill="none" stroke="#1d2b26" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>
+          <svg class="a2" viewBox="0 0 200 200"><path d="M26 50h96a22 22 0 0 1 0 44h-60l-20 16v-16h-16a22 22 0 0 1 0-44z" fill="#fbf8f2" stroke="#1d2b26" stroke-width="4" stroke-linejoin="round"/><path d="M174 104h-80a22 22 0 0 0 0 44h56l20 16v-16a22 22 0 0 0 4-44z" fill="#8fb6a3" stroke="#1d2b26" stroke-width="4" stroke-linejoin="round"/><path d="M148 176c-14-12-22-20-18-27 4-5 12-3 18 5 6-8 14-10 18-5 4 7-4 15-18 27z" fill="#f08a6c" stroke="#1d2b26" stroke-width="3" transform="translate(-60 -16) scale(.8)"/></svg>
+        </div>
+        <div class="b-a">
+          <h4>Como é</h4>
+          <p class="swap" id="bA">Escuta ativa, exame cuidadoso e um plano escrito para você levar para casa.</p>
+        </div>
+        <div class="b-b">
+          <h4 class="swap" id="bBh" style="color:#c9d8cf">Tempo</h4>
+          <div><strong class="swap" id="bBs">50′</strong><br><small class="swap" id="bBt">de consulta, em média</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARADA 2 -->
+  <section class="sec stop rev" id="parada2" data-stop-i="1" style="padding-bottom:clamp(60px,8vw,110px)">
+    <div class="wrap">
+      <div class="stop-copy">
+        <div class="stop-tag rv"><span class="dot dm" data-stop="2"></span><b>Parada 02</b> O exame</div>
+        <h2 class="rv">Exame com explicação em <em>voz alta.</em></h2>
+        <p class="lead rv">Ninguém precisa adivinhar o que está sendo feito. Antes de cada passo a gente conta o que vem, para quê serve e quanto tempo leva. Se algo incomodar, você levanta a mão e a gente para.</p>
+        <p class="lead rv">É assim com o estetoscópio, com o espelhinho do dentista e com as perguntas de uma primeira sessão de terapia. Entender é parte do tratamento.</p>
+      </div>
+      <div class="scene rv" style="background:var(--coral-l)">
+        <span class="dot dd" data-stop="2"></span>
+        <svg viewBox="0 0 400 320" role="img" aria-label="Ilustração: estetoscópio, coração e um dente">
+          <g class="dr">
+            <path class="s-line" d="M130 50c0 80 60 70 60 120M250 50c0 80-60 70-60 120"/>
+            <path class="s-line" d="M190 170c0 60 90 70 90 24"/>
+            <circle class="s-line s-dark" cx="280" cy="206" r="30"/>
+            <circle class="s-line s-cream" cx="280" cy="206" r="12"/>
+            <circle class="s-line s-coral" cx="130" cy="46" r="9"/>
+            <circle class="s-line s-coral" cx="250" cy="46" r="9"/>
+            <path class="s-line s-butter" d="M312 70c0-18 36-18 36 0 0 24-5 56-11 56-6 0-3-24-7-24s-1 24-7 24c-6 0-11-32-11-56z"/>
+          </g>
+          <path class="beat s-line s-coral" d="M80 262c-30-22-42-38-34-52 8-10 24-8 34 6 10-14 26-16 34-6 8 14-4 30-34 52z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="sec tl" id="consulta">
+    <i class="sheet"></i>
+    <div class="wrap">
+      <div class="tl-head">
+        <span class="eyebrow rv">Como é a consulta</span>
+        <h2 class="rv">50 minutos, <em style="color:var(--coral-l)">minuto a minuto.</em></h2>
+        <p class="lead rv">Quase ninguém sabe o que acontece dentro de uma consulta até estar lá. Então aqui vai, sem segredo, o roteiro de um atendimento típico. Cada pessoa tem o seu ritmo, e o ritmo é seu.</p>
+      </div>
+      <div class="clock" id="clock">
+        <div class="clock-box">
+          <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-bg" cx="100" cy="100" r="90"/><circle class="ring" id="ring" cx="100" cy="100" r="90" stroke-dasharray="565.5" stroke-dashoffset="565.5"/></svg>
+          <div class="read" aria-live="off"><strong id="min">0</strong><span>min de 50</span></div>
+        </div>
+      </div>
+      <ol class="tl-list" id="tlList">
+        <li data-m="0"><div class="m">0 – 5 min</div><h3>Você chega e é chamado pelo nome</h3><p>Sem fila de espera. Uma ficha curta, um copo d’água e alguém que já sabe por que você veio.</p></li>
+        <li data-m="5"><div class="m">5 – 15 min</div><h3>Conversa antes de qualquer exame</h3><p>Você conta a sua história do seu jeito. A gente escuta sem interromper e só então faz as perguntas que faltam.</p></li>
+        <li data-m="15"><div class="m">15 – 30 min</div><h3>O exame, com explicação em voz alta</h3><p>Cada passo é anunciado antes de acontecer. Você pode pedir pausa quando quiser, sem justificar.</p></li>
+        <li data-m="30"><div class="m">30 – 40 min</div><h3>Traduzindo o que foi encontrado</h3><p>Desenhamos, mostramos na tela e usamos palavras simples. Dúvida boa é dúvida dita em voz alta.</p></li>
+        <li data-m="40"><div class="m">40 – 47 min</div><h3>Plano combinado a dois</h3><p>Opções, prazos e o que cabe na sua rotina e no seu bolso. Sem pressa para decidir.</p></li>
+        <li data-m="47"><div class="m">47 – 50 min</div><h3>Próximos passos por escrito</h3><p>Resumo enviado no WhatsApp, retorno já agendado e um canal aberto para o que surgir depois.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PARADA 3 -->
+  <section class="sec stop" id="parada3" data-stop-i="2">
+    <div class="wrap">
+      <div class="stop-copy">
+        <div class="stop-tag rv"><span class="dot dm" data-stop="3"></span><b>Parada 03</b> O plano</div>
+        <h2 class="rv">Um plano que cabe na sua <em>vida real.</em></h2>
+        <p class="lead rv">Não existe tratamento bom que você não consegue seguir. Por isso o plano é construído com você: o que é prioridade, o que pode esperar, o que cabe na rotina e no orçamento.</p>
+        <div class="plan rv" id="plan">
+          <h4>Exemplo de plano combinado</h4>
+          <small>Toque nos itens para marcar. Ilustrativo.</small>
+          <button aria-pressed="false"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Exame de sangue em jejum (sexta, pela manhã)</span></button>
+          <button aria-pressed="false"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Caminhada leve, três vezes na semana</span></button>
+          <button aria-pressed="false"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Limpeza e avaliação com o dentista</span></button>
+          <button aria-pressed="false"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Retorno em 15 dias para ver os resultados</span></button>
+        </div>
+      </div>
+      <div class="scene rv" style="background:#f4e6bd">
+        <span class="dot dd" data-stop="3"></span>
+        <svg viewBox="0 0 400 320" role="img" aria-label="Ilustração: prancheta com itens marcados e um calendário">
+          <g class="dr">
+            <rect class="s-line s-cream" x="110" y="52" width="170" height="226" rx="18"/>
+            <rect class="s-line s-dark" x="158" y="38" width="74" height="30" rx="10"/>
+            <path class="s-line s-coral" d="M136 120l10 10 18-22" style="fill:none;stroke:#b8452a"/>
+            <path class="s-line" d="M184 118h72M136 172l10 10 18-22" />
+            <path class="s-line" d="M184 170h72"/>
+            <rect class="s-line" x="136" y="212" width="26" height="26" rx="7"/>
+            <path class="s-line" d="M184 226h50"/>
+            <rect class="s-line s-coral" x="286" y="176" width="84" height="84" rx="14" style="fill:#f9d5c8"/>
+            <path class="s-line s-dark" d="M286 204h84v-14a14 14 0 0 0-14-14h-56a14 14 0 0 0-14 14z"/>
+            <circle class="s-line s-coral" cx="312" cy="232" r="7"/>
+            <path class="s-line" d="M64 270l62-62 18 18-62 62-24 6z"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="sec team" id="equipe" style="padding-top:clamp(40px,6vw,90px)">
+    <div class="wrap">
+      <div class="team-head">
+        <h2 class="rv">Quem vai cuidar de <em>você.</em></h2>
+        <p class="lead rv">Gente de verdade, com nome, jeito e uma frase que diz como encara o trabalho. Role para folhear as cartas.</p>
+      </div>
+      <div class="deck" id="deck">
+        <article class="carta c0" style="--i:0"><div class="avatar" aria-hidden="true">HD</div><div><blockquote>“Eu anoto menos e olho mais. O prontuário espera. A pessoa, não.”</blockquote><div class="who"><b>Dra. Helena Duarte</b><span>Clínica geral · CRM 00000</span></div></div></article>
+        <article class="carta c1" style="--i:1"><div class="avatar" aria-hidden="true">RM</div><div><blockquote>“Combino um sinal de pausa com todo mundo. Levantou a mão, eu paro. Sem drama.”</blockquote><div class="who"><b>Dr. Rafael Moura</b><span>Cirurgião-dentista · CRO 00000</span></div></div></article>
+        <article class="carta c2" style="--i:2"><div class="avatar" aria-hidden="true">LA</div><div><blockquote>“Você não precisa chegar organizado. Pode chegar do jeito que estiver.”</blockquote><div class="who"><b>Dra. Letícia Amaral</b><span>Psicóloga · CRP 00/00000</span></div></div></article>
+        <article class="carta c3" style="--i:3"><div class="avatar" aria-hidden="true">BC</div><div><blockquote>“Eu lembro do seu nome e do seu café. O resto a gente resolve junto.”</blockquote><div class="who"><b>Bia Carvalho</b><span>Acolhimento e agenda</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARADA 4 -->
+  <section class="sec stop rev ret" id="parada4" data-stop-i="3" style="padding-top:clamp(40px,6vw,90px)">
+    <div class="wrap">
+      <div class="stop-copy">
+        <div class="stop-tag rv"><span class="dot dm" data-stop="4"></span><b>Parada 04</b> O retorno</div>
+        <h2 class="rv">O cuidado não acaba na <em>porta.</em></h2>
+        <p class="lead rv">Combinamos o retorno antes de você sair. Um lembrete gentil chega no WhatsApp, e se bater dúvida na terça à noite, tem um canal para perguntar. Voltar aqui deveria ser leve, não um peso na agenda.</p>
+      </div>
+      <div class="scene rv" style="background:var(--sage-l)">
+        <span class="dot dd" data-stop="4"></span>
+        <svg viewBox="0 0 400 320" role="img" aria-label="Ilustração: celular com mensagens e uma seta circular de retorno">
+          <g class="dr">
+            <rect class="s-line s-cream" x="120" y="36" width="116" height="236" rx="24"/>
+            <rect class="s-line s-sage" x="136" y="76" width="68" height="34" rx="14"/>
+            <rect class="s-line s-coral" x="152" y="124" width="68" height="34" rx="14" style="fill:#f9d5c8"/>
+            <rect class="s-line s-sage" x="136" y="172" width="52" height="30" rx="14"/>
+            <path class="s-line" d="M162 52h16"/>
+            <path class="s-line" d="M296 196a52 52 0 1 1-6-60"/>
+            <path class="s-line" d="M296 120l-6 16 17 4"/>
+            <path class="s-line s-coral" d="M270 176c-16-12-22-18-18-26 4-6 12-4 18 4 6-8 14-10 18-4 4 8-2 14-18 26z"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="wrap nw">
+      <div class="notes">
+        <figure class="nt rv"><q>Eu tinha pavor de dentista. Hoje marco o retorno sozinha. A paciência da equipe me surpreendeu.</q><footer><b>Marina S.</b>Paciente de odontologia</footer></figure>
+        <figure class="nt rv"><q>Finalmente alguém olhou nos meus olhos e explicou meus exames sem pressa.</q><footer><b>Roberto L.</b>Clínica geral</footer></figure>
+        <figure class="nt rv"><q>Me senti segura desde a primeira sessão. Cheguei do jeito que estava, e foi ok.</q><footer><b>Camila F.</b>Psicoterapia</footer></figure>
+      </div>
+      <p class="disc rv">Depoimentos ilustrativos, criados para esta demonstração. Resultados de saúde variam de pessoa para pessoa.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec faq" id="duvidas" style="padding-top:clamp(40px,6vw,90px)">
+    <div class="wrap">
+      <div class="faq-h">
+        <span class="eyebrow rv">Dúvidas comuns</span>
+        <h2 class="rv">Perguntas que a gente <em>adora</em> responder.</h2>
+        <p class="lead rv">Não achou a sua? Chama no WhatsApp, é gente que responde.</p>
+      </div>
+      <div class="faq-l rv" id="faq">
+        <div class="q"><button aria-expanded="false">Vocês atendem convênio?<i></i></button><div class="a"><div><p>Atendemos particular, com recibo para pedido de reembolso, e trabalhamos com alguns convênios. A lista atualizada vem pelo WhatsApp.</p></div></div></div>
+        <div class="q"><button aria-expanded="false">Posso fazer a consulta online?<i></i></button><div class="a"><div><p>Sim. Psicoterapia e retornos médicos podem ser feitos por vídeo. Para exame físico e procedimentos odontológicos, o atendimento é presencial.</p></div></div></div>
+        <div class="q"><button aria-expanded="false">E se eu precisar remarcar?<i></i></button><div class="a"><div><p>Sem problema. Remarque até 12 horas antes, direto pelo WhatsApp, sem custo.</p></div></div></div>
+        <div class="q"><button aria-expanded="false">Quanto tempo dura a consulta?<i></i></button><div class="a"><div><p>Em média 50 minutos. Alguns procedimentos odontológicos têm duração própria, e a gente combina antes.</p></div></div></div>
+        <div class="q"><button aria-expanded="false">Tenho medo de dentista. E agora?<i></i></button><div class="a"><div><p>Você está em boa companhia. Na primeira visita podemos só conversar e conhecer o consultório. Combinamos um sinal de pausa e você escolhe o ritmo.</p></div></div></div>
+        <div class="q"><button aria-expanded="false">E se for uma emergência?<i></i></button><div class="a"><div><p>A clínica não substitui serviços de urgência. Em situação de risco, ligue 192 (SAMU). Em sofrimento emocional intenso, o CVV atende 24 horas pelo 188.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec cta" id="agendar">
+    <i class="sheet"></i>
+    <div class="wrap">
+      <div class="cta-copy">
+        <div class="stop-tag rv" style="color:#bfe0d0"><span class="dot dm" data-stop="e"></span>De volta ao começo</div>
+        <h2 class="rv">Você merece ser <em>bem cuidado.</em></h2>
+        <p class="lead rv">Escolha um horário tranquilo. A gente cuida do resto com todo o carinho do mundo.</p>
+        <a class="btn rv" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta." target="_blank" rel="noopener" data-mag>Agendar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="cta-heart">
+        <span class="dot dd" data-stop="e"></span>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><path class="beat" d="M100 176C40 134 22 100 38 70c14-24 46-22 62 6 16-28 48-30 62-6 16 30-2 64-62 106z" fill="#f08a6c" stroke="#f5f0e8" stroke-width="4" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="foot">
+  <div class="wrap">
+    <div class="f1"><a class="logo" href="#hero" data-go="#hero"><i></i>Vida Plena</a><p>Clínica integrada de medicina, odontologia e psicologia. Rua das Acácias, 123, Centro. Atendimento de segunda a sexta, das 8h às 19h.</p></div>
+    <div class="f2"><p><strong>WhatsApp:</strong> (00) 00000-0000<br><strong>Em urgência:</strong> SAMU 192 · CVV 188 (24h)</p></div>
+    <p class="legal">Site demonstrativo, criado apenas como exemplo de layout. Nome, equipe, registros profissionais, endereço, depoimentos e números são ilustrativos e não representam uma clínica real. Nenhum conteúdo aqui garante resultado, cura ou substitui avaliação profissional.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

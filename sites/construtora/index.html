@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prumo Engenharia · Construção com obra à vista</title>
+<meta name="description" content="Construtora e engenharia que mostra a obra como ela é: linha do tempo semanal, orçamento aberto e uma calculadora para você começar a conversa com números reais.">
+<meta name="theme-color" content="#e9e5dc">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#obra">Pular para a linha do tempo</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Prumo Engenharia, início">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="4" fill="#15181b"/><path d="M18 5v15" stroke="#ffb000" stroke-width="2.4" stroke-linecap="round"/><path d="M18 20l-5 11h10z" fill="#ffb000"/><circle cx="18" cy="6" r="2" fill="#ffb000"/></svg>
+    <span>Prumo<small>engenharia &amp; construção</small></span>
+  </a>
+  <nav class="menu" id="menu" aria-label="Seções">
+    <a href="#obra" data-sec="obra">A obra</a>
+    <a href="#orcamento" data-sec="orcamento">Orçamento</a>
+    <a href="#metodo" data-sec="metodo">Método</a>
+    <a href="#entregues" data-sec="entregues">Entregues</a>
+    <a href="#recados" data-sec="recados">Clientes</a>
+    <a href="#contato" data-sec="contato">Contato</a>
+  </nav>
+  <div class="top-r">
+    <a class="btn btn-amber btn-sm" href="#orcamento">Calcular obra</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+  <i class="bar" id="bar"></i>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-l">
+      <p class="eyebrow"><span class="dot"></span>Engenharia e construção · Belo Horizonte e região</p>
+      <h1 class="split">Obra que você enxerga, semana a semana.</h1>
+      <p class="lead">A gente constrói casas, sobrados e pequenos edifícios com o cronograma na mesa e as portas abertas. Você sabe o que foi feito, quanto custou e o que vem agora, sem precisar perguntar.</p>
+      <div class="cta-row">
+        <a class="btn btn-ink" href="#orcamento">Calcular meu orçamento</a>
+        <a class="btn btn-line" href="#obra">Ver como acompanhamos</a>
+      </div>
+    </div>
+    <figure class="sheet" aria-label="Planta baixa de uma casa sendo desenhada">
+      <figcaption><span>FOLHA 01/12</span><span>Planta · esc. 1:50</span></figcaption>
+      <svg viewBox="0 0 400 320" id="plan" role="img" aria-label="Desenho de planta baixa com cotas">
+        <g fill="none" stroke="#15181b" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter">
+          <path class="dr" pathLength="1" d="M40 40H360V270H40Z"/>
+          <path class="dr" pathLength="1" d="M40 150H170V270"/>
+          <path class="dr" pathLength="1" d="M250 40V160H360"/>
+          <path class="dr" pathLength="1" d="M170 150H250"/>
+        </g>
+        <g fill="none" stroke="#2d4455" stroke-width="1.5">
+          <path class="dr" pathLength="1" d="M170 232a22 22 0 0 0 22 -22"/>
+          <path class="dr" pathLength="1" d="M250 100a22 22 0 0 1 -22 22"/>
+          <path class="dr" pathLength="1" d="M300 40v0M284 40h32"/>
+          <path class="dr" pathLength="1" d="M70 270h40M82 270v0"/>
+        </g>
+        <g stroke="#e0a000" stroke-width="1.2" fill="none">
+          <path class="dr" pathLength="1" d="M40 18H360M40 12v12M360 12v12"/>
+          <path class="dr" pathLength="1" d="M384 40V270M378 40h12M378 270h12"/>
+        </g>
+        <g font-family="Martian Mono, monospace" font-size="10" fill="#15181b" class="plan-t">
+          <text x="200" y="12" text-anchor="middle">12,80 m</text>
+          <text x="394" y="160" text-anchor="middle" transform="rotate(90 394 160)">9,20 m</text>
+          <text x="105" y="100" text-anchor="middle">SUÍTE</text>
+          <text x="205" y="215" text-anchor="middle">SALA · COZINHA</text>
+          <text x="305" y="105" text-anchor="middle">VARANDA</text>
+          <text x="105" y="215" text-anchor="middle">QUARTO</text>
+        </g>
+      </svg>
+      <div class="plumb" aria-hidden="true"><i></i><b></b></div>
+    </figure>
+  </div>
+  <div class="wrap stats">
+    <div><strong data-count="21">21</strong><span>anos de obra</span></div>
+    <div><strong data-count="142">142</strong><span>obras entregues</span></div>
+    <div><strong data-count="96" data-suf="%">96%</strong><span>no prazo combinado</span></div>
+    <div><strong data-count="52">52</strong><span>relatórios por obra no ano</span></div>
+  </div>
+</section>
+
+<div class="tape-w" aria-hidden="true"><div class="tape"><div class="tape-in"><span>sondagem</span><span>projeto</span><span>alvará</span><span>fundação</span><span>estrutura</span><span>instalações</span><span>acabamento</span><span>vistoria</span><span>habite-se</span><span>sondagem</span><span>projeto</span><span>alvará</span><span>fundação</span><span>estrutura</span><span>instalações</span><span>acabamento</span><span>vistoria</span><span>habite-se</span></div></div></div>
+
+<!-- OBRA SOBE -->
+<section class="obra" id="obra" aria-labelledby="obra-t">
+  <div class="stick">
+    <div class="stage">
+      <div class="stage-head">
+        <p class="eyebrow dark"><span class="dot"></span>Linha do tempo da obra</p>
+        <h2 id="obra-t">Role e veja o prédio subir.</h2>
+      </div>
+      <div class="bld-wrap">
+        <svg id="bld" viewBox="0 0 340 540" role="img" aria-label="Ilustração de um edifício de seis andares sendo construído etapa por etapa"></svg>
+        <div class="gauge" aria-live="off"><b id="pct">0%</b><span id="wk">semana 0 de 52</span></div>
+      </div>
+    </div>
+    <div class="steps">
+      <ol class="rail" aria-label="Etapas da obra">
+        <li data-i="0"><i></i><span>Fundação</span></li>
+        <li data-i="1"><i></i><span>Estrutura</span></li>
+        <li data-i="2"><i></i><span>Acabamento</span></li>
+        <li data-i="3"><i></i><span>Entrega</span></li>
+        <u class="rail-fill" id="railFill"></u>
+      </ol>
+      <div class="panels">
+        <article class="panel on" data-i="0">
+          <p class="wk">Semanas 1 a 10</p>
+          <h3>01 · Fundação</h3>
+          <p>Antes de qualquer concreto, o solo fala. Fazemos a sondagem, locamos a obra no terreno e só então furamos as estacas.</p>
+          <ul><li>Relatório de sondagem em linguagem de gente</li><li>Foto de cada estaca concretada</li><li>Baldrame conferido com nível a laser</li></ul>
+        </article>
+        <article class="panel" data-i="1">
+          <p class="wk">Semanas 11 a 28</p>
+          <h3>02 · Estrutura</h3>
+          <p>Pilares, vigas e lajes sobem andar por andar. É a fase em que o que está escondido vira segurança pelos próximos cem anos.</p>
+          <ul><li>Corpos de prova do concreto com laudo</li><li>Armadura fotografada antes de cada concretagem</li><li>Visita guiada com o engenheiro, quando quiser</li></ul>
+        </article>
+        <article class="panel" data-i="2">
+          <p class="wk">Semanas 29 a 47</p>
+          <h3>03 · Acabamento</h3>
+          <p>Elétrica, hidráulica, revestimentos, esquadrias e pintura. A obra ganha cara de casa e as decisões ficam mais visíveis.</p>
+          <ul><li>Vistoria cômodo a cômodo, com checklist</li><li>Amostras aprovadas por você antes da compra</li><li>Teste de estanqueidade em áreas molhadas</li></ul>
+        </article>
+        <article class="panel" data-i="3">
+          <p class="wk">Semanas 48 a 52</p>
+          <h3>04 · Entrega</h3>
+          <p>Limpeza fina, testes de tudo que liga ou abre, vistoria final com você e a papelada em dia. Chave na mão, sem pendência escondida.</p>
+          <ul><li>Manual do proprietário e projetos “como construído”</li><li>Habite-se e averbação encaminhados</li><li>Garantia de 5 anos na estrutura, por escrito</li></ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULADORA -->
+<section class="calc" id="orcamento" aria-labelledby="calc-t">
+  <div class="wrap">
+    <div class="calc-head" data-rv>
+      <p class="eyebrow"><span class="dot"></span>Orçamento por m²</p>
+      <h2 id="calc-t">Comece a conversa já com um número na mão.</h2>
+      <p class="lead">Ajuste os campos e veja uma faixa de investimento e de prazo. É uma estimativa para você se planejar; o valor fechado sai do projeto, da sondagem e de uma visita ao terreno.</p>
+    </div>
+    <div class="calc-grid">
+      <form class="inputs" id="calc" data-rv onsubmit="return false">
+        <fieldset>
+          <legend>O que vamos construir?</legend>
+          <div class="chips">
+            <label><input type="radio" name="tipo" value="terrea" checked><span>Casa térrea</span></label>
+            <label><input type="radio" name="tipo" value="sobrado"><span>Sobrado</span></label>
+            <label><input type="radio" name="tipo" value="comercial"><span>Sala ou galpão</span></label>
+            <label><input type="radio" name="tipo" value="reforma"><span>Reforma geral</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Padrão de acabamento</legend>
+          <div class="chips">
+            <label><input type="radio" name="padrao" value="eco"><span>Econômico</span></label>
+            <label><input type="radio" name="padrao" value="med" checked><span>Médio</span></label>
+            <label><input type="radio" name="padrao" value="alto"><span>Alto padrão</span></label>
+          </div>
+        </fieldset>
+        <div class="area">
+          <label for="area">Área construída</label>
+          <div class="area-row">
+            <input type="range" id="area" min="40" max="600" step="5" value="150" aria-describedby="area-v">
+            <output id="area-v" for="area"><b>150</b> m²</output>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Extras</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="ex" value="42000"><span>Piscina</span></label>
+            <label><input type="checkbox" name="ex" value="26000"><span>Energia solar</span></label>
+            <label><input type="checkbox" name="ex" value="19000"><span>Automação</span></label>
+            <label><input type="checkbox" name="ex" value="15000"><span>Paisagismo</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <div class="result" data-rv aria-live="polite">
+        <p class="r-k">Investimento estimado</p>
+        <p class="r-v"><span id="vmin">R$ 0</span><em>a</em><span id="vmax">R$ 0</span></p>
+        <div class="r-meta">
+          <div><small>Por m²</small><b id="vm2">R$ 0</b></div>
+          <div><small>Prazo de obra</small><b id="vprazo">0 meses</b></div>
+          <div><small>Área</small><b id="varea">0 m²</b></div>
+        </div>
+        <p class="r-k sm">Para onde vai o dinheiro</p>
+        <div class="split-bar" id="sbar" role="img" aria-label="Distribuição do custo por etapa"></div>
+        <ul class="legend" id="legend"></ul>
+        <a class="btn btn-amber" id="wa-est" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Pedir proposta com esses números</a>
+        <p class="fine">Valores de referência fictícios para demonstração. Terreno, projetos e taxas não estão incluídos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METODO -->
+<section class="metodo" id="metodo" aria-labelledby="met-t">
+  <div class="wrap metodo-in">
+    <div class="met-l">
+      <p class="eyebrow light"><span class="dot"></span>Nosso método</p>
+      <h2 id="met-t">Transparência não é slogan, é rotina.</h2>
+      <p>Quatro hábitos que a gente não negocia, em nenhuma obra, de qualquer tamanho.</p>
+      <svg class="met-svg" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#ffb000" stroke-width="2"><circle cx="60" cy="60" r="52" stroke-dasharray="3 6"/><path d="M60 8v104M8 60h104" opacity=".5"/><path d="M60 22l30 56H30z"/></g></svg>
+    </div>
+    <div class="cards">
+      <article class="card" style="--i:0">
+        <span class="n">01</span>
+        <h3>Orçamento aberto, item por item</h3>
+        <p>Você recebe a planilha com quantidade, preço e fornecedor de cada linha. Se algo muda, muda na tela e na sua frente, com o motivo.</p>
+      </article>
+      <article class="card" style="--i:1">
+        <span class="n">02</span>
+        <h3>Diário de obra toda sexta</h3>
+        <p>Fotos, clima, equipe presente e o que foi concluído, direto no seu celular. São 52 relatórios por ano, escritos por quem estava lá.</p>
+        <div class="diary"><b>SEX · SEM 19</b><span>Laje do 3º pavimento concretada. 38 m³, sem intercorrências. Cura em andamento.</span></div>
+      </article>
+      <article class="card" style="--i:2">
+        <span class="n">03</span>
+        <h3>Pagamento por etapa concluída</h3>
+        <p>Cada parcela só vence depois de uma vistoria conjunta. Você paga pelo que viu pronto, não pelo que foi prometido.</p>
+      </article>
+      <article class="card" style="--i:3">
+        <span class="n">04</span>
+        <h3>Garantia que cabe numa página</h3>
+        <p>Cinco anos de estrutura e vedação, dois de acabamentos, escritos em português claro e assinados pelo engenheiro responsável.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ENTREGUES -->
+<section class="entregues" id="entregues" aria-labelledby="ent-t">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <p class="eyebrow"><span class="dot"></span>Obras entregues</p>
+      <h2 id="ent-t">Números que a gente confere com o cliente na chave.</h2>
+    </div>
+    <div class="proj-grid">
+      <article class="proj" data-rv>
+        <svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#d5dde0"/><rect y="160" width="320" height="40" fill="#8c9a7b"/><rect x="60" y="88" width="200" height="72" fill="#f4f1ea"/><rect x="48" y="78" width="224" height="12" fill="#15181b"/><rect x="82" y="108" width="52" height="34" fill="#7aa3b8"/><rect x="186" y="108" width="52" height="34" fill="#7aa3b8"/><rect x="148" y="116" width="24" height="44" fill="#a0693a"/></svg>
+        <div class="proj-b"><h3>Casa Jacarandá</h3><p>Casa térrea contemporânea, 168 m²</p>
+        <dl><div><dt>Prazo</dt><dd>7 meses</dd></div><div><dt>Desvio de custo</dt><dd>+1,8%</dd></div><div><dt>Atraso</dt><dd>0 dias</dd></div></dl></div>
+      </article>
+      <article class="proj" data-rv>
+        <svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#e7dcc7"/><rect y="164" width="320" height="36" fill="#7e8c6c"/><rect x="70" y="50" width="180" height="114" fill="#f4f1ea"/><rect x="70" y="50" width="180" height="10" fill="#2d4455"/><rect x="70" y="104" width="180" height="6" fill="#2d4455"/><g fill="#7aa3b8"><rect x="86" y="68" width="34" height="28"/><rect x="143" y="68" width="34" height="28"/><rect x="200" y="68" width="34" height="28"/><rect x="86" y="122" width="34" height="28"/><rect x="200" y="122" width="34" height="28"/></g><rect x="146" y="122" width="28" height="42" fill="#15181b"/></svg>
+        <div class="proj-b"><h3>Sobrado Vila Bela</h3><p>Sobrado de três suítes, 240 m²</p>
+        <dl><div><dt>Prazo</dt><dd>10 meses</dd></div><div><dt>Desvio de custo</dt><dd>−0,6%</dd></div><div><dt>Atraso</dt><dd>9 dias</dd></div></dl></div>
+      </article>
+      <article class="proj" data-rv>
+        <svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#cfd8dc"/><rect y="168" width="320" height="32" fill="#98a087"/><rect x="40" y="40" width="110" height="128" fill="#f4f1ea"/><rect x="150" y="76" width="130" height="92" fill="#2d4455"/><g fill="#9cc2d4"><rect x="52" y="52" width="26" height="22"/><rect x="88" y="52" width="26" height="22"/><rect x="52" y="86" width="26" height="22"/><rect x="88" y="86" width="26" height="22"/><rect x="52" y="120" width="26" height="22"/><rect x="88" y="120" width="26" height="22"/><rect x="166" y="92" width="96" height="22"/><rect x="166" y="126" width="96" height="22"/></g></svg>
+        <div class="proj-b"><h3>Edifício Cedro</h3><p>Seis andares, 12 apartamentos, 1.150 m²</p>
+        <dl><div><dt>Prazo</dt><dd>14 meses</dd></div><div><dt>Desvio de custo</dt><dd>+2,4%</dd></div><div><dt>Atraso</dt><dd>0 dias</dd></div></dl></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="recados" id="recados" aria-labelledby="rec-t">
+  <div class="wrap">
+    <div class="sec-head light" data-rv>
+      <p class="eyebrow light"><span class="dot"></span>Quem já passou por aqui</p>
+      <h2 id="rec-t">O que dizem na entrega das chaves.</h2>
+    </div>
+    <div class="quotes">
+      <blockquote data-rv><p>“Toda sexta eu abria o relatório com um café na mão. Na vida eu tinha visto tanta transparência numa obra.”</p><footer><b>Rafaela Moura</b><span>Casa Jacarandá</span></footer></blockquote>
+      <blockquote data-rv><p>“Teve um imprevisto no terreno e eles ligaram no mesmo dia, com três saídas e o preço de cada uma. Decidi em dez minutos.”</p><footer><b>Eduardo Salgado</b><span>Sobrado Vila Bela</span></footer></blockquote>
+      <blockquote data-rv><p>“Como incorporadora pequena, preciso de previsibilidade. A Prumo entregou o prédio sem briga e com a planilha fechando até o último centavo.”</p><footer><b>Camila Torres</b><span>Edifício Cedro</span></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-in">
+    <h2 id="faq-t" data-rv>Dúvidas antes de assinar</h2>
+    <div class="faq-l" data-rv>
+      <details><summary>Preciso ter o projeto pronto para pedir orçamento?</summary><p>Não. Podemos partir de um estudo preliminar, de um desenho à mão ou só da metragem. Fechamos o valor definitivo quando o projeto executivo estiver pronto.</p></details>
+      <details><summary>Como funciona o contrato?</summary><p>Preço fechado por etapa, com cronograma físico-financeiro em anexo. Alterações de escopo viram aditivo assinado antes de executar.</p></details>
+      <details><summary>Posso visitar a obra quando quiser?</summary><p>Pode. Combine só o horário para a visita ser segura e acompanhada pelo engenheiro ou pelo mestre de obras.</p></details>
+      <details><summary>E se a obra atrasar?</summary><p>Você é avisado assim que o atraso aparece no cronograma, com a causa e o novo plano. Atraso por culpa nossa tem multa prevista em contrato.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato" aria-labelledby="ct-t">
+  <div class="wrap ct-in">
+    <div class="ct-l" data-rv>
+      <p class="eyebrow"><span class="dot"></span>Vamos conversar</p>
+      <h2 id="ct-t">Conta pra gente o terreno e o sonho.</h2>
+      <p class="lead">Respondemos em até um dia útil, de preferência por WhatsApp. A primeira visita ao terreno não tem custo.</p>
+      <p class="addr">Av. do Contorno, 0000 · Belo Horizonte, MG<br>Seg a sex, 8h às 18h</p>
+    </div>
+    <form class="form" id="form" data-rv novalidate>
+      <label for="f-nome">Seu nome</label>
+      <input id="f-nome" name="nome" type="text" autocomplete="name" required>
+      <label for="f-zap">WhatsApp</label>
+      <input id="f-zap" name="zap" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
+      <label for="f-msg">Sobre a obra</label>
+      <textarea id="f-msg" name="msg" rows="4" placeholder="Terreno, metragem, prazo desejado…"></textarea>
+      <button class="btn btn-ink" type="submit">Enviar pelo WhatsApp</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><b>Prumo Engenharia &amp; Construção</b> · © 2026</p>
+    <p class="demo">Site demonstrativo. A marca Prumo, os números, as obras e os depoimentos são fictícios e servem apenas para exibição de layout. Valores da calculadora são exemplos.</p>
+    <a href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Abrir WhatsApp da Prumo">WhatsApp · +55 00 0000-0000</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

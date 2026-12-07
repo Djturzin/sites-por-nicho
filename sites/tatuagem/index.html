@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corvina Tattoo Estúdio — Desenho feito para ficar</title>
+<meta name="description" content="Estúdio autoral de tatuagem: parede de flashes, simulador de posição no corpo, briefing sem pressa e guia de cuidados. Demonstração.">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Crect width=%2710%27 height=%2710%27 fill=%27%230d0c0b%27/%3E%3Ccircle cx=%275%27 cy=%275%27 r=%273%27 fill=%27%23a8231c%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Spectral:ital,wght@0,400;0,500;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#flash">Pular para o conteúdo</a>
+<div class="progress" id="bar" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <a class="brand" href="#hero" aria-label="Corvina Tattoo Estúdio, início">
+    <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24C10 12 22 8 34 10C28 12 26 15 27 18C30 20 33 20 35 19C30 28 20 34 10 32"/><path d="M6 24L2 29M27 18L21 24"/><circle cx="29" cy="13" r=".8" fill="currentColor"/></g></svg>
+    <span>Corvina</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#flash">Flashes</a>
+    <a href="#corpo">Simulador</a>
+    <a href="#processo">Processo</a>
+    <a href="#artistas">Artistas</a>
+    <a href="#cuidados">Cuidados</a>
+    <a href="#briefing" class="nav-cta">Briefing</a>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"><span class="bgword" id="ghost">Corvina</span></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="label"><span class="dot"></span> Estúdio autoral · agenda de janeiro aberta</p>
+      <h1><span class="ln">Desenho</span><span class="ln">feito para</span><span class="ln"><em>ficar.</em></span></h1>
+      <p class="lead">Aqui ninguém tem pressa. A gente conversa, desenha, ajusta e só depois pega a máquina. Fineline, tribal e old school, sempre do jeito que combina com a sua pele e com a sua história.</p>
+      <div class="cta-row">
+        <a class="btn" href="#flash">Ver a parede de flashes</a>
+        <a class="btn ghost" href="#corpo">Testar no corpo</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 100 100" id="heroArt" fill="none" stroke="currentColor" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="50" cy="50" r="47" stroke-dasharray="1 2.2"/>
+        <circle cx="50" cy="50" r="43"/>
+        <g id="heroFlash"></g>
+        <path d="M8 50h-3M92 50h3M50 8v-3M50 95v-3"/>
+      </svg>
+      <span class="stamp">Nanquim<br>&amp; papel</span>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Role <span></span></div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="marquee" aria-hidden="true"><div class="mq"><span>Fineline ✦ Tribal ✦ Old school ✦ Cobertura sob consulta ✦ Flash único ✦ Retoque incluso ✦ </span><span>Fineline ✦ Tribal ✦ Old school ✦ Cobertura sob consulta ✦ Flash único ✦ Retoque incluso ✦ </span></div></div>
+  <div class="wrap">
+    <p class="label dark">01 — O que a gente acredita</p>
+    <p class="mani" id="mani">Uma tatuagem é uma das poucas decisões que você carrega para sempre. Por isso a gente escuta antes de desenhar, explica antes de furar e cuida depois que acabou. Sem modinha, sem empurrar projeto grande, sem esconder o preço. Se o desenho não for pra você, a gente diz — e indica quem faz melhor.</p>
+    <div class="nums">
+      <div><b data-count="11">11</b><span>anos de estúdio</span></div>
+      <div><b data-count="3">3</b><span>artistas residentes</span></div>
+      <div><b data-count="1">1</b><span>cópia de cada flash</span></div>
+      <div><b data-count="30">30</b><span>dias de acompanhamento</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLASHES -->
+<section class="flash" id="flash">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label">02 — Parede de flashes</p>
+      <h2>Desenhos prontos,<br>tatuados <em>uma vez só.</em></h2>
+      <p>Flash é aquele desenho que já nasceu no papel e espera o dono certo. Cada um sai da parede quando é tatuado. Clique para ver detalhes, tamanho sugerido e testar no corpo.</p>
+    </header>
+    <div class="chips" role="group" aria-label="Filtrar por estilo" id="chips">
+      <button type="button" class="chip on" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="chip" data-f="Fineline" aria-pressed="false">Fineline</button>
+      <button type="button" class="chip" data-f="Tribal" aria-pressed="false">Tribal</button>
+      <button type="button" class="chip" data-f="Old school" aria-pressed="false">Old school</button>
+    </div>
+    <div class="wall" id="wall"></div>
+    <p class="wall-note" id="wallNote" aria-live="polite"></p>
+  </div>
+</section>
+
+<dialog class="modal" id="modal" aria-labelledby="mTitle">
+  <button class="x" type="button" id="mClose" aria-label="Fechar detalhes do flash">×</button>
+  <div class="m-art" id="mArt"></div>
+  <div class="m-info">
+    <p class="label dark" id="mStyle"></p>
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+    <dl class="specs" id="mSpecs"></dl>
+    <div class="cta-row">
+      <button type="button" class="btn dark" id="mSim">Testar no corpo</button>
+      <button type="button" class="btn dark ghost" id="mBook">Quero este flash</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- SIMULADOR -->
+<section class="sim" id="corpo">
+  <div class="wrap sim-grid">
+    <div class="sim-stage">
+      <div class="stage-card">
+        <svg id="body" viewBox="0 0 240 440" role="img" aria-label="Silhueta do corpo com o desenho escolhido na região selecionada">
+          <g id="silhouette"></g>
+          <g id="hot"></g>
+          <g id="tat"></g>
+        </svg>
+        <div class="stage-tag" id="stageTag" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="sim-ctrl">
+      <p class="label">03 — Simulador de posição</p>
+      <h2>Veja antes de <em>decidir.</em></h2>
+      <p class="sub">Escolha o desenho, a região e o tamanho. É uma prévia para a conversa, não um contrato: no estúdio a gente refaz tudo em estêncil, na sua pele, antes de começar.</p>
+
+      <div class="field-row">
+        <span class="fl-t" id="lblSide">Lado do corpo</span>
+        <div class="seg" role="group" aria-labelledby="lblSide" id="side">
+          <button type="button" class="on" data-s="frente" aria-pressed="true">Frente</button>
+          <button type="button" data-s="costas" aria-pressed="false">Costas</button>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <span class="fl-t" id="lblReg">Região</span>
+        <div class="regs" id="regs" role="group" aria-labelledby="lblReg"></div>
+      </div>
+
+      <div class="field-row">
+        <label class="fl-t" for="dsg">Desenho</label>
+        <select id="dsg"></select>
+      </div>
+
+      <div class="field-row">
+        <label class="fl-t" for="size">Tamanho <output id="sizeOut">10 cm</output></label>
+        <input type="range" id="size" min="4" max="40" value="10" step="1">
+      </div>
+
+      <div class="readout" id="readout" aria-live="polite"></div>
+      <div class="cta-row">
+        <button type="button" class="btn" id="toBrief">Levar para o briefing</button>
+      </div>
+      <p class="fine">Estimativas fictícias, só para esta demonstração. Tempo e valor reais dependem do desenho final e da pele.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="proc" id="processo">
+  <div class="wrap">
+    <header class="sec-head slim">
+      <p class="label">04 — Do primeiro papo à cicatriz</p>
+      <h2>Quatro passos,<br><em>nenhum pulado.</em></h2>
+    </header>
+    <div class="stack" id="stack">
+      <article class="pcard" style="--i:0">
+        <span class="pn">I</span>
+        <div class="pt"><h3>Conversa</h3><p>Você conta a ideia, mostra referências, fala do que tem medo. A gente fala de região, tamanho, dor e valor com franqueza. Dá para fazer por WhatsApp ou no estúdio, com café.</p><span class="meta">≈ 20 minutos · sem custo</span></div>
+        <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h34a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H26l-9 8v-8h-9a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z"/><path d="M14 22h22M14 28h14"/></g></svg>
+      </article>
+      <article class="pcard" style="--i:1">
+        <span class="pn">II</span>
+        <div class="pt"><h3>Desenho</h3><p>O artista desenha à mão, no tamanho real. Você vê, pede ajuste, e a gente refaz quantas vezes forem necessárias dentro do combinado. Flash da parede pula esta etapa — mas pode ser adaptado.</p><span class="meta">≈ 2 a 7 dias · aprovação sua</span></div>
+        <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 50l4-12L40 12l8 8-26 26z"/><path d="M34 18l8 8M14 38l8 8"/></g></svg>
+      </article>
+      <article class="pcard" style="--i:2">
+        <span class="pn">III</span>
+        <div class="pt"><h3>Sessão</h3><p>Estêncil na pele, posição aprovada de pé e deitado, material novo aberto na sua frente. Pausas quando você quiser. Ninguém olha o relógio, mas a gente avisa quando uma sessão passa do limite saudável.</p><span class="meta">1 a 5 h · material descartável</span></div>
+        <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 48L38 22M36 14l10 10M32 18l10 10"/><path d="M12 48l-2 5 5-2"/><path d="M46 8l6 6"/></g></svg>
+      </article>
+      <article class="pcard" style="--i:3">
+        <span class="pn">IV</span>
+        <div class="pt"><h3>Cicatrização</h3><p>Você sai com um guia impresso e o WhatsApp do artista. Em 30 dias, a gente olha como a pele respondeu e faz o retoque, se precisar, sem cobrar.</p><span class="meta">30 dias · retoque incluso</span></div>
+        <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8C20 22 14 30 14 38a16 16 0 0 0 32 0C46 30 40 22 30 8z"/><path d="M22 40a8 8 0 0 0 8 8"/></g></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ARTISTAS -->
+<section class="art" id="artistas">
+  <div class="wrap">
+    <header class="sec-head slim">
+      <p class="label">05 — Quem segura a máquina</p>
+      <h2>Três mãos,<br><em>três linguagens.</em></h2>
+    </header>
+    <div class="rows" id="rows">
+      <article class="row open">
+        <h3><button type="button" aria-expanded="true" aria-controls="r1"><span class="rn">Iara Volpi</span><span class="rs">Fineline · botânico</span><span class="rp" aria-hidden="true">+</span></button></h3>
+        <div class="rb" id="r1"><div><p>Traço de 1 agulha, composições que respiram. Iara começou desenhando nanquim em caderno e ainda carrega um no bolso. Prefere projetos pequenos e delicados, e é sincera quando uma linha tão fina não vai envelhecer bem naquele lugar.</p><ul><li>Agenda: terças a sextas</li><li>Sessão mínima: 2 h</li><li>Não faz: cobertura de tatuagem escura</li></ul></div><svg viewBox="0 0 100 100" class="mini" aria-hidden="true" data-mini="flor"></svg></div>
+      </article>
+      <article class="row">
+        <h3><button type="button" aria-expanded="false" aria-controls="r2"><span class="rn">Dante Moreira</span><span class="rs">Old school · tradicional</span><span class="rp" aria-hidden="true">+</span></button></h3>
+        <div class="rb" id="r2"><div><p>Contorno grosso, cor chapada e símbolos que o mar e a estrada já conheciam. Dante tatua como se tatuava nos anos 50, só que com agulha descartável e muita paciência. Adora cobertura quando o desenho antigo tem conserto.</p><ul><li>Agenda: quartas a sábados</li><li>Sessão mínima: 3 h</li><li>Faz: cobertura sob avaliação</li></ul></div><svg viewBox="0 0 100 100" class="mini" aria-hidden="true" data-mini="ancora"></svg></div>
+      </article>
+      <article class="row">
+        <h3><button type="button" aria-expanded="false" aria-controls="r3"><span class="rn">Zeca Antunes</span><span class="rs">Tribal · blackwork</span><span class="rp" aria-hidden="true">+</span></button></h3>
+        <div class="rb" id="r3"><div><p>Preto sólido, geometria e leitura do corpo. Zeca estuda o músculo antes de desenhar, porque tribal bom acompanha o movimento. Estuda a origem de cada padrão e recusa o que for apropriação de cultura que não é a dele.</p><ul><li>Agenda: segundas a quintas</li><li>Sessão mínima: 4 h</li><li>Faz: peças longas, em etapas</li></ul></div><svg viewBox="0 0 100 100" class="mini" aria-hidden="true" data-mini="sol"></svg></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CUIDADOS -->
+<section class="care" id="cuidados">
+  <div class="wrap care-grid">
+    <div class="care-side">
+      <p class="label dark">06 — Depois da tatuagem</p>
+      <h2>A obra é sua.<br><em>O cuidado também.</em></h2>
+      <p>Metade do resultado acontece em casa. Este é o guia que entregamos impresso. Marque o que já fez e acompanhe o seu progresso.</p>
+      <div class="ring-box">
+        <svg viewBox="0 0 80 80" class="ring" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="rgba(13,12,11,.15)" stroke-width="5"/><circle id="ringP" cx="40" cy="40" r="34" fill="none" stroke="#a8231c" stroke-width="5" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 40 40)"/></svg>
+        <div><b id="ringT">0 de 8</b><span>cuidados marcados</span></div>
+      </div>
+      <ul class="checks" id="checks">
+        <li><label><input type="checkbox"><span>Lavar bem as mãos antes de tocar na tatuagem</span></label></li>
+        <li><label><input type="checkbox"><span>Lavar com água morna e sabonete neutro, sem esfregar</span></label></li>
+        <li><label><input type="checkbox"><span>Secar dando leves batidinhas com papel toalha limpo</span></label></li>
+        <li><label><input type="checkbox"><span>Passar camada fina da pomada indicada pelo artista</span></label></li>
+        <li><label><input type="checkbox"><span>Usar roupa folgada e limpa sobre a região</span></label></li>
+        <li><label><input type="checkbox"><span>Evitar sol, piscina, mar e sauna durante a cicatrização</span></label></li>
+        <li><label><input type="checkbox"><span>Não coçar nem arrancar casquinhas, mesmo que dê vontade</span></label></li>
+        <li><label><input type="checkbox"><span>Agendar a revisão de 30 dias</span></label></li>
+      </ul>
+    </div>
+    <div class="care-line" id="careLine">
+      <div class="track"><i id="trackFill"></i></div>
+      <div class="cstep"><span class="d">Dia 0</span><h3>Saindo do estúdio</h3><p>A região fica quente, sensível e brilhante. Cobrimos com filme ou curativo próprio. Siga o tempo combinado antes de retirar e não improvise com produtos de farmácia.</p></div>
+      <div class="cstep"><span class="d">Dias 1 a 3</span><h3>A fase chorosa</h3><p>Sai um pouco de plasma e tinta, é normal. Lavagem delicada, secagem sem esfregar e hidratação leve. A pele pode ficar vermelha e inchada, como uma queimadura de sol.</p></div>
+      <div class="cstep"><span class="d">Dias 4 a 14</span><h3>Descamação e coceira</h3><p>Surgem pequenas casquinhas e a coceira aparece. Bata de leve, nunca arranque. A cor pode parecer opaca: é a pele nova se formando por cima.</p></div>
+      <div class="cstep"><span class="d">Dias 15 a 30</span><h3>Pele assentando</h3><p>A cor volta, a textura se acerta. Protetor solar vira hábito. Se algo parecer diferente — calor, pus, febre — procure atendimento médico e avise o estúdio.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="voices" id="vozes">
+  <div class="wrap">
+    <p class="label">07 — Palavras de quem passou por aqui <span class="tiny">(depoimentos fictícios)</span></p>
+    <div class="vgrid">
+      <figure><blockquote>“Fui com medo e saí com um desenho que parecia ter sido feito para mim. A Iara refez o estêncil três vezes sem demonstrar pressa.”</blockquote><figcaption>Marina T., primeira tatuagem</figcaption></figure>
+      <figure><blockquote>“O Dante me disse que a ideia que eu trouxe ficaria melhor menor. Economizei dinheiro e ganhei uma âncora bonita demais.”</blockquote><figcaption>Rogério A., cliente há 4 anos</figcaption></figure>
+      <figure><blockquote>“O guia de cuidados impresso salvou minha cicatrização. E o Zeca mandou mensagem no dia 10 só para saber como estava.”</blockquote><figcaption>Camila B., peça em blackwork</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BRIEFING -->
+<section class="brief" id="briefing">
+  <div class="wrap brief-grid">
+    <div class="brief-intro">
+      <p class="label dark">08 — Briefing</p>
+      <h2>Conte a ideia.<br><em>A gente responde.</em></h2>
+      <p>Quanto mais você contar, melhor. Respondemos em até dois dias úteis, por WhatsApp. Se você já testou algo no simulador, ele vem junto.</p>
+      <div class="summary" id="sumBox" aria-live="polite"><b>Sua prévia</b><span id="sumTxt">Nenhum desenho escolhido ainda.</span></div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="two">
+        <label>Nome<input type="text" name="nome" autocomplete="name" required></label>
+        <label>WhatsApp<input type="tel" name="zap" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required></label>
+      </div>
+      <label>Qual é a ideia?<textarea name="ideia" rows="4" placeholder="Conte o que você imagina, o significado, referências, onde viu algo parecido…" required></textarea></label>
+      <fieldset>
+        <legend>Estilo</legend>
+        <div class="pills">
+          <label><input type="radio" name="estilo" value="Fineline" checked><span>Fineline</span></label>
+          <label><input type="radio" name="estilo" value="Tribal"><span>Tribal</span></label>
+          <label><input type="radio" name="estilo" value="Old school"><span>Old school</span></label>
+          <label><input type="radio" name="estilo" value="Ainda não sei"><span>Ainda não sei</span></label>
+        </div>
+      </fieldset>
+      <div class="two">
+        <label>Região do corpo<select name="regiao" id="fReg"><option>Ainda não decidi</option></select></label>
+        <label>Tamanho aproximado (cm)<input type="number" name="tam" id="fTam" min="1" max="80" placeholder="10"></label>
+      </div>
+      <label>Flash escolhido (opcional)<select name="flash" id="fFlash"><option value="">Nenhum, quero algo autoral</option></select></label>
+      <label>Alergias, medicamentos ou condições que o artista deve saber<input type="text" name="saude" placeholder="Anticoagulantes, alergia a látex, pele sensível…"></label>
+      <label class="chk"><input type="checkbox" name="maior" required><span>Tenho 18 anos ou mais e entendo que a tatuagem é permanente.</span></label>
+      <button type="submit" class="btn">Enviar briefing</button>
+      <p class="err" id="err" role="alert"></p>
+      <div class="ok" id="ok" hidden>
+        <b>Recebido com carinho.</b>
+        <p id="okTxt"></p>
+        <a class="btn dark" id="okLink" href="#" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a>
+        <small>Demonstração: nenhum dado foi enviado a lugar nenhum.</small>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="faq" id="duvidas">
+  <div class="wrap faq-grid">
+    <h2>Dúvidas que<br><em>todo mundo tem.</em></h2>
+    <div class="qs">
+      <details><summary>Dói muito?</summary><p>Depende da região, do tamanho e da sua sensibilidade. Costelas, coluna e peito costumam incomodar mais; braço e coxa, menos. Fazemos pausas sempre que você pedir.</p></details>
+      <details><summary>Qual a idade mínima?</summary><p>18 anos, com documento. Não abrimos exceção, nem com autorização de responsáveis.</p></details>
+      <details><summary>Quanto custa?</summary><p>Valor por projeto, definido depois da conversa. Flash tem preço fechado na parede. Nunca cobramos taxa para desenhar ou refazer um ajuste combinado.</p></details>
+      <details><summary>Posso cobrir uma tatuagem antiga?</summary><p>Às vezes. Depende de cor, densidade e idade do traço. Mande uma foto no briefing e o artista avalia com honestidade.</p></details>
+      <details><summary>Preciso fazer algo antes da sessão?</summary><p>Durma bem, coma, hidrate a pele nos dias anteriores e evite álcool por 24 horas. Informe medicamentos que alteram a coagulação.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fcols">
+      <div><p class="fbrand">Corvina</p><p>Tattoo Estúdio autoral.<br>Rua das Acácias, 118 · Vila Nova</p></div>
+      <div><p class="fh">Horários</p><p>Seg a qui · 11h–19h<br>Sex e sáb · 11h–20h<br>Domingo fechado</p></div>
+      <div><p class="fh">Conversa</p><p><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a><br><a href="mailto:oi@corvina.example">oi@corvina.example</a></p></div>
+    </div>
+    <p class="demo">Site demonstrativo. Marca, nomes, números, endereço e depoimentos são fictícios e foram criados apenas para ilustração. Nenhum formulário é enviado.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

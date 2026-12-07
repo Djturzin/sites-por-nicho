@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FORJA Cross — Treino funcional e cross training para todo mundo</title>
+<meta name="description" content="Aulas de cross training, funcional, HIIT e força com acompanhamento de perto. Grade semanal, cronômetro de WOD e calculadora de plano. Primeira aula grátis.">
+<meta name="theme-color" content="#2638ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232638ff'/%3E%3Cpath d='M18 48V16h28v8H27v6h16v8H27v10z' fill='%23efede4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#topo" aria-label="FORJA Cross — início">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor"/><path d="M18 48V16h28v8H27v6h16v8H27v10z" fill="var(--chalk)"/></svg>
+    <span>FORJA<small>cross</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#modalidades">Modalidades</a>
+    <a href="#grade">Grade</a>
+    <a href="#wod">WOD</a>
+    <a href="#semana">1ª semana</a>
+    <a href="#planos">Planos</a>
+    <a href="#faq">Dúvidas</a>
+  </nav>
+  <a class="btn btn--sm hdr__cta" href="#planos" data-wa="Oi! Quero agendar minha aula experimental grátis na FORJA Cross.">Aula grátis</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <svg class="hero__plate" id="plate" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="196" fill="#2638ff"/>
+    <circle cx="200" cy="200" r="168" fill="none" stroke="#efede4" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <circle cx="200" cy="200" r="140" fill="#1b29d6"/>
+    <circle cx="200" cy="200" r="64" fill="#efede4"/>
+    <circle cx="200" cy="200" r="26" fill="#2638ff"/>
+    <g id="plateTicks" stroke="#efede4" stroke-width="5" stroke-linecap="round"></g>
+    <text x="200" y="104" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="40" fill="#efede4" letter-spacing="4">25 KG</text>
+  </svg>
+  <div class="hero__in">
+    <p class="chip chip--live" id="nextClass" aria-live="polite"><i></i><span>Carregando próxima aula…</span></p>
+    <h1 class="hero__h">
+      <span class="ln"><span>Sua força</span></span>
+      <span class="ln"><span class="outline">começa</span></span>
+      <span class="ln"><span>aqui<em>.</em></span></span>
+    </h1>
+    <p class="hero__p">Treino em grupo com coach de olho em você, do primeiro dia ao centésimo. Aqui ninguém precisa “já estar em forma” para começar — a gente adapta cada movimento ao seu momento.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#grade">Ver grade de aulas</a>
+      <a class="btn btn--ghost" href="#wod">Testar o cronômetro</a>
+    </div>
+    <ul class="hero__stats">
+      <li><b data-count="1240">0</b><span>alunos treinando</span></li>
+      <li><b data-count="38">0</b><span>aulas por semana</span></li>
+      <li><b data-count="6">0</b><span>coaches no tatame</span></li>
+    </ul>
+  </div>
+  <div class="sticker" aria-hidden="true"><span>1ª aula<br><b>grátis</b></span></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__t"><span>Cross training ✦ Funcional ✦ HIIT ✦ Força ✦ Mobilidade ✦ Base iniciante ✦ </span><span>Cross training ✦ Funcional ✦ HIIT ✦ Força ✦ Mobilidade ✦ Base iniciante ✦ </span></div></div>
+
+<!-- MANIFESTO -->
+<section class="manif" id="manifesto">
+  <div class="manif__pin">
+    <p class="eyebrow">O jeito FORJA</p>
+    <p class="manif__t" id="manifT">Não é sobre ser o mais forte da sala. É sobre aparecer na terça-feira chuvosa, escalar o movimento sem vergonha, comemorar a primeira barra e voltar na quinta. A gente cuida da técnica, da carga e do clima. Você cuida de chegar.</p>
+  </div>
+</section>
+
+<!-- MODALIDADES (cards empilhados) -->
+<section class="mods" id="modalidades">
+  <div class="mods__head">
+    <p class="eyebrow">Modalidades</p>
+    <h2>Seis jeitos de<br>suar com <span class="hl">sentido</span></h2>
+    <p>Misture as modalidades como quiser durante a semana. Todas as aulas têm versão iniciante e versão avançada, no mesmo horário.</p>
+  </div>
+  <div class="stack">
+    <article class="card c1">
+      <div class="card__n">01</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="6"/><rect x="14" y="54" width="92" height="12" rx="6" fill="currentColor"/><rect x="22" y="30" width="10" height="60" rx="4" fill="currentColor"/><rect x="88" y="30" width="10" height="60" rx="4" fill="currentColor"/></svg>
+      <h3>Cross Training</h3>
+      <p>O clássico: levantamento olímpico, ginástica e condicionamento num WOD diferente a cada dia. Intenso, variado e muito divertido em turma.</p>
+      <ul><li>60 min</li><li>Todos os níveis</li><li>Carga escalável</li></ul>
+    </article>
+    <article class="card c2">
+      <div class="card__n">02</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 90 60 20l40 70z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="60" cy="68" r="10" fill="currentColor"/></svg>
+      <h3>Funcional</h3>
+      <p>Movimentos do dia a dia — agachar, puxar, empurrar, carregar — com kettlebell, elástico e peso do corpo. Ótimo para ganhar disposição e postura.</p>
+      <ul><li>50 min</li><li>Baixo impacto</li><li>Foco em postura</li></ul>
+    </article>
+    <article class="card c3">
+      <div class="card__n">03</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M10 60h22l12-34 18 68 14-52 8 18h26" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>HIIT</h3>
+      <p>Intervalos curtos e fortes, 45 minutos que passam voando. Queima calórica alta, música alta e a turma puxando você pra frente.</p>
+      <ul><li>45 min</li><li>Cardio</li><li>Intervalado</li></ul>
+    </article>
+    <article class="card c4">
+      <div class="card__n">04</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><rect x="8" y="48" width="104" height="24" rx="6" fill="currentColor"/><rect x="22" y="22" width="16" height="76" rx="4" fill="currentColor"/><rect x="82" y="22" width="16" height="76" rx="4" fill="currentColor"/></svg>
+      <h3>Força</h3>
+      <p>Agachamento, supino, terra e press com progressão planejada. Você anota suas cargas e vê o número subir mês a mês.</p>
+      <ul><li>60 min</li><li>Progressão</li><li>Técnica detalhada</li></ul>
+    </article>
+    <article class="card c5">
+      <div class="card__n">05</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 14c14 18 14 34 0 52-14-18-14-34 0-52zM28 52c18 2 28 14 32 38-20 0-32-12-32-38zM92 52c-18 2-28 14-32 38 20 0 32-12 32-38z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg>
+      <h3>Mobilidade</h3>
+      <p>Alongamento ativo, respiração e liberação para destravar quadril e ombro. A aula que faz o resto da semana render mais.</p>
+      <ul><li>45 min</li><li>Recuperação</li><li>Sem pressa</li></ul>
+    </article>
+    <article class="card c6">
+      <div class="card__n">06</div>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="6"/><path d="M40 62l14 14 28-32" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Base Iniciante</h3>
+      <p>Turma pequena (até 8 pessoas) para quem nunca treinou ou está voltando. Aprendemos cada movimento do zero, sem cronômetro correndo atrás de você.</p>
+      <ul><li>50 min</li><li>Máx. 8 alunos</li><li>Do zero</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- GRADE -->
+<section class="grade" id="grade">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Grade semanal</p>
+      <h2>Encontre a aula que<br>cabe na sua rotina</h2>
+    </div>
+
+    <div class="days" role="tablist" aria-label="Dia da semana" id="days"></div>
+
+    <div class="filters">
+      <fieldset>
+        <legend>Modalidade</legend>
+        <div class="chips" id="fMod"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Horário</legend>
+        <div class="chips" id="fPer"></div>
+      </fieldset>
+    </div>
+
+    <p class="grade__count" id="gradeCount" aria-live="polite"></p>
+    <ul class="list" id="list"></ul>
+    <p class="grade__note">As vagas mostradas são um exemplo ilustrativo desta demonstração.</p>
+  </div>
+</section>
+
+<!-- WOD -->
+<section class="wod" id="wod">
+  <div class="wrap wod__grid">
+    <div class="wod__left">
+      <p class="eyebrow">WOD interativo</p>
+      <h2>Cronômetro de<br>treino do dia</h2>
+      <p class="wod__lead">Escolha o formato, aperte play e sinta o ritmo de uma aula. Marque seus rounds e escolha a versão do movimento — escalar é inteligência, não fraqueza.</p>
+
+      <div class="presets" id="presets" role="radiogroup" aria-label="Formato do treino"></div>
+      <label class="switch"><input type="checkbox" id="scaled"><span class="switch__ui"></span><span>Versão iniciante (escalada)</span></label>
+
+      <div class="moves" aria-live="polite">
+        <h3 id="wodName"></h3>
+        <p id="wodDesc"></p>
+        <ol id="moves"></ol>
+      </div>
+    </div>
+
+    <div class="wod__right">
+      <div class="timer" id="timer" data-state="idle">
+        <svg class="ring" viewBox="0 0 300 300" aria-hidden="true">
+          <circle cx="150" cy="150" r="132" class="ring__bg"/>
+          <circle cx="150" cy="150" r="132" class="ring__fg" id="ringFg" transform="rotate(-90 150 150)"/>
+        </svg>
+        <div class="timer__c">
+          <span class="timer__label" id="tLabel">Pronto?</span>
+          <output class="timer__time" id="tTime" aria-label="Tempo">00:00</output>
+          <span class="timer__round" id="tRound">Round 1</span>
+        </div>
+      </div>
+      <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+      <div class="ctrl">
+        <button class="btn btn--big" id="bGo" type="button">Começar</button>
+        <button class="btn btn--ghost btn--big" id="bReset" type="button">Zerar</button>
+      </div>
+      <div class="tally" id="tally">
+        <span>Rounds completos</span>
+        <div>
+          <button type="button" id="tMinus" aria-label="Remover um round">−</button>
+          <output id="tCount" aria-live="polite">0</output>
+          <button type="button" id="tPlus" aria-label="Marcar mais um round">+</button>
+        </div>
+      </div>
+      <p class="wod__msg" id="wodMsg" aria-live="polite"></p>
+      <button class="mute" id="mute" type="button" aria-pressed="false">Som: ligado</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRIMEIRA SEMANA -->
+<section class="week" id="semana">
+  <div class="wrap week__grid">
+    <div class="week__side">
+      <div class="week__pin">
+        <p class="eyebrow">Para quem está começando</p>
+        <h2>Sua primeira<br>semana, passo<br>a passo</h2>
+        <p>Sem pegadinha e sem “aguenta firme”. Você sabe o que vai acontecer em cada dia.</p>
+        <div class="week__prog" aria-hidden="true"><span id="weekNum">1</span><small>/ 5</small></div>
+      </div>
+    </div>
+    <ol class="steps" id="steps">
+      <li><b>Dia 1</b><h3>Conversa e avaliação</h3><p>Um coach conversa com você sobre objetivos, histórico e qualquer dor ou lesão. Medimos mobilidade e fazemos testes leves. Zero julgamento.</p></li>
+      <li><b>Dia 2</b><h3>Aula Base Iniciante</h3><p>Turma de até 8 pessoas aprende agachar, empurrar, puxar e levantar do chão com técnica segura. Pode errar — é para isso que estamos ali.</p></li>
+      <li><b>Dia 3</b><h3>Mobilidade e descanso ativo</h3><p>Uma aula calma para soltar o corpo e entender como a recuperação funciona. Aqui é onde muita gente se apaixona.</p></li>
+      <li><b>Dia 4</b><h3>Seu primeiro WOD</h3><p>Entra na turma regular com a versão escalada. O coach fica perto, ajusta a carga e comemora cada round com você.</p></li>
+      <li><b>Dia 5</b><h3>Revisão e meta de 30 dias</h3><p>Olhamos como foi, ajustamos a frequência ideal e definimos juntos uma primeira meta realista. A partir daí, é constância.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- COACHES -->
+<section class="coaches" id="coaches">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Coaches</p>
+      <h2>Quem vai estar<br>do seu lado</h2>
+    </div>
+    <div class="cgrid">
+      <article class="coach" style="--a:#2638ff;--b:#ff4a36"><div class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="var(--a)"/><path d="M0 70c20-18 40-18 60-6s28 8 40-2v38H0z" fill="var(--b)"/><text x="50" y="62" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="44" fill="#efede4">RM</text></svg></div><h3>Rafa Menezes</h3><b>Cross e Força</b><p>Ex-atleta de remo. Paciente com quem tem medo de barra — e tem um jeito de explicar o agachamento que parece mágica.</p></article>
+      <article class="coach" style="--a:#ff4a36;--b:#ffcf3f"><div class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="var(--a)"/><path d="M0 70c20-18 40-18 60-6s28 8 40-2v38H0z" fill="var(--b)"/><text x="50" y="62" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="44" fill="#efede4">LS</text></svg></div><h3>Lia Sampaio</h3><b>Base e Mobilidade</b><p>Fisioterapeuta de formação. Cuida da turma iniciante e acredita que ninguém precisa sentir dor para evoluir.</p></article>
+      <article class="coach" style="--a:#0c0e1b;--b:#2638ff"><div class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="var(--a)"/><path d="M0 70c20-18 40-18 60-6s28 8 40-2v38H0z" fill="var(--b)"/><text x="50" y="62" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="44" fill="#efede4">BC</text></svg></div><h3>Bia Cardoso</h3><b>HIIT e Cross</b><p>Voz mais alta da casa e coração ainda maior. Faz playlist por aula e sabe o nome de todo mundo no primeiro dia.</p></article>
+      <article class="coach" style="--a:#ffcf3f;--b:#0c0e1b"><div class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="var(--a)"/><path d="M0 70c20-18 40-18 60-6s28 8 40-2v38H0z" fill="var(--b)"/><text x="50" y="62" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="44" fill="#efede4">TB</text></svg></div><h3>Téo Barreto</h3><b>Funcional e Força</b><p>Treinou 10 anos sozinho antes de virar coach. Por isso entende quem chega perdido e sem saber por onde começar.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS / CALCULADORA -->
+<section class="plan" id="planos">
+  <div class="wrap plan__grid">
+    <div class="plan__form">
+      <p class="eyebrow">Calculadora de plano</p>
+      <h2>Monte o plano<br>do seu jeito</h2>
+      <p class="plan__lead">Sem fidelidade escondida. Ajuste a frequência, o prazo e os extras e veja o valor na hora.</p>
+
+      <fieldset>
+        <legend>1. Quantas vezes por semana?</legend>
+        <div class="opts" id="oFreq"></div>
+      </fieldset>
+      <fieldset>
+        <legend>2. Quais modalidades?</legend>
+        <div class="opts" id="oMod"></div>
+      </fieldset>
+      <fieldset>
+        <legend>3. Qual o prazo?</legend>
+        <div class="opts" id="oTerm"></div>
+      </fieldset>
+      <fieldset>
+        <legend>4. Quer algum extra?</legend>
+        <div class="opts opts--chk" id="oExtra"></div>
+      </fieldset>
+    </div>
+
+    <aside class="receipt" aria-live="polite">
+      <div class="receipt__in">
+        <p class="eyebrow">Seu plano</p>
+        <h3 id="rName">—</h3>
+        <ul id="rLines"></ul>
+        <div class="receipt__tot">
+          <span>por mês</span>
+          <strong>R$ <b id="rMonth">0</b></strong>
+        </div>
+        <p class="receipt__sub" id="rSub"></p>
+        <a class="btn btn--block" id="rCta" href="#" target="_blank" rel="noopener">Quero esse plano no WhatsApp</a>
+        <p class="receipt__fine">Valores fictícios de demonstração. A primeira aula é sempre grátis.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="quotes" id="depoimentos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Quem já começou</p>
+      <h2>“Achei que não<br>era pra mim.”</h2>
+    </div>
+    <div class="qrow">
+      <figure><blockquote>Cheguei aos 41 sem treinar nada há anos. Na primeira aula o Téo me deu uma barra de PVC e disse “hoje é só pra aprender”. Faz 8 meses e já levanto mais que o meu peso morto inicial.</blockquote><figcaption><b>Marcela T.</b> · aluna há 8 meses</figcaption></figure>
+      <figure><blockquote>O que me prendeu foi o clima. Ninguém olha torto se você é o último a terminar — aliás, a turma inteira para pra te aplaudir. Isso muda tudo.</blockquote><figcaption><b>Diego A.</b> · aluno há 1 ano</figcaption></figure>
+      <figure><blockquote>Voltei a treinar depois da gravidez com a Lia na turma base. Ela adaptou tudo com um carinho enorme. Hoje faço Cross três vezes por semana e tenho energia pra brincar com minha filha.</blockquote><figcaption><b>Priscila R.</b> · aluna há 5 meses</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq__grid">
+    <div>
+      <p class="eyebrow">Dúvidas comuns</p>
+      <h2>Ainda com<br>um “será que…”?</h2>
+    </div>
+    <div class="acc">
+      <details><summary>Preciso estar em forma para começar?</summary><p>Não. É exatamente o contrário: você começa para chegar lá. Todos os movimentos têm versão adaptada e o coach ajusta a carga ao seu nível.</p></details>
+      <details><summary>E se eu tiver alguma lesão ou limitação?</summary><p>Conta pra gente na avaliação inicial. Adaptamos os exercícios e, se for preciso, pedimos liberação do seu médico antes de começar.</p></details>
+      <details><summary>Como funciona a aula experimental?</summary><p>É uma aula completa, sem custo e sem compromisso. Você chega 15 minutos antes, conhece o espaço e o coach e treina normalmente com a turma.</p></details>
+      <details><summary>Posso mudar de plano depois?</summary><p>Pode. Você sobe ou desce de frequência no mês seguinte, sem multa. Nos planos trimestral e semestral o desconto continua valendo.</p></details>
+      <details><summary>Preciso levar algum equipamento?</summary><p>Só roupa confortável, tênis fechado e uma garrafa d’água. Barra, anilhas, kettlebells e o resto ficam por nossa conta.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="final__in">
+    <h2>Sua primeira aula<br>é por nossa conta.</h2>
+    <p>Escolha o dia, apareça de tênis e coragem. O resto a gente resolve juntos.</p>
+    <a class="btn btn--light btn--big" href="#" data-wa="Oi! Quero agendar minha aula experimental grátis na FORJA Cross.">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <a class="logo" href="#topo" aria-label="FORJA Cross — voltar ao topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor"/><path d="M18 48V16h28v8H27v6h16v8H27v10z" fill="var(--ink)"/></svg><span>FORJA<small>cross</small></span></a>
+        <p>Rua do Exemplo, 123 — Centro<br>Seg a Sex 6h–21h · Sáb 8h–12h</p>
+      </div>
+      <nav aria-label="Rodapé"><a href="#modalidades">Modalidades</a><a href="#grade">Grade</a><a href="#wod">WOD</a><a href="#planos">Planos</a><a href="#faq">Dúvidas</a></nav>
+    </div>
+    <p class="foot__demo">Site demonstrativo. A marca FORJA Cross, os números, preços, horários, coaches e depoimentos são fictícios e foram criados apenas para exemplificar este tipo de projeto.</p>
+  </div>
+</footer>
+
+<a class="wafab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.5 3 15.3c0 2.6.9 5 2.4 7L4 28.5l6.4-2.1c1.7.9 3.6 1.4 5.6 1.4 7.2 0 13-5.5 13-12.3S23.2 3 16 3z"/><circle cx="10.5" cy="15.5" r="1.7" fill="#1fbf6b"/><circle cx="16" cy="15.5" r="1.7" fill="#1fbf6b"/><circle cx="21.5" cy="15.5" r="1.7" fill="#1fbf6b"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caixa Aberta · Moda, casa e presentes que chegam como presente</title>
+<meta name="description" content="Caixa Aberta: loja online de moda, casa e presentes com curadoria, embalagem caprichada, frete grátis acima de R$ 199 e troca em 30 dias. Site demonstrativo.">
+<meta name="theme-color" content="#4b2bff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#vitrine">Pular para a vitrine</a>
+
+<!-- ========== TOPO FIXO ========== -->
+<header class="top" id="top">
+  <div class="ticker" aria-label="Promoções da semana"><div class="ticker-track" id="tickerTrack"></div></div>
+  <div class="bar">
+    <a class="logo" href="#inicio" aria-label="Caixa Aberta, início">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><g stroke="#1b1030" stroke-width="3" stroke-linejoin="round"><path d="M6 17h28l-3 17H9z" fill="#4b2bff"/><path d="M6 17 3 9l10 3 2 5zM34 17l3-8-10 3-2 5z" fill="#ff3d71"/><circle cx="20" cy="9" r="4" fill="#ffd23f"/></g></svg>
+      <span>Caixa Aberta</span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#vitrine" data-nav="vitrine">Vitrine</a>
+      <a href="#oferta" data-nav="oferta">Oferta relâmpago</a>
+      <a href="#presente" data-nav="presente">Caixa de presente</a>
+      <a href="#avaliacoes" data-nav="avaliacoes">Avaliações</a>
+      <a href="#rastreio" data-nav="rastreio">Rastrear pedido</a>
+    </nav>
+    <label class="search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="m15 15 6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Buscar achados…" aria-label="Buscar produtos" autocomplete="off"></label>
+    <a class="btn btn-pink hcta" href="#presente">Montar caixa</a>
+    <button class="cart-btn" id="cartBtn" aria-label="Abrir sacola" aria-haspopup="dialog">
+      <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 9h18l-1.6 14H6.6z"/><path d="M10 9V7a4 4 0 0 1 8 0v2"/></g></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Abrir menu"><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu mobile">
+    <a href="#vitrine">Vitrine</a><a href="#oferta">Oferta relâmpago</a><a href="#presente">Caixa de presente</a><a href="#avaliacoes">Avaliações</a><a href="#rastreio">Rastrear pedido</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+<!-- ========== HERO / ENTRADA DA LOJA ========== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Moda · Casa · Presentes</p>
+      <h1 id="h1">Achados que você nem sabia que <em>precisava.</em></h1>
+      <p class="sub">Curadoria de produtos com design, qualidade e preço justo. Chega rápido, vem bem embalado e, se não gostar, a gente troca sem enrolação.</p>
+      <div class="cta-row">
+        <a class="btn btn-pink" href="#vitrine">Ver a vitrine <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#presente">Montar caixa de presente</a>
+      </div>
+      <ul class="chips">
+        <li>Frete grátis acima de R$ 199</li><li>Troca em 30 dias</li><li>Pix com 8% off</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 560 500" id="heroBox" role="img">
+        <ellipse cx="280" cy="470" rx="210" ry="18" fill="#1b1030" opacity=".16"/>
+        <g id="hbBack">
+          <path d="M90 270 130 215H430L470 270Z" fill="#2f16c4" stroke="#1b1030" stroke-width="5" stroke-linejoin="round"/>
+        </g>
+        <g id="hbItems"></g>
+        <g id="hbFront" stroke="#1b1030" stroke-width="5" stroke-linejoin="round">
+          <path d="M90 270H470V450H90Z" fill="#4b2bff"/>
+          <path d="M90 270H470V300H90Z" fill="#ffd23f"/>
+          <rect x="236" y="270" width="88" height="180" fill="#ff3d71"/>
+          <path id="flapL" d="M90 270 52 214 114 196 130 215Z" fill="#ff3d71"/>
+          <path id="flapR" d="M470 270 508 214 446 196 430 215Z" fill="#ff3d71"/>
+          <text x="280" y="394" text-anchor="middle" font-family="Archivo Black" font-size="26" fill="#fff6e0" stroke="none" transform="rotate(-4 280 394)">ABRA!</text>
+        </g>
+      </svg>
+      <svg class="seal" viewBox="0 0 120 120" width="120" height="120">
+        <defs><path id="sealPath" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="#ffd23f" stroke="#1b1030" stroke-width="4"/>
+        <text class="seal-text" font-family="Archivo Black" font-size="12.4" fill="#1b1030"><textPath href="#sealPath">CUPOM ABRE10 · 10% OFF · CUPOM ABRE10 ·</textPath></text>
+        <text x="60" y="68" text-anchor="middle" font-family="Archivo Black" font-size="24" fill="#1b1030">-10%</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FITA ========== -->
+<div class="tape" aria-hidden="true"><div class="tape-track" id="tapeTrack"></div></div>
+
+<!-- ========== VITRINE ========== -->
+<section class="sheet vitrine" id="vitrine" aria-labelledby="vtitle">
+  <div class="wrap">
+    <div class="vhead">
+      <div>
+        <p class="eyebrow eb-light">A vitrine</p>
+        <h2 id="vtitle">Só entra o que a gente <em>usaria.</em></h2>
+      </div>
+      <p class="vlead">Dez achados da semana. Passe o mouse e clique em <b>Espiar</b> para ver de pertinho, trocar de cor e adicionar na sacola sem sair daqui.</p>
+    </div>
+    <div class="tabsbar" id="tabsbar">
+      <div class="tabs" role="tablist" aria-label="Categorias">
+        <button class="tab is-on" role="tab" aria-selected="true" data-cat="todos">Tudo <i id="n-todos">10</i></button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="moda">Moda <i id="n-moda"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="casa">Casa <i id="n-casa"></i></button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="presentes">Presentes <i id="n-presentes"></i></button>
+      </div>
+      <p class="found" id="found" aria-live="polite">10 achados</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p><b>Nada por aqui com esse nome.</b> Tente “caneca”, “vela” ou limpe a busca.</p>
+      <button class="btn btn-pink" id="clearQ">Limpar busca</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== OFERTA RELÂMPAGO (sticky, é coberta pela próxima seção) ========== -->
+<section class="flash" id="oferta" aria-labelledby="ftitle">
+  <div class="flash-in wrap">
+    <div class="flash-head">
+      <div>
+        <p class="eyebrow eb-ink">⚡ Oferta relâmpago</p>
+        <h2 id="ftitle">Três achados com até <em>30% off.</em><br>Enquanto o relógio anda.</h2>
+        <p class="flash-sub">Estoque separado só para esta oferta. Quando zerar, volta ao preço normal, sem pegadinha.</p>
+      </div>
+      <div class="clock" role="timer" aria-label="Tempo restante da oferta">
+        <div class="clock-cell"><b id="cH">02</b><small>horas</small></div>
+        <span>:</span>
+        <div class="clock-cell"><b id="cM">47</b><small>min</small></div>
+        <span>:</span>
+        <div class="clock-cell"><b id="cS">13</b><small>seg</small></div>
+      </div>
+    </div>
+    <div class="flash-grid" id="flashGrid"></div>
+  </div>
+</section>
+
+<!-- ========== CAIXA DE PRESENTE ========== -->
+<section class="sheet gift" id="presente" aria-labelledby="gtitle">
+  <div class="wrap gift-grid">
+    <div class="gift-stage">
+      <div class="gift-sticky">
+        <svg viewBox="0 -50 420 410" id="giftBox" role="img" aria-label="Caixa de presente com os itens escolhidos">
+          <ellipse cx="210" cy="345" rx="160" ry="12" fill="#1b1030" opacity=".15"/>
+          <g id="slotsBase"></g>
+          <g id="boxItems"></g>
+          <g stroke="#1b1030" stroke-width="5" stroke-linejoin="round">
+            <rect x="60" y="170" width="300" height="170" rx="6" fill="#ff3d71"/>
+            <rect x="180" y="170" width="60" height="170" fill="#ffd23f"/>
+          </g>
+          <g id="tagG" opacity="0" stroke="#1b1030" stroke-width="4" stroke-linejoin="round">
+            <path d="M210 205 250 232" fill="none"/>
+            <g transform="rotate(-8 262 262)"><rect x="228" y="228" width="108" height="64" rx="8" fill="#fffdf5"/><circle cx="238" cy="238" r="3.5" fill="#ff3d71"/></g>
+            <text id="tagTxt" x="282" y="256" text-anchor="middle" font-family="Archivo Black" font-size="11" fill="#1b1030" stroke="none" transform="rotate(-8 282 256)">PARA:</text>
+            <text id="tagName" x="282" y="274" text-anchor="middle" font-family="Inter" font-weight="700" font-size="12" fill="#4b2bff" stroke="none" transform="rotate(-8 282 274)">você</text>
+          </g>
+          <g id="lid" stroke="#1b1030" stroke-width="5" stroke-linejoin="round">
+            <rect x="46" y="118" width="328" height="62" rx="6" fill="#4b2bff"/>
+            <rect x="180" y="118" width="60" height="62" fill="#ffd23f"/>
+            <path d="M210 118C170 70 140 96 168 118ZM210 118C250 70 280 96 252 118Z" fill="#ffd23f"/>
+            <circle cx="210" cy="116" r="10" fill="#ff3d71"/>
+          </g>
+        </svg>
+        <p class="gift-hint" id="giftHint" aria-live="polite">Caixa aberta. Escolha 3 itens para encher.</p>
+      </div>
+    </div>
+    <div class="gift-form">
+      <p class="eyebrow eb-ink">Caixa de presente</p>
+      <h2 id="gtitle">Monte a caixa. A gente <em>fecha com laço.</em></h2>
+      <p class="glead">Escolha 3 itens, escreva um cartão à mão (de mentira, mas bonito) e leve tudo com <b>10% off</b> e embalagem grátis.</p>
+
+      <div class="gstep"><span class="gnum">1</span><h3>Escolha 3 itens <em id="gCount">0/3</em></h3></div>
+      <div class="gpicks" id="gPicks"></div>
+
+      <div class="gstep"><span class="gnum">2</span><h3>Escreva o cartão</h3></div>
+      <div class="gfields">
+        <label>Para quem?<input id="gTo" maxlength="14" placeholder="Ex.: Marina" autocomplete="off"></label>
+        <label>Mensagem <small id="gLeft">90</small><textarea id="gMsg" maxlength="90" rows="3" placeholder="Ex.: Feliz aniversário! Que o seu ano venha com café quente e planos bons."></textarea></label>
+      </div>
+      <div class="gcard" id="gCard" aria-live="polite"><b>Para <span id="gcTo">você</span>,</b><p id="gcMsg">Sua mensagem aparece aqui, do jeitinho que vai no cartão.</p><small>com carinho, de quem te quer bem</small></div>
+
+      <div class="gstep"><span class="gnum">3</span><h3>Feche e leve</h3></div>
+      <div class="gbar">
+        <div class="gprice"><s id="gOld"></s><b id="gNew">R$ 0,00</b><small>10% off já aplicado</small></div>
+        <button class="btn btn-ghost" id="gToggle" type="button">Fechar caixa</button>
+        <button class="btn btn-pink" id="gAdd" type="button" disabled>Adicionar à sacola</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SELOS DE CONFIANÇA ========== -->
+<section class="seals" aria-labelledby="stitle">
+  <div class="wrap">
+    <h2 id="stitle" class="seals-h">Compra tranquila, <em>de ponta a ponta.</em></h2>
+    <ul class="seal-grid">
+      <li><svg viewBox="0 0 48 48"><g fill="none" stroke="#1b1030" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="14" width="32" height="22" rx="4" fill="#ffd23f"/><path d="M8 21h32M14 30h8"/></g></svg><b>Pix com 8% off</b><span>Pagou, caiu. Aprovação na hora e o desconto já no total.</span></li>
+      <li><svg viewBox="0 0 48 48"><g fill="none" stroke="#1b1030" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M24 6 38 11v11c0 9-6 16-14 20C16 38 10 31 10 22V11z" fill="#ff3d71"/><path d="m17 24 5 5 9-10"/></g></svg><b>Compra segura</b><span>Site com SSL e pagamento em plataformas certificadas.</span></li>
+      <li><svg viewBox="0 0 48 48"><g fill="none" stroke="#1b1030" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M9 24a15 15 0 0 1 26-10l3-3v10H28l3-3a9 9 0 1 0 2 10" fill="none"/><circle cx="24" cy="24" r="3" fill="#4b2bff"/></g></svg><b>Troca em 30 dias</b><span>Não serviu ou não amou? A gente manda o código de postagem grátis.</span></li>
+      <li><svg viewBox="0 0 48 48"><g fill="none" stroke="#1b1030" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M5 14h24v18H5zM29 20h9l5 6v6H29z" fill="#4b2bff"/><circle cx="14" cy="34" r="4" fill="#ffd23f"/><circle cx="35" cy="34" r="4" fill="#ffd23f"/></g></svg><b>Envio em 24h</b><span>Separamos e despachamos em até 1 dia útil, com rastreio.</span></li>
+      <li><svg viewBox="0 0 48 48"><g fill="none" stroke="#1b1030" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="20" width="32" height="20" fill="#ff3d71"/><rect x="6" y="14" width="36" height="8" fill="#ffd23f"/><path d="M24 14v26M24 14c-6-8-12-2-7 0M24 14c6-8 12-2 7 0"/></g></svg><b>Embalagem de presente</b><span>Caprichada, com cartão personalizado de brinde.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== AVALIAÇÕES COMO COMENTÁRIOS ========== -->
+<section class="sheet reviews" id="avaliacoes" aria-labelledby="rtitle">
+  <div class="wrap rev-grid">
+    <aside class="rev-side">
+      <p class="eyebrow eb-light">Quem abriu a caixa</p>
+      <h2 id="rtitle">Gente de verdade falando o que achou.</h2>
+      <div class="score"><b>4,8</b><div><div class="stars" aria-label="4,8 de 5 estrelas">★★★★★</div><small>média de 2.184 avaliações (ilustrativo)</small></div></div>
+      <ul class="bars" aria-hidden="true">
+        <li><span>5★</span><i style="--w:84%"></i></li><li><span>4★</span><i style="--w:11%"></i></li><li><span>3★</span><i style="--w:3%"></i></li><li><span>2★</span><i style="--w:1%"></i></li><li><span>1★</span><i style="--w:1%"></i></li>
+      </ul>
+      <div class="sorts" role="group" aria-label="Ordenar comentários">
+        <button class="chip is-on" data-sort="recent">Mais recentes</button>
+        <button class="chip" data-sort="likes">Mais curtidos</button>
+      </div>
+      <form class="cform" id="cform">
+        <label>Seu nome<input id="cName" maxlength="20" placeholder="Como te chamamos?" autocomplete="off"></label>
+        <label>Seu comentário<textarea id="cText" maxlength="160" rows="3" placeholder="Conta como foi abrir a caixa…"></textarea></label>
+        <button class="btn btn-pink" type="submit">Comentar</button>
+        <small>Demonstração: o comentário não é salvo.</small>
+      </form>
+    </aside>
+    <ol class="thread" id="thread"></ol>
+  </div>
+</section>
+
+<!-- ========== RASTREIO ========== -->
+<section class="sheet track" id="rastreio" aria-labelledby="ttitle">
+  <div class="wrap track-grid">
+    <div class="track-form">
+      <p class="eyebrow eb-ink">Cadê meu pedido?</p>
+      <h2 id="ttitle">Digite o código. A gente conta o resto.</h2>
+      <p class="tlead">Cole o código que veio no seu e-mail ou WhatsApp. Aqui na demonstração, qualquer código com 4 caracteres ou mais mostra uma linha do tempo de exemplo.</p>
+      <form id="tform" class="tform">
+        <label class="sr" for="tcode">Código do pedido</label>
+        <input id="tcode" placeholder="Ex.: CX-48213" maxlength="16" autocomplete="off">
+        <button class="btn btn-violet" type="submit">Rastrear</button>
+      </form>
+      <button class="link" id="tdemo" type="button">Usar código de exemplo (CX-48213)</button>
+      <p class="terr" id="terr" role="alert"></p>
+    </div>
+    <div class="track-out" id="tout" aria-live="polite">
+      <div class="track-empty"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="#1b1030" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M20 90h160" stroke-dasharray="2 12"/><path d="M40 40h70v40H40zM110 52h26l16 16v12h-42z" fill="#fff6e0"/><circle cx="58" cy="86" r="9" fill="#ffd23f"/><circle cx="132" cy="86" r="9" fill="#ffd23f"/></g></svg><p>Sua linha do tempo aparece aqui.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== RODAPÉ ========== -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word" aria-hidden="true">Caixa<br>Aberta</p>
+      </div>
+      <div class="foot-cols">
+        <div><h3>Loja</h3><a href="#vitrine">Vitrine</a><a href="#oferta">Oferta relâmpago</a><a href="#presente">Caixa de presente</a></div>
+        <div><h3>Ajuda</h3><a href="#rastreio">Rastrear pedido</a><a href="#avaliacoes">Avaliações</a><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+        <form class="news" id="news"><h3>Cupom na caixa de entrada</h3><div><label class="sr" for="nmail">E-mail</label><input id="nmail" type="email" placeholder="seu@email.com" required><button class="btn btn-pink" type="submit">Quero</button></div><small id="nmsg">Sem spam. Só achados.</small></form>
+      </div>
+    </div>
+    <p class="demo">Site demonstrativo. A Caixa Aberta é uma marca fictícia: produtos, preços, avaliações, depoimentos, cupons e códigos de rastreio são ilustrativos e nenhuma compra é processada. O botão de finalizar apenas abre uma conversa de WhatsApp com número placeholder.</p>
+  </div>
+</footer>
+
+<!-- ========== SACOLA (gaveta fixa) ========== -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" aria-hidden="true" data-lenis-prevent>
+  <div class="d-head"><h2 id="dtitle">Sua sacola <span id="dN">(0)</span></h2><button class="x" id="dClose" aria-label="Fechar sacola">✕</button></div>
+  <div class="ship">
+    <p id="shipTxt">Faltam <b>R$ 199,00</b> para o frete grátis.</p>
+    <div class="ship-bar"><i id="shipFill"></i><span class="ship-truck" id="shipTruck" aria-hidden="true">🚚</span></div>
+  </div>
+  <ul class="lines" id="lines"></ul>
+  <div class="d-empty" id="dEmpty"><svg viewBox="0 0 120 100" aria-hidden="true"><g stroke="#1b1030" stroke-width="4" stroke-linejoin="round" fill="#ffd23f"><path d="M18 40h84l-8 50H26z"/><path d="M18 40 8 22l32 8zM102 40l10-18-32 8z" fill="#ff3d71"/></g></svg><p><b>A sacola está vazia.</b><br>Que tal começar pela caneca mais querida da casa?</p><button class="btn btn-pink" id="dGo">Ver a vitrine</button></div>
+  <div class="d-foot" id="dFoot">
+    <form class="coupon" id="coupon"><label class="sr" for="cpn">Cupom</label><input id="cpn" placeholder="Cupom (dica: ABRE10)" autocomplete="off"><button class="btn btn-ghost" type="submit">Aplicar</button></form>
+    <p class="cmsg" id="cmsg" role="status"></p>
+    <dl class="sum">
+      <div><dt>Subtotal</dt><dd id="sSub">R$ 0,00</dd></div>
+      <div id="rowDisc" hidden><dt id="dLabel">Cupom</dt><dd id="sDisc">-R$ 0,00</dd></div>
+      <div><dt>Frete</dt><dd id="sShip">R$ 0,00</dd></div>
+      <div class="tot"><dt>Total</dt><dd id="sTot">R$ 0,00</dd></div>
+    </dl>
+    <a class="btn btn-violet wide" id="finish" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Finalizar pelo WhatsApp</a>
+    <p class="fine">Demonstração: o pedido vai como mensagem para um número placeholder.</p>
+  </div>
+</aside>
+
+<!-- ========== ESPIAR (quick view) ========== -->
+<div class="qv" id="qv" role="dialog" aria-modal="true" aria-labelledby="qvName" aria-hidden="true" data-lenis-prevent>
+  <div class="qv-card" id="qvCard">
+    <button class="x" id="qvClose" aria-label="Fechar">✕</button>
+    <div class="qv-art" id="qvArt"></div>
+    <div class="qv-info">
+      <p class="eyebrow eb-ink" id="qvCat"></p>
+      <h3 id="qvName"></h3>
+      <p class="qv-price" id="qvPrice"></p>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-sw" id="qvSw" role="group" aria-label="Cor"></div>
+      <ul class="qv-list" id="qvList"></ul>
+      <button class="btn btn-pink wide" id="qvAdd">Adicionar à sacola</button>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Caixa%20Aberta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16.04 4C9.4 4 4 9.38 4 16.02c0 2.12.55 4.18 1.6 6L4 28l6.1-1.57a12 12 0 0 0 5.94 1.52C22.68 27.95 28 22.6 28 15.98 28 9.4 22.7 4 16.04 4zm0 21.9c-1.8 0-3.56-.5-5.1-1.4l-.37-.22-3.62.93.97-3.52-.24-.38a9.9 9.9 0 0 1-1.5-5.28c0-5.5 4.5-9.95 10.03-9.95 5.5 0 9.96 4.45 9.96 9.93 0 5.5-4.5 9.9-10.12 9.9zm5.46-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.8.37s-1.04 1.02-1.04 2.5 1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

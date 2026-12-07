@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelle · Joalheria de ateliê</title>
+<meta name="description" content="Joias desenhadas com você. Escolha o metal, a pedra e o aro, veja o anel ganhar forma em 3D e envie o pedido direto para o ateliê.">
+<meta name="theme-color" content="#0a090c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#atelie">Pular para o ateliê 3D</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Aurelle, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4l10 8-10 24L10 12z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 12h20M15 12l5 24M25 12l-5 24M15 12l5-8 5 8" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" opacity=".7"/></svg>
+    <span>Aurelle<small>joalheria de ateliê</small></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#atelie" data-sec="atelie">Ateliê 3D</a>
+    <a href="#oficio" data-sec="oficio">Ofício</a>
+    <a href="#colecao" data-sec="colecao">Coleção</a>
+    <a href="#pedras" data-sec="pedras">Pedras</a>
+    <a href="#recados" data-sec="recados">Recados</a>
+    <a href="#visita" data-sec="visita">Visita</a>
+  </nav>
+  <div class="top-r">
+    <a class="btn btn-gold btn-sm" href="#atelie">Montar minha joia</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+  </div>
+  <i class="bar" id="bar"></i>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#inicio">Início</a>
+    <a href="#atelie">Ateliê 3D</a>
+    <a href="#oficio">Ofício</a>
+    <a href="#colecao">Coleção</a>
+    <a href="#pedras">Pedras</a>
+    <a href="#recados">Recados</a>
+    <a href="#visita">Visita</a>
+  </nav>
+  <p>Seg a sáb · 10h às 19h<br>Atendimento com hora marcada</p>
+</div>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aurelle." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 5.2c-.3 0-.7.1-1 .5-.4.4-1.3 1.2-1.3 3s1.3 3.5 1.5 3.7c.2.3 2.6 4.1 6.4 5.6 3.1 1.2 3.7 1 4.4.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5l-2.600-1.200c-.4-.1-.6-.2-.9.2-.3.4-1 1.200-1.200 1.400-.2.300-.4.300-.8.100-.4-.2-1.600-.6-3-1.800-1.100-1-1.900-2.200-2.100-2.600-.2-.4 0-.6.200-.8l.6-.7c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1.200-2.900c-.3-.7-.6-.7-.9-.7z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-label="Início">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <svg class="rays" id="rays" viewBox="0 0 400 400" aria-hidden="true"></svg>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow" data-h>Ateliê Aurelle · desde 2009</p>
+      <h1><span class="ln"><span data-h>Uma joia que</span></span> <span class="ln"><span data-h>já nasce com a</span></span> <span class="ln"><span data-h><em>sua história.</em></span></span></h1>
+      <p class="lead" data-h>Aqui cada peça é desenhada com você. Escolha o metal, a pedra e o aro, veja o anel ganhar forma antes mesmo de existir e leve para o ateliê só o que for a sua cara.</p>
+      <div class="cta" data-h>
+        <a class="btn btn-gold" href="#atelie">Desenhar minha joia</a>
+        <a class="btn btn-ghost" href="#colecao">Ver a coleção</a>
+      </div>
+    </div>
+    <div class="hero-gem" aria-hidden="true"><svg id="heroGem" viewBox="0 0 400 400"></svg></div>
+  </div>
+  <p class="scroll-hint" aria-hidden="true"><i></i>role para entrar no ateliê</p>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="manifesto" aria-label="Manifesto">
+  <div class="wrap">
+    <p class="eyebrow">O jeito Aurelle</p>
+    <p class="big" id="big">Não vendemos brilho pronto. Escutamos a história, escolhemos juntos o ouro e a pedra, e só então a peça começa a existir, devagar, nas mãos de quem a faz.</p>
+    <dl class="nums">
+      <div data-r><dt><span data-n="15">0</span></dt><dd>anos de ateliê e de clientes que voltam</dd></div>
+      <div data-r><dt><span data-n="4">0</span></dt><dd>mestres ourives, cada um com sua especialidade</dd></div>
+      <div data-r><dt><span data-n="18" data-suf="k">0</span></dt><dd>de ouro, sempre com certificado de procedência</dd></div>
+      <div data-r><dt><span data-n="1280" data-sep="1">0</span></dt><dd>joias entregues, cada uma com seu cartão de história</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ ATELIÊ 3D ============ -->
+<section class="atelie" id="atelie" aria-labelledby="atTitle">
+  <div class="stage" id="stage">
+    <div class="stage-head">
+      <p class="eyebrow">Ateliê digital</p>
+      <h2 id="atTitle">Monte a sua <em>joia</em></h2>
+      <p class="sub">Gire, aproxime e troque o metal, a pedra e o aro. O anel muda na hora e o resumo vai direto para o nosso WhatsApp.</p>
+    </div>
+
+    <div class="viewer" id="ringStage" role="img" aria-label="Visualização em 3D de um anel solitário. Use os controles ao lado para trocar metal, pedra e tamanho.">
+      <svg class="fb" id="fbRing" viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="fbMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--m1)"/><stop offset=".5" stop-color="var(--m2)"/><stop offset="1" stop-color="var(--m1)"/></linearGradient>
+          <linearGradient id="fbStone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="var(--st)"/><stop offset="1" stop-color="var(--st2)"/></linearGradient>
+        </defs>
+        <ellipse cx="150" cy="190" rx="78" ry="78" fill="none" stroke="url(#fbMetal)" stroke-width="16"/>
+        <path d="M118 96h64l22 22-54 74-54-74z" fill="url(#fbStone)" stroke="rgba(255,255,255,.7)" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M96 118h108M118 96l32 96M182 96l-32 96M128 118l22-22 22 22" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1"/>
+      </svg>
+      <div class="cui" role="group" aria-label="Controles de visualização">
+        <button type="button" id="zOut" aria-label="Afastar a joia"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <input type="range" id="zRange" min="0.55" max="1.6" step="0.01" value="1" aria-label="Zoom da visualização">
+        <button type="button" id="zIn" aria-label="Aproximar a joia"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <button type="button" id="spin" aria-pressed="true" aria-label="Pausar giro automático"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10a6 6 0 1 1-2-4.5M16 3v3.5h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <p class="hint" id="hint">Arraste para girar · botões para aproximar</p>
+      <p class="chap" id="chap" aria-hidden="true"><b id="chapN">01</b><span id="chapT">Visão geral. Gire e confira o aro.</span></p>
+    </div>
+
+    <form class="panel" id="panel" aria-label="Personalizar a joia" autocomplete="off">
+      <fieldset>
+        <legend><b>01</b> Metal</legend>
+        <div class="opts three">
+          <label><input type="radio" name="metal" value="amarelo"><span class="chip"><i class="sw" style="--c1:#f6d98a;--c2:#b98526"></i>Ouro amarelo</span></label>
+          <label><input type="radio" name="metal" value="rose" checked><span class="chip"><i class="sw" style="--c1:#f2b9a4;--c2:#b66a54"></i>Ouro rosé</span></label>
+          <label><input type="radio" name="metal" value="branco"><span class="chip"><i class="sw" style="--c1:#f3f1ec;--c2:#a7a7a8"></i>Ouro branco</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><b>02</b> Pedra</legend>
+        <div class="opts four">
+          <label><input type="radio" name="stone" value="diamante" checked><span class="chip"><i class="sw" style="--c1:#ffffff;--c2:#b9c7e6"></i>Diamante</span></label>
+          <label><input type="radio" name="stone" value="safira"><span class="chip"><i class="sw" style="--c1:#7fa0ff;--c2:#1b3aa6"></i>Safira</span></label>
+          <label><input type="radio" name="stone" value="esmeralda"><span class="chip"><i class="sw" style="--c1:#6fe0a6;--c2:#0b7a48"></i>Esmeralda</span></label>
+          <label><input type="radio" name="stone" value="rubi"><span class="chip"><i class="sw" style="--c1:#ff7b92;--c2:#a3102b"></i>Rubi</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><b>03</b> Aro e acabamento</legend>
+        <div class="aro">
+          <label for="aro">Aro <output id="aroOut" for="aro">14</output><span id="aroMm"> · Ø 17,5 mm</span></label>
+          <input type="range" id="aro" name="aro" min="10" max="28" step="1" value="14" aria-describedby="aroTip">
+          <p id="aroTip" class="tip">Não sabe o seu? Enviamos um aferidor gratuito.</p>
+        </div>
+        <div class="opts two">
+          <label><input type="radio" name="finish" value="solitario" checked><span class="chip">Solitário</span></label>
+          <label><input type="radio" name="finish" value="pave"><span class="chip">Com pavê</span></label>
+        </div>
+        <label class="eng"><span>Gravação interna <small>(opcional)</small></span><input type="text" id="grav" maxlength="22" placeholder="Ex.: 12.06.2027 · sempre"></label>
+      </fieldset>
+      <div class="sum" aria-live="polite">
+        <h3 id="sumName">Solitário Aurora</h3>
+        <p id="sumDesc"></p>
+        <div class="price"><span>Estimativa demonstrativa</span><strong id="sumPrice">R$ 0</strong></div>
+      </div>
+      <a class="btn btn-gold btn-wide" id="sumWA" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Enviar resumo ao ateliê</a>
+    </form>
+  </div>
+</section>
+
+<!-- ============ OFÍCIO ============ -->
+<section class="oficio" id="oficio" aria-labelledby="ofTitle">
+  <div class="wrap">
+    <header class="sec-head" data-r>
+      <p class="eyebrow">O ofício</p>
+      <h2 id="ofTitle">Do traço à <em>caixa de veludo</em></h2>
+      <p class="sub">Quatro etapas, quatro pares de mãos. Nada é feito às pressas e tudo passa pelo seu olhar antes de seguir adiante.</p>
+    </header>
+    <div class="steps">
+      <article class="step" style="--i:0">
+        <div class="step-t">
+          <span class="n">I</span>
+          <h3>Desenho</h3>
+          <p>Começamos no papel, com a sua mão no lápis. Medimos o dedo, ouvimos a rotina e decidimos juntos o que a joia precisa aguentar, do cafezinho ao casamento.</p>
+          <small>3 a 5 dias · aprovação com você</small>
+        </div>
+        <svg class="art" viewBox="0 0 400 300" aria-hidden="true">
+          <g fill="none" stroke="#d8b26a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dr" d="M200 50l30 24-30 70-30-70z"/>
+            <path class="dr" d="M170 74h60M185 74l15 70M215 74l-15 70M185 74l15-24 15 24"/>
+            <circle class="dr" cx="200" cy="205" r="68"/>
+            <circle class="dr" cx="200" cy="205" r="56" stroke-dasharray="3 6" opacity=".6"/>
+            <path class="dr" d="M96 205h-18M322 205h-18M200 288v-15" opacity=".7"/>
+            <path class="dr" d="M132 278h136M132 272v12M268 272v12" opacity=".8"/>
+          </g>
+          <text x="200" y="298" text-anchor="middle" fill="#d8b26a" font-size="11" font-family="Hanken Grotesk, sans-serif" letter-spacing="2">Ø 17,5 MM · ARO 14</text>
+        </svg>
+      </article>
+      <article class="step" style="--i:1">
+        <div class="step-t">
+          <span class="n">II</span>
+          <h3>Fundição</h3>
+          <p>O ouro 18k derrete a mais de mil graus e escorre no molde de cera perdida. É a hora mais silenciosa da oficina: ninguém fala, todo mundo olha.</p>
+          <small>2 dias · ouro com certificado</small>
+        </div>
+        <svg class="art" viewBox="0 0 400 300" aria-hidden="true">
+          <g fill="none" stroke="#e3a893" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dr" d="M130 90h140l-18 80a22 22 0 0 1-22 18h-60a22 22 0 0 1-22-18z"/>
+            <path class="dr" d="M118 90h164"/>
+            <path class="dr" d="M200 188v36M200 224c-10 14-10 26 0 34M200 224c10 14 10 26 0 34" />
+            <path class="dr" d="M150 128c20-14 40 14 60 0s30-8 40 0" opacity=".7"/>
+            <path class="dr" d="M165 60c-8-12 8-18 0-30M200 60c-8-12 8-18 0-30M235 60c-8-12 8-18 0-30" opacity=".6"/>
+            <circle class="dr" cx="200" cy="270" r="14"/>
+          </g>
+        </svg>
+      </article>
+      <article class="step" style="--i:2">
+        <div class="step-t">
+          <span class="n">III</span>
+          <h3>Lapidação</h3>
+          <p>A pedra é lida antes de ser cortada: onde ela guarda a luz, onde pode fraturar. Cada faceta é polida para devolver o brilho que entrou, sem perder um grão.</p>
+          <small>5 a 8 dias · laudo gemológico</small>
+        </div>
+        <svg class="art" viewBox="0 0 400 300" aria-hidden="true" id="cutArt"></svg>
+      </article>
+      <article class="step" style="--i:3">
+        <div class="step-t">
+          <span class="n">IV</span>
+          <h3>Cravação e polimento</h3>
+          <p>Quatro garras abraçam a pedra sem esconder a luz. Depois, o polimento final, a gravação interna e a caixa de veludo com o seu cartão de história.</p>
+          <small>3 dias · garantia vitalícia de cravação</small>
+        </div>
+        <svg class="art" viewBox="0 0 400 300" aria-hidden="true">
+          <g fill="none" stroke="#f1d9a1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dr" d="M150 80h100l24 28-74 90-74-90z"/>
+            <path class="dr" d="M126 108h148M150 80l50 118M250 80l-50 118M165 108l35-28 35 28"/>
+            <path class="dr" d="M142 104c-6 14-8 36 4 54M258 104c6 14 8 36-4 54" stroke-width="3"/>
+            <path class="dr" d="M184 198l16 40 16-40"/>
+            <path class="dr" d="M70 252c40-26 220-26 260 0" stroke-width="3"/>
+          </g>
+        </svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLEÇÃO ============ -->
+<section class="colecao" id="colecao" aria-labelledby="coTitle">
+  <div class="col-head wrap" data-r>
+    <p class="eyebrow">Coleção Lume</p>
+    <h2 id="coTitle">Peças que já <em>existem</em></h2>
+    <p class="sub">Prontas para provar, ajustar o aro e levar. Ou ponto de partida para a sua versão.</p>
+  </div>
+  <div class="rail" id="rail">
+    <ul class="track" id="track">
+      <li class="piece" style="--g:#d8b26a">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-ring"/></svg>
+        <h3>Solitário Aurora</h3><p>Ouro rosé 18k e diamante de 0,40 ct em quatro garras finas.</p>
+        <div class="pr"><span>a partir de R$ 11.800</span><a class="lk" href="#atelie" data-pick="aurora">Personalizar</a></div>
+      </li>
+      <li class="piece" style="--g:#e3a893">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-pend"/></svg>
+        <h3>Pingente Gota</h3><p>Safira em formato de gota, corrente veneziana de 45 cm.</p>
+        <div class="pr"><span>a partir de R$ 6.400</span><a class="lk" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20do%20Pingente%20Gota." target="_blank" rel="noopener">Perguntar</a></div>
+      </li>
+      <li class="piece" style="--g:#f1d9a1">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-ear"/></svg>
+        <h3>Brincos Orvalho</h3><p>Duas gotas de esmeralda penduradas em ouro amarelo leve.</p>
+        <div class="pr"><span>a partir de R$ 8.900</span><a class="lk" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20dos%20Brincos%20Orvalho." target="_blank" rel="noopener">Perguntar</a></div>
+      </li>
+      <li class="piece" style="--g:#e6e4df">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-brace"/></svg>
+        <h3>Pulseira Fio de Luz</h3><p>Pequenos diamantes em linha, em ouro branco, para usar todo dia.</p>
+        <div class="pr"><span>a partir de R$ 9.700</span><a class="lk" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20da%20Pulseira%20Fio%20de%20Luz." target="_blank" rel="noopener">Perguntar</a></div>
+      </li>
+      <li class="piece" style="--g:#d8b26a">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-bands"/></svg>
+        <h3>Alianças Entrelaço</h3><p>O par que se completa: uma em ouro amarelo, outra em rosé.</p>
+        <div class="pr"><span>a partir de R$ 4.200 o par</span><a class="lk" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20or%C3%A7ar%20as%20Alian%C3%A7as%20Entrela%C3%A7o." target="_blank" rel="noopener">Perguntar</a></div>
+      </li>
+    </ul>
+  </div>
+  <p class="rail-tip" aria-hidden="true">Deslize para ver mais →</p>
+</section>
+
+<!-- ============ PEDRAS ============ -->
+<section class="pedras" id="pedras" aria-labelledby="peTitle">
+  <div class="wrap">
+    <header class="sec-head" data-r>
+      <p class="eyebrow">Guia das pedras</p>
+      <h2 id="peTitle">Escolha com o <em>coração</em>, confira com a ciência</h2>
+    </header>
+    <div class="stones" id="stones">
+      <div class="st on" data-k="diamante">
+        <button class="st-h" type="button" aria-expanded="true"><span class="gm"></span><span class="nm">Diamante</span><span class="mh">dureza 10</span></button>
+        <div class="st-b"><p>O clássico que ninguém discute. A lapidação brilhante redonda, com 57 facetas, devolve a luz em pequenos arco-íris.</p><ul><li>Simboliza compromisso longo</li><li>Resiste a quase tudo, até ao dia a dia</li><li>Cor, pureza, quilate e lapidação: os 4 C</li></ul></div>
+      </div>
+      <div class="st" data-k="safira">
+        <button class="st-h" type="button" aria-expanded="false"><span class="gm"></span><span class="nm">Safira</span><span class="mh">dureza 9</span></button>
+        <div class="st-b"><p>Azul profundo, quase noite. Na lapidação oval ganha comprimento e deixa o dedo mais elegante.</p><ul><li>Simboliza lealdade e serenidade</li><li>Ótima para uso diário</li><li>Também existe em rosa e amarelo</li></ul></div>
+      </div>
+      <div class="st" data-k="esmeralda">
+        <button class="st-h" type="button" aria-expanded="false"><span class="gm"></span><span class="nm">Esmeralda</span><span class="mh">dureza 7,5 a 8</span></button>
+        <div class="st-b"><p>Verde de jardim depois da chuva. A lapidação esmeralda, em degraus, não busca faíscas: busca profundidade.</p><ul><li>Simboliza renovação</li><li>Prefere cravação protegida</li><li>As inclusões são a sua assinatura</li></ul></div>
+      </div>
+      <div class="st" data-k="rubi">
+        <button class="st-h" type="button" aria-expanded="false"><span class="gm"></span><span class="nm">Rubi</span><span class="mh">dureza 9</span></button>
+        <div class="st-b"><p>Vermelho com pulso. Combina com o rosé e fica bonito até em peças pequenas e discretas.</p><ul><li>Simboliza paixão e coragem</li><li>Muito resistente</li><li>O sangue-de-pombo é o tom mais raro</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECADOS ============ -->
+<section class="recados" id="recados" aria-labelledby="reTitle">
+  <div class="wrap">
+    <header class="sec-head" data-r>
+      <p class="eyebrow">Recados</p>
+      <h2 id="reTitle">Quem já <em>usa</em> conta melhor</h2>
+    </header>
+    <div class="quotes" id="quotes">
+      <figure class="q on"><blockquote>Levei um desenho de guardanapo e saí com o anel que a minha avó teria escolhido. Chorei na caixinha, sem vergonha nenhuma.</blockquote><figcaption><b>Helena M.</b> · Belo Horizonte<span>Solitário em ouro rosé</span></figcaption></figure>
+      <figure class="q"><blockquote>Fiz a aliança em casa, no celular, girando o anel na tela. Na prova, só mudamos meio aro. Atendimento sem pressa e sem aquele ar de vitrine.</blockquote><figcaption><b>Rafael T.</b> · Curitiba<span>Aliança em ouro amarelo</span></figcaption></figure>
+      <figure class="q"><blockquote>Eu queria uma esmeralda para a minha mãe e tinha medo de errar. Explicaram tudo, inclusive o que não valia a pena gastar. Ela não tira do dedo.</blockquote><figcaption><b>Beatriz A.</b> · Porto Alegre<span>Anel com esmeralda</span></figcaption></figure>
+      <figure class="q"><blockquote>Reformaram a corrente do meu pai e aproveitaram o ouro numa peça nova. Ficou o cheiro de oficina e o cuidado de família.</blockquote><figcaption><b>Caio S.</b> · Recife<span>Pingente refeito</span></figcaption></figure>
+      <div class="q-ui">
+        <button type="button" id="qPrev" aria-label="Recado anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span id="qCount" aria-live="polite">1 / 4</span>
+        <button type="button" id="qNext" aria-label="Próximo recado"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERGUNTAS ============ -->
+<section class="faq" id="perguntas" aria-labelledby="faTitle">
+  <div class="wrap faq-in">
+    <header class="sec-head" data-r>
+      <p class="eyebrow">Antes de decidir</p>
+      <h2 id="faTitle">Perguntas que <em>sempre</em> aparecem</h2>
+      <p class="sub">Se a sua não estiver aqui, mande no WhatsApp. Respondemos de verdade, com nome e sobrenome.</p>
+    </header>
+    <div class="qa" data-r>
+      <details><summary>Quanto tempo leva para ficar pronta?</summary><p>Em média 18 dias úteis para uma peça sob medida, do desenho à caixa. Peças da coleção, com ajuste de aro, saem em até 5 dias.</p></details>
+      <details><summary>E se o aro não servir?</summary><p>O primeiro ajuste de aro é por nossa conta, dentro de 60 dias. Se preferir, mandamos um aferidor gratuito antes de começar.</p></details>
+      <details><summary>O ouro e as pedras têm certificado?</summary><p>Sim. O ouro 18k vem com certificado de procedência e as pedras principais acompanham laudo gemológico. Tudo vai na caixa, com o cartão de história.</p></details>
+      <details><summary>Posso usar o ouro de uma joia antiga?</summary><p>Pode e a gente gosta. Pesamos na sua frente, descontamos o valor do ouro e transformamos em uma peça nova, sem perder a memória da antiga.</p></details>
+      <details><summary>O preço do simulador é fechado?</summary><p>É uma estimativa para dar direção. O valor final depende do peso do metal, da qualidade da pedra e do desenho, e é confirmado por escrito antes de qualquer produção.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISITA ============ -->
+<section class="visita" id="visita" aria-labelledby="viTitle">
+  <div class="wrap visita-in">
+    <div class="v-copy" data-r>
+      <p class="eyebrow">Visita ao ateliê</p>
+      <h2 id="viTitle">Venha tomar um café e <em>provar</em> a sua joia</h2>
+      <p class="sub">Atendemos com hora marcada, para que você tenha a mesa, o tempo e as pedras só para você.</p>
+      <ul class="info">
+        <li><b>Endereço</b>Rua das Acácias, 000 · sala 12<br>Bairro Exemplo · Cidade Exemplo</li>
+        <li><b>Horários</b>Segunda a sábado, das 10h às 19h</li>
+        <li><b>Contato</b>(00) 00000-0000 · WhatsApp 55 00 0000-0000</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20ao%20ateli%C3%AA." target="_blank" rel="noopener">Agendar visita</a>
+        <a class="btn btn-ghost" href="#atelie">Montar antes de ir</a>
+      </div>
+    </div>
+    <svg class="map" viewBox="0 0 400 360" aria-hidden="true" data-r>
+      <rect width="400" height="360" rx="22" fill="#14111a"/>
+      <g fill="none" stroke="rgba(244,237,225,.14)" stroke-width="1.2"><path d="M0 80h400M0 170h400M0 270h400M70 0v360M180 0v360M300 0v360"/><path d="M0 230l180-60 220 110M110 0l70 170 120 190" stroke="rgba(216,178,106,.35)" stroke-width="2"/></g>
+      <g fill="rgba(244,237,225,.05)"><rect x="82" y="94" width="86" height="64" rx="4"/><rect x="192" y="94" width="96" height="64" rx="4"/><rect x="82" y="184" width="86" height="76" rx="4"/><rect x="312" y="184" width="70" height="76" rx="4"/><rect x="192" y="284" width="96" height="60" rx="4"/></g>
+      <g class="pin" transform="translate(180 170)"><circle r="34" fill="rgba(216,178,106,.12)"/><circle r="18" fill="rgba(216,178,106,.2)"/><path d="M0 -4l8 6-8 14-8-14z" fill="#d8b26a"/><path d="M-8 2h16" stroke="#0a090c" stroke-width="1"/></g>
+    </svg>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><b>Aurelle</b><span>Joalheria de ateliê</span></div>
+    <p class="demo"><strong>Site demonstrativo.</strong> Aurelle é uma marca fictícia. Nomes, preços, números, endereço e depoimentos são exemplos criados para esta demonstração e não representam uma joalheria real. O WhatsApp é um número de exemplo.</p>
+    <p class="copy">© 2026 Aurelle · todos os direitos de exemplo reservados</p>
+  </div>
+</footer>
+
+<!-- símbolos da coleção -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e0a2"/><stop offset=".5" stop-color="#c8963a"/><stop offset="1" stop-color="#f1d28b"/></linearGradient>
+    <linearGradient id="gRose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7cdbb"/><stop offset=".5" stop-color="#bd7762"/><stop offset="1" stop-color="#f0b9a4"/></linearGradient>
+    <linearGradient id="gWhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#9b9ca0"/><stop offset="1" stop-color="#e9e8e6"/></linearGradient>
+    <linearGradient id="gDia" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#c8d6f5"/><stop offset="1" stop-color="#8ea3d6"/></linearGradient>
+    <linearGradient id="gSap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9c0ff"/><stop offset=".6" stop-color="#2848b8"/><stop offset="1" stop-color="#16276f"/></linearGradient>
+    <linearGradient id="gEme" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9af0c4"/><stop offset=".6" stop-color="#169a62"/><stop offset="1" stop-color="#0a5a38"/></linearGradient>
+    <symbol id="p-ring" viewBox="0 0 200 200"><circle cx="100" cy="126" r="50" fill="none" stroke="url(#gRose)" stroke-width="9"/><path d="M84 52h32l12 14-28 34-28-34z" fill="url(#gDia)" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><path d="M72 66h56M84 52l16 48M116 52l-16 48" stroke="#fff" stroke-opacity=".6" fill="none"/><path d="M80 70l-6 12M120 70l6 12" stroke="url(#gRose)" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="p-pend" viewBox="0 0 200 200"><path d="M30 24Q100 128 170 24" fill="none" stroke="url(#gGold)" stroke-width="2.2" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="100" cy="94" r="7" fill="none" stroke="url(#gGold)" stroke-width="3"/><path d="M100 104c20 24 24 42 0 60-24-18-20-36 0-60z" fill="url(#gSap)" stroke="#a9c0ff" stroke-opacity=".7"/><path d="M100 104v60M86 128c8 6 20 6 28 0" stroke="#fff" stroke-opacity=".35" fill="none"/></symbol>
+    <symbol id="p-ear" viewBox="0 0 200 200"><g id="e1"><path d="M66 30c-10 0-14 10-10 18" fill="none" stroke="url(#gGold)" stroke-width="3" stroke-linecap="round"/><circle cx="66" cy="62" r="9" fill="none" stroke="url(#gGold)" stroke-width="4"/><path d="M66 74c14 16 16 34 0 52-16-18-14-36 0-52z" fill="url(#gEme)" stroke="#9af0c4" stroke-opacity=".6"/><path d="M66 74v52" stroke="#fff" stroke-opacity=".3"/></g><use href="#e1" x="68"/></symbol>
+    <symbol id="p-brace" viewBox="0 0 200 200"><ellipse cx="100" cy="110" rx="72" ry="44" fill="none" stroke="url(#gWhite)" stroke-width="5"/><ellipse cx="100" cy="110" rx="72" ry="44" fill="none" stroke="url(#gDia)" stroke-width="9" stroke-dasharray="0 14" stroke-linecap="round"/></symbol>
+    <symbol id="p-bands" viewBox="0 0 200 200"><circle cx="78" cy="108" r="42" fill="none" stroke="url(#gGold)" stroke-width="10"/><circle cx="124" cy="108" r="42" fill="none" stroke="url(#gRose)" stroke-width="10"/><path d="M96 70a42 42 0 0 1 0 76" fill="none" stroke="url(#gGold)" stroke-width="10"/></symbol>
+  </defs>
+</svg>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+<script src="main.js"></script>
+</body>
+</html>

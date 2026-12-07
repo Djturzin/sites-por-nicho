@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olhar Fixo — Fotografia autoral de casamentos, famílias e ensaios</title>
+<meta name="description" content="Registro natural, luz autoral e olhar atento aos pequenos gestos. Fotografia de casamentos, famílias e ensaios.">
+<meta name="theme-color" content="#0d0b09">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER: fixo, sempre acima de tudo -->
+<header class="hdr" id="hdr">
+  <a class="brand" href="#topo" data-go="#topo" aria-label="Olhar Fixo — início">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 2l4 7M22 12l-8 0M17 20.5l-4-7M7 20.5l4-7M2 12l8 0M7 3.5l4 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    <span>Olhar Fixo</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#manifesto" data-go="#manifesto"><i>01</i>Olhar</a>
+    <a href="#folha" data-go="#folha"><i>02</i>Folha de contato</a>
+    <a href="#ensaios" data-go="#ensaios"><i>03</i>Ensaios</a>
+    <a href="#processo" data-go="#processo"><i>04</i>Processo</a>
+    <a href="#cartas" data-go="#cartas"><i>05</i>Cartas</a>
+  </nav>
+  <div class="hdr-r">
+    <div class="exif" aria-hidden="true"><span id="ex-f">f/1.8</span><span id="ex-s">1/250</span><span id="ex-i">ISO 400</span></div>
+    <a class="btn btn-sm" href="#reservar" data-go="#reservar">Reservar data</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#manifesto" data-go="#manifesto">Olhar</a>
+  <a href="#folha" data-go="#folha">Folha de contato</a>
+  <a href="#ensaios" data-go="#ensaios">Ensaios</a>
+  <a href="#processo" data-go="#processo">Processo</a>
+  <a href="#cartas" data-go="#cartas">Cartas</a>
+  <a href="#duvidas" data-go="#duvidas">Dúvidas</a>
+  <a class="btn" href="#reservar" data-go="#reservar">Reservar minha data</a>
+</div>
+
+<!-- cursor mira de foco -->
+<div class="cur" id="cur" aria-hidden="true"><b></b><b></b><b></b><b></b><em></em><span id="curl">AF</span></div>
+<div class="ring" id="ring" aria-hidden="true"></div>
+<div class="rail" aria-hidden="true"><div class="rail-fill" id="railfill"></div><span id="railn">01</span></div>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Olhar%20Fixo%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.700c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.300C5.600 9.900 10.300 5.300 16 5.300s10.400 4.600 10.400 10.200S21.700 25.700 16 25.700zm5.700-7.600c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.400 8.400 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400s-1.200 1.200-1.200 2.800 1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.100.9 3 1 4 .8.600-.1 1.800-.7 2.100-1.500.3-.7.300-1.300.2-1.500s-.3-.2-.6-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<!-- INTRO: íris abrindo (removida do DOM ao terminar) -->
+<div class="intro" id="intro" aria-hidden="true">
+  <svg class="intro-svg" id="introsvg" width="100%" height="100%" preserveAspectRatio="none">
+    <defs><mask id="imask"><rect width="100%" height="100%" fill="#fff"/><polygon id="ihole" fill="#000" points="0,0"/></mask></defs>
+    <rect width="100%" height="100%" fill="#050403" mask="url(#imask)"/>
+  </svg>
+  <div class="intro-txt" id="introtxt"><span>Olhar Fixo</span><small id="introf">f/16</small></div>
+</div>
+
+<main id="topo">
+
+<!-- 00 HERO (fica fixo enquanto o manifesto abre por cima) -->
+<section class="hero" id="hero" data-exif="f/1.8|1/250|ISO 400" data-n="01">
+  <div class="hero-pic" id="heropic"></div>
+  <canvas id="bokeh" class="hero-bokeh" aria-hidden="true"></canvas>
+  <div class="hero-shade"></div>
+  <div class="vf" aria-hidden="true">
+    <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+    <i class="g g1"></i><i class="g g2"></i><i class="g g3"></i><i class="g g4"></i>
+    <div class="vf-top"><span>● REC</span><span>RAW + JPG</span><span id="hero-t">00:00:00</span></div>
+  </div>
+  <div class="hero-in">
+    <p class="eyebrow">Casamentos · Famílias · Ensaios</p>
+    <h1 class="hero-h1">Fotografia que guarda o <em>sentimento,</em> não só a pose.</h1>
+    <p class="hero-sub">Registro natural, luz autoral e olhar atento aos pequenos gestos. Porque daqui a vinte anos você vai querer lembrar como foi estar ali.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#reservar" data-go="#reservar">Reservar minha data</a>
+      <a class="btn btn-ghost" href="#folha" data-go="#folha">Ver portfólio</a>
+    </div>
+    <ul class="chips"><li>Entrega em 20 dias</li><li>Galeria privada</li><li>Estilo documental</li></ul>
+  </div>
+  <p class="hero-cap" aria-hidden="true"><b>Quadro 01</b> — “A luz que entrou às 17h40”<br><span>Casamento da Marina, Santa Teresa · f/1.8 · 1/250 · ISO 400</span></p>
+  <div class="cue" aria-hidden="true"><span></span>Role para revelar</div>
+</section>
+
+<!-- 01 MANIFESTO -->
+<section class="sec manifesto iris" id="manifesto" data-exif="f/2.8|1/125|ISO 200" data-n="02">
+  <div class="wrap">
+    <p class="eyebrow">Como eu vejo · 01</p>
+    <h2 class="big reveal-words" id="mtext">Eu fotografo o que você vai querer lembrar. O clique é só a última etapa: antes vêm conversa, escuta e confiança. Por isso as fotos parecem vocês, e não um catálogo.</h2>
+  </div>
+  <div class="wrap pr">
+    <div class="pr-pic" aria-hidden="true"><div class="pr-frame" id="prframe"></div><p class="pr-lab" id="prlab"><span>01</span> Documental, sem encenação</p></div>
+    <ol class="pr-list" id="prlist">
+      <li class="on" data-t="window"><button type="button"><i>01 · Olhar</i><h3>Documental, sem encenação</h3><p>Priorizo o espontâneo: o olhar entre vocês, a risada fora de hora, a emoção que não dá pra repetir.</p></button></li>
+      <li data-t="door"><button type="button"><i>02 · Luz</i><h3>Luz natural e intenção</h3><p>Uso a luz do lugar a favor da cena para criar imagens com atmosfera, profundidade e silêncio.</p></button></li>
+      <li data-t="veil"><button type="button"><i>03 · Tratamento</i><h3>Edição elegante e atemporal</h3><p>Cores fiéis e consistentes. Sem filtros da moda que envelhecem em dois anos.</p></button></li>
+      <li data-t="rings"><button type="button"><i>04 · Entrega</i><h3>Galeria privada + álbum artesanal</h3><p>Suas imagens em alta resolução e, se quiser, um álbum que atravessa gerações.</p></button></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 FOLHA DE CONTATO -->
+<section class="sec sheet iris" id="folha" data-exif="f/5.6|1/60|ISO 800" data-n="03">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div><p class="eyebrow">Portfólio · 02</p><h2 class="h2">Folha de contato. <em>Doze quadros</em> do último rolo.</h2></div>
+      <p class="sheet-note">Clique em um quadro para ver a foto inteira e a história por trás dela. Os círculos vermelhos são as que foram para o álbum.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrar quadros">
+      <button class="fl on" data-f="all" type="button">Todos</button><button class="fl" data-f="Casamento" type="button">Casamento</button><button class="fl" data-f="Família" type="button">Família</button><button class="fl" data-f="Ensaio" type="button">Ensaio</button>
+    </div>
+    <div class="sheetpaper">
+      <div class="sheet-meta"><span>OLHAR FIXO · ROLO 07</span><span>OLHAR 400 · 36 EXP.</span><span>▸ SAFETY FILM ◂</span></div>
+      <div class="grid" id="grid"></div>
+      <div class="sheet-meta"><span>Marcações a lápis vermelho: escolhidas para o álbum</span><span>12 / 36</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 ENSAIOS: tira de filme horizontal pinada -->
+<section class="strip" id="ensaios" data-exif="f/1.4|1/500|ISO 100" data-n="04">
+  <div class="strip-top"><p class="eyebrow">Ensaios · 03</p><p class="strip-count"><span id="stn">01</span> / 05</p></div>
+  <div class="track" id="track">
+    <div class="sp sp-intro"><h2 class="h2">Cinco histórias, <em>uma tira de filme.</em></h2><p>Role para puxar o filme. Cada quadro é um ensaio inteiro, resumido em uma imagem e no que eu lembro dele.</p><span class="arrow">→</span></div>
+  </div>
+  <div class="strip-bar"><i id="stbar"></i></div>
+</section>
+
+<!-- 04 PROCESSO: diafragma -->
+<section class="sec proc iris" id="processo" data-exif="f/8|1/30|ISO 1600" data-n="05">
+  <div class="wrap proc-grid">
+    <div class="proc-sticky">
+      <p class="eyebrow">Processo · 04</p>
+      <h2 class="h2">Como é fotografar <em>comigo.</em></h2>
+      <div class="ap" aria-hidden="true">
+        <svg viewBox="-110 -110 220 220" id="apsvg">
+          <defs><clipPath id="apclip"><circle r="96"/></clipPath><radialGradient id="aphole"><stop offset="0" stop-color="#fff3d6"/><stop offset="1" stop-color="#f2b84b"/></radialGradient></defs>
+          <circle r="104" fill="#120e0a" stroke="#3a3027" stroke-width="2"/>
+          <g clip-path="url(#apclip)"><circle r="96" fill="#1c1610"/><g id="apg"></g></g>
+          <circle r="96" fill="none" stroke="#5a4a38" stroke-width="1"/>
+        </svg>
+        <p class="ap-f"><small>abertura</small><b id="apf">f/16</b></p>
+      </div>
+    </div>
+    <ol class="steps" id="steps">
+      <li data-f="f/16" data-s="0.22"><i>Passo 1 · f/16</i><h3>Conversa inicial</h3><p>Entendo a sua história, as suas expectativas e o jeito de vocês serem. Sem formulário: é uma conversa de verdade, por vídeo ou café.</p></li>
+      <li data-f="f/8" data-s="0.4"><i>Passo 2 · f/8</i><h3>Planejamento</h3><p>Definimos locais, horários e detalhes para tirar o melhor da luz e do dia. Eu visito o lugar antes, sempre que dá.</p></li>
+      <li data-f="f/4" data-s="0.64"><i>Passo 3 · f/4</i><h3>O dia do clique</h3><p>Presença discreta e acolhedora. Você aproveita, eu cuido do registro. Em dez minutos você esquece que eu estou lá.</p></li>
+      <li data-f="f/1.8" data-s="0.95"><i>Passo 4 · f/1.8</i><h3>Entrega com carinho</h3><p>Seleção, tratamento e galeria privada em até 20 dias. O álbum artesanal vem depois, no seu tempo.</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="tech">
+      <p class="eyebrow">Ficha técnica</p>
+      <dl>
+        <div><dt>Histórias fotografadas</dt><dd><b data-n="320">0</b><span>+</span></dd></div>
+        <div><dt>Anos de olhar atento</dt><dd><b data-n="11">0</b></dd></div>
+        <div><dt>Prazo médio de entrega</dt><dd><b data-n="20">0</b><span> dias</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CARTAS -->
+<section class="sec cartas iris" id="cartas" data-exif="f/2|1/200|ISO 320" data-n="06">
+  <div class="wrap">
+    <p class="eyebrow">Cartas · 05</p>
+    <h2 class="h2">Imagens que viraram <em>lembrança.</em></h2>
+    <div class="cq">
+      <div class="cq-main" id="cqmain" aria-live="polite">
+        <blockquote id="cqt"></blockquote>
+        <p class="cq-who"><b id="cqn"></b><span id="cqk"></span></p>
+      </div>
+      <div class="cq-sel" role="tablist" aria-label="Escolher depoimento" id="cqsel"></div>
+    </div>
+    <p class="ilus">Depoimentos ilustrativos, escritos para esta demonstração.</p>
+  </div>
+</section>
+
+<!-- 06 DÚVIDAS -->
+<section class="sec faq iris" id="duvidas" data-exif="f/4|1/90|ISO 250" data-n="07">
+  <div class="wrap faq-grid">
+    <div class="faq-l"><p class="eyebrow">Dúvidas · 06</p><h2 class="h2">O que costumam <em>me perguntar.</em></h2><p class="faq-p">Não achou a sua? Escreva no WhatsApp. Respondo pessoalmente.</p></div>
+    <div class="faq-r" id="faq">
+      <details open><summary>Como reservo a minha data?</summary><p>Com um sinal e contrato assinado digitalmente. A data fica reservada exclusivamente para você.</p></details>
+      <details><summary>Você entrega todas as fotos?</summary><p>Entrego uma seleção cuidadosa e tratada, geralmente entre 40 e 60 fotos por hora de cobertura. Menos é mais quando cada imagem importa.</p></details>
+      <details><summary>Viaja para outras cidades?</summary><p>Sim, a combinar. Fotografo destination weddings e ensaios em qualquer lugar.</p></details>
+      <details><summary>Posso escolher locais e roupas?</summary><p>Claro. Ajudo com sugestões de locais, paleta de cores e looks. Sou meio tímido com opinião de moda, mas sou ótimo com luz.</p></details>
+      <details><summary>Sou meio tímida em frente à câmera. E agora?</summary><p>Quase todo mundo é no começo. A gente conversa, caminha, ri de alguma coisa. Em 10 minutos você esquece que eu estou lá.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 07 RESERVAR -->
+<section class="sec book iris" id="reservar" data-exif="f/1.2|1/1000|ISO 100" data-n="08">
+  <div class="wrap book-grid">
+    <div>
+      <p class="eyebrow">Reservar · 07</p>
+      <h2 class="big">Vamos guardar <em>o que importa</em> agora?</h2>
+      <p class="book-p">Conte sobre o seu momento. Respondo pessoalmente em até 24 horas.</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>Seu nome<input name="n" autocomplete="name" placeholder="Como posso te chamar?" required></label>
+      <label>O que vamos fotografar?<select name="t"><option>Casamento</option><option>Ensaio de família</option><option>Ensaio gestante</option><option>Retrato</option><option>Evento</option></select></label>
+      <label>Data ou período<input name="d" placeholder="Ex.: 14 de março, ainda não sei"></label>
+      <button class="shutter" type="submit" id="shut"><span class="shutter-ring"><i></i></span><span>Reservar minha data</span></button>
+      <p class="form-note" id="fnote">Ao enviar, abrimos o WhatsApp com a sua mensagem pronta.</p>
+    </form>
+  </div>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand-f">Olhar Fixo</span>
+      <p><b>Site demonstrativo.</b> Números e depoimentos são ilustrativos, e as fotografias são imagens de exemplo geradas por IA, não trabalhos reais do fotógrafo. Número de WhatsApp é um placeholder.</p>
+    </div>
+  </footer>
+</section>
+
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visualizador de fotografia" aria-hidden="true">
+  <div class="lb-bg"></div>
+  <button class="lb-x" id="lbx" aria-label="Fechar">✕</button>
+  <button class="lb-a lb-p" id="lbp" aria-label="Foto anterior">←</button>
+  <button class="lb-a lb-n" id="lbn" aria-label="Próxima foto">→</button>
+  <div class="lb-in">
+    <div class="lb-pic" id="lbpic"></div>
+    <div class="lb-cap">
+      <p class="lb-k"><span id="lbno">01</span> · <span id="lbcat"></span></p>
+      <h3 id="lbt"></h3>
+      <p class="lb-h"><i>A história por trás da foto</i><span id="lbh"></span></p>
+      <p class="lb-e" id="lbe"></p>
+      <p class="lb-hint">← → navegam · Esc fecha</p>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livraria Entrelinhas — livros novos, usados e histórias com dono</title>
+<meta name="description" content="Livraria e sebo de bairro: estante para explorar, clube de leitura do mês e o livro-surpresa embrulhado à mão.">
+<meta name="theme-color" content="#14231d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..600&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#estante">Ir para a estante</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Livraria Entrelinhas, início">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="4" y="5" width="7" height="22" rx="1" fill="#c99a4b"/><rect x="12" y="8" width="7" height="19" rx="1" fill="#e9dcc0"/><rect x="20" y="4" width="8" height="23" rx="1" fill="#a4374b" transform="rotate(8 24 15)"/><rect x="2" y="27.5" width="28" height="2" rx="1" fill="#e9dcc0"/></svg>
+    <span>Entre<em>linhas</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#estante">Estante</a>
+    <a href="#clube">Clube do mês</a>
+    <a href="#surpresa">Livro-surpresa</a>
+    <a href="#sebo">Sebo</a>
+    <a href="#visita">Visita</a>
+  </nav>
+  <a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Entrelinhas." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-in">
+    <p class="kicker">Livraria &amp; sebo de bairro · desde 2009</p>
+    <h1 class="h1"><span class="ln"><span>Todo livro</span></span> <span class="ln"><span>já foi <em>de alguém</em></span></span> <span class="ln"><span>antes de ser seu.</span></span></h1>
+    <p class="lead">Na Entrelinhas, os livros chegam com bilhete esquecido, orelha dobrada e a promessa de um café quente. Role até a estante, puxe uma lombada e descubra a história.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#estante">Passear pela estante</a>
+      <a class="btn ghost" href="#surpresa">Quero um livro-surpresa</a>
+    </div>
+  </div>
+  <div class="hero-spines" id="heroSpines" aria-hidden="true"></div>
+  <div class="scroll-hint" aria-hidden="true"><i></i> role</div>
+</section>
+
+<section class="estante" id="estante" aria-labelledby="estH">
+  <div class="stage" id="stage">
+    <div class="stage-head">
+      <div>
+        <p class="kicker dark">A estante</p>
+        <h2 id="estH">Puxe uma lombada <em>e veja o que acontece.</em></h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar por gênero" id="filters"></div>
+    </div>
+    <p class="hint" id="shelfHint">Role a página para deslizar as prateleiras · clique num livro para abrir a ficha</p>
+    <div class="shelf">
+      <div class="row-clip" id="clipA"><div class="row" id="rowA"></div></div>
+      <div class="plank"></div>
+      <div class="row-clip" id="clipB"><div class="row" id="rowB"></div></div>
+      <div class="plank"></div>
+    </div>
+  </div>
+</section>
+
+<section class="clube" id="clube" aria-labelledby="clubeH">
+  <div class="clube-head">
+    <p class="kicker dark">Clube de leitura</p>
+    <h2 id="clubeH">Um livro por mês,<br><em>uma mesa comprida e gente curiosa.</em></h2>
+  </div>
+  <div class="stack">
+    <article class="card c1">
+      <div class="cover-box" id="clubCover" role="img" aria-label="Capa do livro do mês"></div>
+      <div class="card-tx">
+        <p class="tag">Livro do mês</p>
+        <h3>Dicionário de Saudades Inventadas</h3>
+        <p class="by">de Matilde Aragão Neves</p>
+        <p>Cada verbete é uma saudade que não existia até alguém dar nome a ela: a de cheiro de chuva em concreto quente, a de rua que mudou de mão. Um livro pequeno, para ler com lápis na mão e discordar com carinho.</p>
+        <ul class="chips"><li>Crônicas</li><li>148 páginas</li><li>Leitura leve</li></ul>
+      </div>
+    </article>
+    <article class="card c2">
+      <div class="card-tx wide">
+        <p class="tag">Como funciona</p>
+        <h3>Quatro quintas, <em>sem pressa nenhuma.</em></h3>
+        <ol class="steps">
+          <li><b>1ª quinta</b><span>Abertura: lemos os primeiros verbetes em voz alta.</span></li>
+          <li><b>2ª quinta</b><span>Cada um traz a palavra de que mais sente falta.</span></li>
+          <li><b>3ª quinta</b><span>Convidamos quem escreve, traduz ou ilustra.</span></li>
+          <li><b>4ª quinta</b><span>Fechamento com bolo, votação do próximo livro.</span></li>
+        </ol>
+      </div>
+    </article>
+    <article class="card c3">
+      <div class="card-tx wide">
+        <p class="tag">Entrar na roda</p>
+        <h3>Vem sentar com a gente.</h3>
+        <p>Encontros às quintas, 19h30, no mezanino. Vagas para 18 pessoas, para a conversa caber numa mesa só. Sócios do clube têm 15% em todo o acervo.</p>
+        <div class="price"><span>R$ 39</span> /mês · primeiro encontro de cortesia</div>
+        <a class="btn" href="https://wa.me/5500000000000?text=Quero%20entrar%20no%20Clube%20do%20M%C3%AAs%20da%20Entrelinhas" target="_blank" rel="noopener">Reservar minha cadeira</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="surpresa" id="surpresa" aria-labelledby="surH">
+  <div class="sur-in">
+    <div class="sur-tx">
+      <p class="kicker">Livro-surpresa</p>
+      <h2 id="surH">Escolha o humor.<br><em>A gente escolhe o livro.</em></h2>
+      <p>Embrulhamos em papel pardo, amarramos com barbante e deixamos só três pistas. Você abre em casa. Se não amar, troca por outro na loja.</p>
+      <div class="moods" role="radiogroup" aria-label="Como você está?" id="moods"></div>
+      <button class="btn gold" id="wrapBtn" type="button">Embrulhar meu livro</button>
+      <p class="live" id="surMsg" aria-live="polite"></p>
+    </div>
+    <div class="parcel-wrap">
+      <svg class="parcel" id="parcel" viewBox="0 0 320 300" role="img" aria-label="Pacote de papel pardo amarrado com barbante">
+        <g id="pbox">
+          <ellipse cx="160" cy="276" rx="118" ry="12" fill="#000" opacity=".22"/>
+          <rect x="40" y="70" width="240" height="200" rx="6" fill="#c9a574"/>
+          <rect x="40" y="70" width="240" height="200" rx="6" fill="url(#kraft)"/>
+          <path d="M40 70h240l-14 -22H54z" fill="#b48d5c"/>
+          <rect x="150" y="48" width="20" height="222" fill="#7a2232" opacity=".92"/>
+          <rect x="40" y="150" width="240" height="20" fill="#7a2232" opacity=".92"/>
+          <g id="bow"><path d="M160 150c-34-40-60-14-40 6 14 12 30 2 40-6zM160 150c34-40 60-14 40 6-14 12-30 2-40-6z" fill="#a4374b"/><circle cx="160" cy="152" r="7" fill="#7a2232"/></g>
+          <g id="tag" transform="rotate(-8 230 215)"><path d="M204 196h54l10 12-10 40h-54z" fill="#f1e7d3"/><circle cx="214" cy="206" r="3" fill="#c9a574"/><text x="236" y="226" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="14" fill="#14231d" id="tagTx">para você</text></g>
+        </g>
+        <defs><pattern id="kraft" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#8d6b3f" opacity=".35"/><circle cx="4" cy="4" r=".5" fill="#fff" opacity=".18"/></pattern></defs>
+      </svg>
+      <div class="clues" id="clues" hidden>
+        <p class="tag">Pistas do seu embrulho</p>
+        <ol id="clueList"></ol>
+        <p class="clue-foot"><span id="cluePrice"></span> · estado: <span id="clueCond"></span></p>
+        <a class="btn gold" id="clueWa" href="#" target="_blank" rel="noopener">Quero esse embrulho</a>
+        <button class="link" id="again" type="button">Mudar de humor</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sebo" id="sebo" aria-labelledby="seboH">
+  <div class="sebo-head">
+    <p class="kicker dark">O sebo</p>
+    <h2 id="seboH">Seus livros <em>também têm futuro.</em></h2>
+    <p>Aceitamos doações, compramos acervos e avaliamos tudo na hora, de olho no livro e na história de quem o carregou.</p>
+  </div>
+  <div class="sebo-grid">
+    <article class="stp"><span class="n">01</span><h3>Traga uma caixa</h3><p>Pode ser de uma estante inteira ou de uma gaveta de herança. Recebemos de terça a sábado, sem agendar.</p></article>
+    <article class="stp"><span class="n">02</span><h3>Folheamos juntos</h3><p>Olhamos lombada, miolo e cheiro. Você vê cada valor sendo anotado, sem letra miúda.</p></article>
+    <article class="stp"><span class="n">03</span><h3>Crédito ou Pix</h3><p>Receba em dinheiro, ou em crédito na casa com 30% de bônus. Os que não ficam seguem para escolas.</p></article>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="mq"><span>Biografias · Poesia · Infantil · Quadrinhos · Mapas antigos · Culinária · Edições esgotadas · Raridades ·</span><span>Biografias · Poesia · Infantil · Quadrinhos · Mapas antigos · Culinária · Edições esgotadas · Raridades ·</span></div></div>
+</section>
+
+<section class="voz" aria-labelledby="vozH">
+  <h2 id="vozH">Quem já pegou <em>um livro emprestado de nós.</em></h2>
+  <div class="voz-grid">
+    <figure><blockquote>Entrei para ver rapidinho e saí três horas depois, com um romance e uma planta. A moça do balcão lembrou que eu tinha pedido aquele autor no ano passado.</blockquote><figcaption>Carolina M., professora</figcaption></figure>
+    <figure><blockquote>O livro-surpresa me pegou de jeito. Tinha dedicatória de 1994 na primeira página. Chorei na fila do ônibus.</blockquote><figcaption>Rafael T., engenheiro</figcaption></figure>
+    <figure><blockquote>Vendi o acervo do meu pai com a certeza de que cada livro ia ser tratado como gente. Foi exatamente assim.</blockquote><figcaption>Dona Iracema, aposentada</figcaption></figure>
+  </div>
+</section>
+
+<section class="visita" id="visita" aria-labelledby="visH">
+  <div class="visita-in">
+    <div>
+      <p class="kicker">Venha nos visitar</p>
+      <h2 id="visH">A porta é verde.<br><em>O café é de graça.</em></h2>
+      <p>Rua das Sombrinhas, 128 — Vila Alecrim<br>Terça a sábado, 10h às 19h · Domingo, 10h às 15h</p>
+      <a class="btn gold" href="https://wa.me/5500000000000?text=Oi!%20Queria%20saber%20se%20voc%C3%AAs%20t%C3%AAm%20um%20livro" target="_blank" rel="noopener">Perguntar por um livro no WhatsApp</a>
+    </div>
+    <div class="door" aria-hidden="true">
+      <svg viewBox="0 0 220 300"><rect x="10" y="10" width="200" height="285" rx="100" ry="100" fill="#1f3a2f"/><rect x="26" y="26" width="168" height="269" rx="84" ry="84" fill="#2a4b3d"/><circle cx="160" cy="170" r="7" fill="#c99a4b"/><rect x="60" y="80" width="100" height="70" rx="6" fill="#f1e7d3" opacity=".9"/><text x="110" y="112" text-anchor="middle" font-family="Fraunces,serif" font-size="16" fill="#14231d">ABERTO</text><text x="110" y="134" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="13" fill="#7a2232">pode entrar</text></svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><p class="fb">Entrelinhas</p><p>Livraria &amp; sebo · Vila Alecrim</p></div>
+    <p class="demo">Site demonstrativo. A marca, os títulos, os autores, os preços, os números e os depoimentos são fictícios e foram criados apenas para exibir este modelo de página. Qualquer semelhança com obras ou pessoas reais é coincidência. WhatsApp com número de exemplo.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="ficha" id="ficha">
+    <button class="x" id="mClose" type="button" aria-label="Fechar ficha do livro">×</button>
+    <div class="m-cover" id="mCover" role="img" aria-label="Capa do livro"></div>
+    <div class="m-tx">
+      <p class="tag" id="mGenre"></p>
+      <h3 id="mTitle"></h3>
+      <p class="by" id="mAuthor"></p>
+      <p class="syn" id="mSyn"></p>
+      <dl class="meta">
+        <div><dt>Ano</dt><dd id="mYear"></dd></div>
+        <div><dt>Páginas</dt><dd id="mPages"></dd></div>
+        <div><dt>Estado</dt><dd id="mCond"></dd></div>
+      </dl>
+      <div class="m-foot"><span class="m-price" id="mPrice"></span><a class="btn" id="mWa" href="#" target="_blank" rel="noopener">Reservar no WhatsApp</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

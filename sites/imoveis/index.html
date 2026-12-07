@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizonte Imóveis &amp; Consultoria — Encontre o lugar certo para a próxima fase da vida</title>
+<meta name="description" content="Busque imóveis para comprar ou alugar, simule seu financiamento e acompanhe cada etapa da compra com um corretor de verdade. Site demonstrativo.">
+<meta name="theme-color" content="#0d1727">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24"><path d="M6 21V4h12v17M4 21h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="13" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 12l4-4 4 1 3-2 7 6-4 5-3 1-3-1-3 1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 14l2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 12h5M10 16h5M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 12h9M18 12v4M15 12v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-3.1.8.83-3-.2-.32A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.6c-.2 0-.5.07-.75.35-.25.27-.97.95-.97 2.3s.99 2.7 1.13 2.9c.14.18 1.93 3.1 4.8 4.2 2.4.94 2.88.75 3.4.7.52-.05 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.2-.55-.33-.28-.15-1.7-.84-1.96-.93-.26-.1-.45-.14-.64.14-.19.28-.74.93-.9 1.12-.17.19-.33.21-.62.07-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.13-.13.28-.33.43-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.63-1.55-.88-2.1-.2-.5-.42-.5-.6-.5z"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="15" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="Horizonte Imóveis &amp; Consultoria — início">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e6cf99"/><path d="M7 31V19h6v-5h7v17M20 31V12h6v19M26 31V21h7v10" fill="none" stroke="#0d1727" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="30" cy="12" r="3" fill="#0d1727"/></svg>
+    <span class="logo__t"><b>Horizonte</b><small>Imóveis &amp; Consultoria</small></span>
+  </a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#busca" data-spy="busca">Buscar</a>
+    <a href="#simulador" data-spy="simulador">Simulador</a>
+    <a href="#jornada" data-spy="jornada">Jornada</a>
+    <a href="#corretor" data-spy="corretor">Corretor</a>
+  </nav>
+  <div class="top__r">
+    <button class="favbtn" id="favBtn" type="button" aria-label="Meus favoritos"><svg width="20" height="20"><use href="#i-heart"/></svg><span class="favbtn__t">Favoritos</span><b id="favCount">0</b></button>
+    <a class="btn btn--sand btn--sm" id="topWa" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Menu" hidden>
+  <a href="#busca">Buscar imóveis</a><a href="#simulador">Simulador de financiamento</a><a href="#jornada">Jornada de compra</a><a href="#corretor">Conheça o corretor</a>
+  <a class="btn btn--sand btn--block" id="mWa" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+</nav>
+
+<div class="wrapmain" id="wrapmain">
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="sky sky--day"></div>
+  <div class="sky sky--night" id="skyNight"></div>
+  <svg class="hero__sky" id="heroSky" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <svg class="hero__city" id="heroCity" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="hero__scrim"></div>
+  <div class="hero__in wrap" id="heroIn">
+    <div class="hero__txt">
+      <p class="eyebrow"><span class="dot"></span>Compra · Venda · Locação</p>
+      <h1 id="h1"><span class="ln"><span>Encontre o lugar</span></span> <span class="ln"><span><em>certo</em> para a próxima</span></span> <span class="ln"><span>fase da vida.</span></span></h1>
+      <p class="hero__sub">Eu cuido da busca, da negociação e da papelada — você só escolhe onde quer acordar. Atendimento próximo, honesto e com a segurança de quem entende do mercado.</p>
+      <div class="hero__cta">
+        <a class="btn btn--sand" href="#busca" data-go>Buscar imóveis <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" id="heroSell" href="#" target="_blank" rel="noopener">Quero vender o meu</a>
+      </div>
+      <ul class="chips"><li>Avaliação gratuita</li><li>Visitas agendadas</li><li>Documentação segura</li></ul>
+    </div>
+    <button class="spot" id="spot" type="button" aria-label="Ver imóvel em destaque no mapa">
+      <span class="spot__k">Destaque de hoje</span>
+      <strong>Cobertura Beira-Rio</strong>
+      <span class="spot__p">R$ 2.380.000 · vista para o rio</span>
+      <span class="spot__l">Ver no mapa →</span>
+    </button>
+  </div>
+  <p class="hero__live"><span class="live"></span>Rafael está online — responde em ~10 min</p>
+</section>
+
+<!-- BUSCA / VITRINE -->
+<section class="vitrine" id="busca" aria-label="Busca de imóveis">
+  <div class="search-sentinel" id="sentinel"></div>
+  <div class="search" id="search" role="search" aria-label="Filtros de busca">
+    <button class="search__toggle" id="sToggle" type="button" aria-expanded="false" aria-controls="sForm">
+      <svg width="20" height="20"><use href="#i-sliders"/></svg>
+      <span id="sSum">Comprar · Todos os bairros</span>
+      <b id="sCnt2">10</b>
+    </button>
+    <div class="search__in" id="sForm">
+      <div class="seg" role="radiogroup" aria-label="Finalidade">
+        <button type="button" role="radio" aria-checked="true" data-mode="buy">Comprar</button>
+        <button type="button" role="radio" aria-checked="false" data-mode="rent">Alugar</button>
+        <span class="seg__thumb" aria-hidden="true"></span>
+      </div>
+      <label class="fld"><span>Bairro</span><select id="fBairro"></select></label>
+      <label class="fld"><span>Faixa de preço</span><select id="fPreco"></select></label>
+      <label class="fld"><span>Quartos</span><select id="fQuartos">
+        <option value="0">Qualquer</option><option value="1">1+ quarto</option><option value="2">2+ quartos</option><option value="3">3+ quartos</option><option value="4">4+ quartos</option>
+      </select></label>
+      <button class="go" id="fGo" type="button"><span>Ver <b id="sCnt">10</b> imóveis</span></button>
+    </div>
+  </div>
+
+  <div class="vit-body">
+    <div class="wrap">
+      <div class="vit-head" id="resultados">
+        <div>
+          <p class="eyebrow eyebrow--t"><span class="dot"></span>Vitrine Horizonte</p>
+          <h2>Imóveis que eu visitaria <em>com a minha família.</em></h2>
+        </div>
+        <label class="sort"><span>Ordenar</span>
+          <select id="fSort"><option value="rel">Relevância</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option><option value="area">Maior área</option></select>
+        </label>
+      </div>
+      <p class="vit-status" id="status" role="status" aria-live="polite"></p>
+      <div class="vit-grid">
+        <div class="cards" id="cards"></div>
+        <aside class="mapcol" aria-label="Mapa do bairro">
+          <div class="map" id="map">
+            <svg id="mapSvg" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa estilizado com a localização dos imóveis"></svg>
+            <div class="map__legend"><i></i>Rio Horizonte <i class="p"></i>Parques</div>
+          </div>
+          <div class="mapinfo" id="mapInfo"><p class="mapinfo__h">Explore pelo mapa</p><p>Passe o mouse ou toque nos pins: o imóvel correspondente se destaca na lista.</p></div>
+        </aside>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <h3>Nada com esse filtro — por enquanto.</h3>
+        <p>Muita coisa boa nunca chega à vitrine. Me conta o que você procura que eu busco nos bastidores.</p>
+        <div class="empty__a"><button class="btn btn--sand" id="resetF" type="button">Limpar filtros</button><a class="btn btn--ghost" id="emptyWa" href="#" target="_blank" rel="noopener">Pedir busca sob medida</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULADOR -->
+<section class="sim" id="simulador" aria-labelledby="simT">
+  <div class="wrap">
+    <div class="sim__head" data-rv>
+      <p class="eyebrow eyebrow--d"><span class="dot"></span>Simulador de financiamento</p>
+      <h2 id="simT">Quanto cabe no seu mês — <em>antes</em> de se apaixonar por um imóvel.</h2>
+      <p class="lead">Mexa nos controles e veja a parcela mudar. É uma estimativa para conversar com clareza; depois eu simulo com os bancos reais.</p>
+    </div>
+    <div class="sim__grid">
+      <div class="sim__panel" data-rv>
+        <div class="presets" role="group" aria-label="Cenários prontos">
+          <button type="button" class="pre" data-pre="first">Primeiro apê</button>
+          <button type="button" class="pre" data-pre="family">Casa para a família</button>
+          <button type="button" class="pre" data-pre="invest">Investir</button>
+        </div>
+        <div class="rng"><div class="rng__h"><label for="rPrice">Valor do imóvel</label><output id="oPrice"></output></div><input type="range" id="rPrice" min="150000" max="3000000" step="10000" value="890000"></div>
+        <div class="rng"><div class="rng__h"><label for="rEntry">Entrada</label><output id="oEntry"></output></div><input type="range" id="rEntry" min="20" max="70" step="1" value="25"></div>
+        <div class="rng"><div class="rng__h"><label for="rYears">Prazo</label><output id="oYears"></output></div><input type="range" id="rYears" min="5" max="35" step="1" value="30"></div>
+        <div class="rng"><div class="rng__h"><label for="rIncome">Renda familiar mensal</label><output id="oIncome"></output></div><input type="range" id="rIncome" min="3000" max="60000" step="500" value="18000"></div>
+      </div>
+      <div class="sim__out" data-rv>
+        <p class="out__k">Parcela estimada</p>
+        <p class="out__v"><span id="oPmt">R$ 0</span><small>/mês</small></p>
+        <div class="bar" role="img" aria-label="Composição do custo total" id="barWrap">
+          <span class="bar__e" id="barE"></span><span class="bar__p" id="barP"></span><span class="bar__j" id="barJ"></span>
+        </div>
+        <ul class="legend">
+          <li><i class="e"></i>Entrada <b id="lE"></b></li>
+          <li><i class="p"></i>Financiado <b id="lP"></b></li>
+          <li><i class="j"></i>Juros estimados <b id="lJ"></b></li>
+        </ul>
+        <div class="gauge">
+          <div class="gauge__h"><span>Parcela x renda (marca: 30%)</span><b id="gPct">0%</b></div>
+          <div class="gauge__t"><span class="gauge__f" id="gFill"></span><span class="gauge__m" title="30% da renda"></span></div>
+          <p class="gauge__v" id="gMsg"></p>
+        </div>
+        <div class="out__act">
+          <a class="btn btn--navy" id="simWa" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg>Pedir simulação real</a>
+        </div>
+        <p class="note">Estimativa ilustrativa: tabela Price, taxa de 10,8% a.a., sem seguros e tarifas. Condições variam por banco e perfil de crédito. Não é oferta nem aprovação de crédito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JORNADA -->
+<section class="jor" id="jornada" aria-labelledby="jorT">
+  <div class="wrap">
+    <div class="jor__head" data-rv>
+      <p class="eyebrow"><span class="dot"></span>Jornada de compra</p>
+      <h2 id="jorT">Do primeiro bate-papo às <em>chaves na mão.</em></h2>
+    </div>
+    <div class="jor__grid">
+      <aside class="jor__panel" id="jPanel" aria-label="Checklist da jornada">
+        <div class="jp__top"><span class="jp__k">Sua jornada</span><b id="jN">0/6</b></div>
+        <div class="jp__bar"><span id="jBar"></span></div>
+        <p class="jp__now" id="jNow">Role para começar</p>
+        <ol class="jp__list" id="jList"></ol>
+      </aside>
+      <div class="jor__steps" id="jSteps">
+        <article class="stp" data-t="Conversa &amp; perfil">
+          <span class="stp__n">01</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-chat"/></svg>
+          <h3>Conversa &amp; perfil</h3>
+          <p>Um café (ou uma chamada de 20 minutos) para entender orçamento, rotina, família e o que não pode faltar. Mapeio bairros e prioridades para filtrar o que realmente importa.</p>
+          <dl><div><dt>Você</dt><dd>Conta o sonho e os limites, sem filtro.</dd></div><div><dt>Eu</dt><dd>Traduzo tudo em critérios e bairros.</dd></div></dl>
+        </article>
+        <article class="stp" data-t="Curadoria">
+          <span class="stp__n">02</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-search"/></svg>
+          <h3>Curadoria de imóveis</h3>
+          <p>Só opções reais, vistas por mim. Em até 72 horas você recebe uma seleção sob medida, com análise honesta de prós e contras de cada uma.</p>
+          <dl><div><dt>Você</dt><dd>Reage: “gostei”, “não”, “talvez”.</dd></div><div><dt>Eu</dt><dd>Ajusto a busca a cada resposta.</dd></div></dl>
+        </article>
+        <article class="stp" data-t="Visitas guiadas">
+          <span class="stp__n">03</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-door"/></svg>
+          <h3>Visitas guiadas</h3>
+          <p>Agenda organizada, inclusive aos sábados, com comparativo claro. Eu vou junto e aponto o que a foto não mostra: barulho, sol da tarde, vizinhança.</p>
+          <dl><div><dt>Você</dt><dd>Imagina a rotina dentro de cada porta.</dd></div><div><dt>Eu</dt><dd>Cuido de horários, chaves e perguntas difíceis.</dd></div></dl>
+        </article>
+        <article class="stp" data-t="Proposta &amp; negociação">
+          <span class="stp__n">04</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-hand"/></svg>
+          <h3>Proposta &amp; negociação</h3>
+          <p>Pesquisa de mercado, estratégia de proposta e negociação firme e transparente. Defendo o seu bolso em cada vírgula.</p>
+          <dl><div><dt>Você</dt><dd>Decide o teto e o que é inegociável.</dd></div><div><dt>Eu</dt><dd>Negocio preço, prazo e condições.</dd></div></dl>
+        </article>
+        <article class="stp" data-t="Financiamento &amp; documentos">
+          <span class="stp__n">05</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-doc"/></svg>
+          <h3>Financiamento &amp; documentos</h3>
+          <p>Simulo as melhores condições com os principais bancos e confiro certidões, matrícula e pendências antes de qualquer assinatura. Sem susto.</p>
+          <dl><div><dt>Você</dt><dd>Envia os documentos pessoais.</dd></div><div><dt>Eu</dt><dd>Análise jurídica e acompanhamento do crédito.</dd></div></dl>
+        </article>
+        <article class="stp" data-t="Chaves na mão">
+          <span class="stp__n">06</span>
+          <svg class="stp__i" width="38" height="38"><use href="#i-key"/></svg>
+          <h3>Escritura, registro e chaves</h3>
+          <p>Acompanho assinatura, escritura e registro até você receber as chaves. E ainda passo no dia da mudança para ver se está tudo bem.</p>
+          <dl><div><dt>Você</dt><dd>Assina, comemora e escolhe a cor da parede.</dd></div><div><dt>Eu</dt><dd>Fico até a última pendência resolvida.</dd></div></dl>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORRETOR -->
+<section class="cor" id="corretor" aria-labelledby="corT">
+  <div class="wrap cor__grid">
+    <aside class="card-cor" id="cardCor">
+      <div class="avatar">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Ilustração do corretor Rafael Menezes">
+          <defs><linearGradient id="avg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fc3d9"/><stop offset="1" stop-color="#1f3d68"/></linearGradient><clipPath id="avc"><circle cx="100" cy="100" r="100"/></clipPath></defs>
+          <g clip-path="url(#avc)">
+            <circle cx="100" cy="100" r="100" fill="url(#avg)"/>
+            <path d="M0 150h200v50H0z" fill="#fff" opacity=".06"/>
+            <path d="M18 205C22 162 60 146 100 146s78 16 82 59z" fill="#1d3358"/>
+            <path d="M76 148 100 186 124 148z" fill="#f2f5fa"/>
+            <path d="M76 148 100 188 82 206 58 170z" fill="#142845"/>
+            <path d="M124 148 100 188 118 206 142 170z" fill="#142845"/>
+            <rect x="88" y="116" width="24" height="36" rx="11" fill="#c98f64"/>
+            <ellipse cx="68" cy="96" rx="5.5" ry="8.5" fill="#d9a47a"/><ellipse cx="132" cy="96" rx="5.5" ry="8.5" fill="#d9a47a"/>
+            <ellipse cx="100" cy="92" rx="32" ry="38" fill="#e3b48a"/>
+            <path d="M66 86C61 50 86 42 102 42c24 0 40 15 34 44-5-15-16-22-36-22-17 0-29 6-34 22z" fill="#2b1d17"/>
+            <path d="M79 79q8-5 16-1M105 78q8-4 16 1" stroke="#2b1d17" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse class="blink" cx="87" cy="95" rx="3.2" ry="3.8" fill="#1c1410"/><ellipse class="blink" cx="113" cy="95" rx="3.2" ry="3.8" fill="#1c1410"/>
+            <rect x="73" y="85" width="25" height="20" rx="7" fill="none" stroke="#e6cf99" stroke-width="2.2"/><rect x="102" y="85" width="25" height="20" rx="7" fill="none" stroke="#e6cf99" stroke-width="2.2"/><path d="M98 93h4M73 92l-6-2M127 92l6-2" stroke="#e6cf99" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <path d="M100 98v10q-3 3-6 1" stroke="#b9805a" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M87 115q13 11 26 0" stroke="#7a3f2c" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span class="avatar__st"><i class="live"></i>Online</span>
+      </div>
+      <h3>Rafael Menezes</h3>
+      <p class="cor__role">Corretor de imóveis · CRECI 00000-F <small>(ilustrativo)</small></p>
+      <ul class="cor__nums">
+        <li><b data-n="10">0</b><span>+ anos de mercado</span></li>
+        <li><b data-n="480">0</b><span>+ famílias atendidas</span></li>
+        <li><b data-n="72">0</b><span>h para a 1ª seleção</span></li>
+      </ul>
+      <p class="cor__tags"><span>Primeira compra</span><span>Venda rápida</span><span>Locação</span><span>Financiamento</span></p>
+      <a class="btn btn--sand btn--block" id="corWa" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg>Conversar com o Rafael</a>
+      <p class="cor__fine">Atendo toda a cidade e região metropolitana.</p>
+    </aside>
+
+    <div class="cor__main">
+      <div data-rv>
+        <p class="eyebrow"><span class="dot"></span>Quem cuida de você</p>
+        <h2 id="corT">Imóvel é o maior negócio da vida de muita gente. <em>Merece conversa de verdade.</em></h2>
+        <p class="lead">Sou o Rafael. Passei dez anos ao lado de famílias que tinham as mesmas dúvidas que você: “será que é o momento?”, “e se eu errar?”. Meu trabalho é fazer o caminho ficar claro, humano e seguro, do primeiro café às chaves.</p>
+      </div>
+
+      <h3 class="sub" data-rv>Recados de quem já passou por aqui</h3>
+      <div class="notes">
+        <figure class="note" data-rv><blockquote>Compramos nosso primeiro apartamento com total segurança. Ele explicou tudo sem pressa.</blockquote><figcaption><b>Juliana &amp; André</b><span>Primeira compra</span></figcaption></figure>
+        <figure class="note" data-rv><blockquote>Vendi meu imóvel em 35 dias, acima do que esperava. Negociação impecável.</blockquote><figcaption><b>Sérgio L.</b><span>Venda</span></figcaption></figure>
+        <figure class="note" data-rv><blockquote>Atendimento humano e profissional. Parecia que ele estava comprando para a própria família.</blockquote><figcaption><b>Patrícia N.</b><span>Compra com financiamento</span></figcaption></figure>
+      </div>
+
+      <h3 class="sub" data-rv>Perguntas que sempre me fazem</h3>
+      <div class="faq" id="faq">
+        <div class="q" data-rv><button type="button" aria-expanded="false"><span>Quanto custa a avaliação do meu imóvel?</span><i></i></button><div class="a"><div><p>É gratuita, baseada em análise de mercado e comparativos reais da região.</p></div></div></div>
+        <div class="q" data-rv><button type="button" aria-expanded="false"><span>Você me ajuda com o financiamento?</span><i></i></button><div class="a"><div><p>Sim. Simulo e acompanho o processo com os principais bancos até a assinatura.</p></div></div></div>
+        <div class="q" data-rv><button type="button" aria-expanded="false"><span>Cobra alguma taxa do comprador?</span><i></i></button><div class="a"><div><p>Não. A comissão é paga pelo vendedor, conforme as regras do mercado.</p></div></div></div>
+        <div class="q" data-rv><button type="button" aria-expanded="false"><span>Atende em quais regiões?</span><i></i></button><div class="a"><div><p>Toda a cidade e região metropolitana, com parceiros de confiança em outras cidades.</p></div></div></div>
+        <div class="q" data-rv><button type="button" aria-expanded="false"><span>Quanto tempo leva para vender um imóvel?</span><i></i></button><div class="a"><div><p>Depende de preço e preparo. Com a precificação certa e boas fotos, é comum fechar em poucas semanas. Começo sempre com uma avaliação honesta.</p></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot-fix" id="footer">
+  <div class="wrap foot__grid">
+    <div class="foot__l">
+      <p class="eyebrow"><span class="dot"></span>Vamos começar</p>
+      <h2>Sua próxima casa <em>está esperando.</em></h2>
+      <p class="lead">Me conte o que você procura. Em 72 horas você recebe uma seleção feita sob medida.</p>
+    </div>
+    <form class="foot__form" id="ctaForm" autocomplete="off">
+      <div class="seg2" role="radiogroup" aria-label="O que você quer fazer">
+        <label><input type="radio" name="intent" value="comprar" checked><span>Comprar</span></label>
+        <label><input type="radio" name="intent" value="alugar"><span>Alugar</span></label>
+        <label><input type="radio" name="intent" value="vender"><span>Vender</span></label>
+        <label><input type="radio" name="intent" value="avaliar"><span>Avaliar</span></label>
+      </div>
+      <label class="f"><span>Seu nome</span><input type="text" id="cName" placeholder="Como posso te chamar?"></label>
+      <label class="f"><span>O que você procura?</span><textarea id="cMsg" rows="3" placeholder="Bairro, número de quartos, orçamento…"></textarea></label>
+      <button class="btn btn--sand btn--block" type="submit"><svg width="18" height="18"><use href="#i-wa"/></svg>Falar com o corretor</button>
+    </form>
+  </div>
+  <div class="wrap foot__bot">
+    <p class="foot__brand"><b>Horizonte</b> Imóveis &amp; Consultoria</p>
+    <p class="foot__demo">Site demonstrativo. Imóveis, valores, números, CRECI e depoimentos são ilustrativos e não representam ofertas reais. As fotografias dos imóveis são imagens de exemplo geradas por IA.</p>
+  </div>
+</footer>
+</div>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30"><use href="#i-wa"/></svg>
+</a>
+<div class="wa-tip" id="waTip" role="status" hidden><button type="button" aria-label="Fechar" id="waTipX">×</button><b>Oi, sou o Rafael!</b><span>Posso te ajudar a escolher?</span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

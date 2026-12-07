@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pousada Serra Mansa — hospedagem entre a serra e a neblina</title>
+<meta name="description" content="Doze chalés na serra, café da manhã na varanda e silêncio de verdade. Passeie pelos ambientes em 360° e reserve o seu quarto escolhendo as datas.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Ccircle cx=%2727%27 cy=%2712%27 r=%275.5%27 fill=%27%23e9a35f%27/%3E%3Cpath d=%27M2 34 14 14l7 10 5-6 12 16z%27 fill=%27%234a6350%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="hd" id="hd">
+  <a class="brand" href="#topo" aria-label="Pousada Serra Mansa, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="12" r="5.5" fill="#e9a35f"/><path d="M2 32 14 14l7 10 5-6 12 14z" fill="#4a6350"/><path d="M2 32h36" stroke="#243a34" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Serra <em>Mansa</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Seções">
+    <a href="#dia">Um dia aqui</a>
+    <a href="#tour">Tour 360°</a>
+    <a href="#quartos">Quartos</a>
+    <a href="#livro">Hóspedes</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a class="btn btn-sm nav-cta" href="#reserva">Reservar</a>
+  </nav>
+  <a class="btn btn-sm hd-cta" href="#reserva">Reservar</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="topo">
+  <div class="hero-sky" aria-hidden="true">
+    <div class="sun" id="heroSun"></div>
+    <div class="birds" id="birds"></div>
+  </div>
+  <div class="ridges" id="ridges" aria-hidden="true">
+    <div class="ridge r1" data-speed="-0.06"></div>
+    <div class="ridge r2" data-speed="-0.12"></div>
+    <div class="mist m1"></div>
+    <div class="ridge r3" data-speed="-0.2"></div>
+    <div class="ridge r4" data-speed="-0.3"></div>
+    <div class="mist m2"></div>
+    <div class="ridge r5" data-speed="-0.42"></div>
+  </div>
+  <div class="hero-in">
+    <p class="kicker rv"><span class="dot"></span> Serra da Mantiqueira · 12 chalés · 1.180 m de altitude</p>
+    <h1 class="hero-h" aria-label="Aqui, o dia demora para começar.">
+      <span class="ln"><span>Aqui, o dia</span></span>
+      <span class="ln"><span><em>demora</em> para</span></span>
+      <span class="ln"><span>começar.</span></span>
+    </h1>
+    <p class="hero-p rv">Uma pousada pequena, de gente que gosta de receber. Café na varanda, lenha na lareira e uma serra inteira para olhar sem pressa.</p>
+    <div class="hero-cta rv">
+      <a class="btn" href="#reserva">Escolher datas</a>
+      <a class="btn btn-ghost" href="#tour">Passear pelos ambientes</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span></span>role devagar</div>
+</section>
+
+<!-- ============ UM DIA AQUI (sticky, céu muda com o scroll) ============ -->
+<section class="day" id="dia" aria-labelledby="dayT">
+  <div class="day-pin">
+    <div class="sky" aria-hidden="true">
+      <div class="sk sk1"></div><div class="sk sk2"></div><div class="sk sk3"></div><div class="sk sk4"></div>
+      <div class="stars" id="stars"></div>
+      <div class="orb sunorb" id="sunorb"></div>
+      <div class="orb moonorb" id="moonorb"></div>
+      <svg class="dh dh1" viewBox="0 0 1600 300" preserveAspectRatio="none"><path d="M0 120C200 40 340 150 560 90S900 10 1100 80s350 60 500 -10V300H0z" fill="#587a67"/></svg>
+      <svg class="dh dh2" viewBox="0 0 1600 300" preserveAspectRatio="none"><path d="M0 170C220 110 380 200 620 150S980 90 1200 150s280 30 400 -20V300H0z" fill="#35564a"/></svg>
+    </div>
+    <div class="day-in">
+      <div class="day-head">
+        <p class="kicker"><span class="dot"></span> Um dia na Serra Mansa</p>
+        <h2 id="dayT">Do café à última <br>estrela, <em>sem relógio.</em></h2>
+        <ol class="day-dots" id="dayDots" aria-label="Momentos do dia">
+          <li class="on"><span>Amanhecer</span></li><li><span>Manhã</span></li><li><span>Entardecer</span></li><li><span>Noite</span></li>
+        </ol>
+      </div>
+      <div class="day-cards" id="dayCards">
+        <article class="dc on">
+          <time>06h30</time>
+          <h3>Amanhecer</h3>
+          <p>A neblina sobe do vale e o café chega na varanda: pão de queijo quente, geleia da casa e a luz entrando devagar pelas montanhas.</p>
+          <span class="tag">Café da manhã incluso · das 7h30 às 10h</span>
+        </article>
+        <article class="dc">
+          <time>11h00</time>
+          <h3>Manhã</h3>
+          <p>Trilha até a cachoeira do Moinho (35 minutos de caminhada leve), piscina aquecida ou rede. Aqui, não fazer nada também é programa.</p>
+          <span class="tag">Trilha guiada · saída às 9h</span>
+        </article>
+        <article class="dc">
+          <time>17h40</time>
+          <h3>Entardecer</h3>
+          <p>Chá com bolo de fubá no jardim, o céu virando cor de tangerina e a horta pedindo uma colheita para o jantar.</p>
+          <span class="tag">Chá da tarde · das 16h às 18h</span>
+        </article>
+        <article class="dc">
+          <time>21h00</time>
+          <h3>Noite</h3>
+          <p>Lareira acesa, vinho, jogo de tabuleiro. Lá fora, mais estrelas do que a cidade jamais deixou você ver.</p>
+          <span class="tag">Lareira na sala · até a última conversa</span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOUR 360° ============ -->
+<section class="tour" id="tour" aria-labelledby="tourT">
+  <div class="wrap tour-top">
+    <div>
+      <p class="kicker light"><span class="dot"></span> Tour pelos ambientes</p>
+      <h2 id="tourT">Gire a cabeça.<br><em>Entre sem sair de casa.</em></h2>
+    </div>
+    <p class="tour-lead">Cada ambiente é um panorama de 360°. Arraste para olhar em volta e toque nos pontos para conhecer os detalhes que a gente mais gosta.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tabs" id="tourTabs" role="tablist" aria-label="Ambientes"></div>
+    <div class="stage" id="stage" tabindex="0" role="application" aria-label="Panorama 360° do ambiente. Use as setas do teclado ou arraste para girar." >
+      <div class="pl" data-l="0"></div><div class="pl" data-l="1"></div><div class="pl" data-l="2"></div><div class="pl" data-l="3"></div>
+      <div class="hots" id="hots"></div>
+      <div class="vig" aria-hidden="true"></div>
+      <div class="stage-ui">
+        <div class="compass" aria-hidden="true">
+          <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="rgba(244,239,230,.85)" stroke="#243a34" stroke-width="1.5"/><g id="compassG"><path d="M30 8l5 22h-10z" fill="#c4714f"/><path d="M30 52l-5-22h10z" fill="#243a34" opacity=".35"/><circle cx="30" cy="30" r="2.2" fill="#243a34"/></g></svg>
+        </div>
+        <div class="turn">
+          <button type="button" id="turnL" aria-label="Girar para a esquerda">‹</button>
+          <button type="button" id="turnR" aria-label="Girar para a direita">›</button>
+        </div>
+        <div class="drag-hint" id="dragHint" aria-hidden="true"><svg viewBox="0 0 40 20"><path d="M3 10h34M3 10l6-5M3 10l6 5M37 10l-6-5M37 10l-6 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>arraste</div>
+      </div>
+      <div class="hot-card" id="hotCard" role="status" aria-live="polite" hidden>
+        <button type="button" class="x" id="hotX" aria-label="Fechar detalhe">×</button>
+        <h4 id="hotT"></h4><p id="hotD"></p>
+      </div>
+    </div>
+    <div class="scene-info" aria-live="polite">
+      <div><span class="mood" id="sceneMood"></span><h3 id="sceneName"></h3></div>
+      <p id="sceneDesc"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUARTOS (cartas empilhadas) ============ -->
+<section class="rooms" id="quartos" aria-labelledby="roomsT">
+  <div class="wrap rooms-head">
+    <p class="kicker"><span class="dot"></span> Os quartos</p>
+    <h2 id="roomsT">Quatro jeitos de <em>ficar.</em></h2>
+    <p>Todos com roupa de cama de algodão, aquecimento e vista para a serra. A diferença está no tamanho do silêncio.</p>
+  </div>
+  <div class="wrap room-list" id="roomList"></div>
+</section>
+
+<!-- ============ RESERVA ============ -->
+<section class="book" id="reserva" aria-labelledby="bookT">
+  <div class="wrap">
+    <div class="book-head">
+      <p class="kicker"><span class="dot"></span> Reserva direta</p>
+      <h2 id="bookT">Escolha o quarto, as datas <br>e <em>veja quanto fica.</em></h2>
+      <p>O valor é calculado na hora, com cada diária à vista. Sem taxa escondida: o sinal de 30% confirma a reserva e o resto acerta na chegada.</p>
+    </div>
+
+    <div class="book-grid">
+      <form class="book-form" id="bookForm" novalidate>
+        <fieldset class="step">
+          <legend><b>1</b> Quarto</legend>
+          <div class="room-pick" id="roomPick" role="radiogroup" aria-label="Escolha do quarto"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><b>2</b> Datas</legend>
+          <div class="dates-line">
+            <div class="dl"><span>Entrada</span><strong id="dIn">Escolha no calendário</strong></div>
+            <div class="dl"><span>Saída</span><strong id="dOut">—</strong></div>
+          </div>
+          <div class="cal" id="cal">
+            <div class="cal-nav">
+              <button type="button" id="calPrev" aria-label="Mês anterior">‹</button>
+              <button type="button" id="calNext" aria-label="Próximo mês">›</button>
+            </div>
+            <div class="cal-months" id="calMonths"></div>
+          </div>
+          <p class="hint" id="dateHint">Clique na data de entrada e depois na de saída. Sexta e sábado têm diária de fim de semana.</p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><b>3</b> Hóspedes</legend>
+          <div class="guests">
+            <div class="gr"><div><strong>Adultos</strong><span>13 anos ou mais</span></div>
+              <div class="stp"><button type="button" data-g="ad" data-d="-1" aria-label="Menos um adulto">−</button><output id="gAd" aria-live="polite">2</output><button type="button" data-g="ad" data-d="1" aria-label="Mais um adulto">+</button></div></div>
+            <div class="gr"><div><strong>Crianças</strong><span>6 a 12 anos · até 5 não pagam</span></div>
+              <div class="stp"><button type="button" data-g="ch" data-d="-1" aria-label="Menos uma criança">−</button><output id="gCh" aria-live="polite">0</output><button type="button" data-g="ch" data-d="1" aria-label="Mais uma criança">+</button></div></div>
+          </div>
+          <p class="hint" id="capHint"></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><b>4</b> Para deixar a estadia a sua cara</legend>
+          <div class="extras" id="extras"></div>
+        </fieldset>
+      </form>
+
+      <aside class="receipt-wrap" aria-label="Resumo da reserva">
+        <div class="receipt" id="receipt">
+          <div class="rc-top">
+            <span class="stamp">pré-reserva</span>
+            <h3 id="rcRoom">Chalé Bem-te-vi</h3>
+            <p id="rcWhen">Escolha as datas</p>
+          </div>
+          <ul class="rc-lines" id="rcLines"></ul>
+          <div class="rc-total">
+            <span>Total da estadia</span>
+            <strong id="rcTotal">R$ 0,00</strong>
+          </div>
+          <p class="rc-sub" id="rcSub"></p>
+          <p class="rc-err" id="rcErr" role="alert"></p>
+          <a class="btn btn-block" id="rcBtn" href="#reserva" target="_blank" rel="noopener">Enviar pré-reserva pelo WhatsApp</a>
+          <p class="rc-fine">Você conversa com a recepção antes de pagar qualquer coisa. Cancelamento grátis até 7 dias antes.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVRO DE HÓSPEDES ============ -->
+<section class="notes" id="livro" aria-labelledby="notesT">
+  <div class="wrap">
+    <p class="kicker"><span class="dot"></span> Livro de hóspedes</p>
+    <h2 id="notesT">Bilhetes que ficaram <em>na gaveta da recepção.</em></h2>
+    <div class="note-cols" id="noteCols">
+      <div class="ncol" data-s="30">
+        <blockquote class="note n1"><p>Chegamos cansados numa sexta e saímos na segunda sem lembrar do celular. O pão de queijo ainda mora na nossa conversa.</p><footer>Marina e Caio · Chalé Bem-te-vi</footer></blockquote>
+        <blockquote class="note n4"><p>Meu filho de 7 anos ajudou a colher alface na horta e jurou que nunca tinha comido salada tão boa.</p><footer>Helena · Chalé Jabuticaba</footer></blockquote>
+      </div>
+      <div class="ncol" data-s="-20">
+        <blockquote class="note n2"><p>A lareira, o tabuleiro de xadrez e a Dona Lia contando causos até tarde. Voltamos em julho.</p><footer>Seu Antônio e Dona Rita · Suíte Ipê</footer></blockquote>
+        <blockquote class="note n5"><p>Fiz o pedido de casamento na varanda ao amanhecer. A equipe segurou o café até a gente descer. Detalhe que eu nunca vou esquecer.</p><footer>Rafael · Casinha da Nascente</footer></blockquote>
+      </div>
+      <div class="ncol" data-s="45">
+        <blockquote class="note n3"><p>Silêncio de verdade. Dormi dez horas seguidas e acordei com cheiro de bolo de fubá.</p><footer>Bianca · Suíte Ipê</footer></blockquote>
+        <blockquote class="note n6"><p>Viajei a trabalho e fiquei três dias. Wi-Fi bom, mas a vista da mesa me fez fechar o notebook mais cedo.</p><footer>Tiago · Chalé Bem-te-vi</footer></blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFORMAÇÕES / DÚVIDAS ============ -->
+<section class="info" id="duvidas" aria-labelledby="infoT">
+  <div class="wrap info-grid">
+    <div class="info-l">
+      <p class="kicker"><span class="dot"></span> Antes de vir</p>
+      <h2 id="infoT">O que todo mundo <em>pergunta.</em></h2>
+      <div class="times">
+        <div><span>Entrada</span><strong>14h</strong></div>
+        <div><span>Saída</span><strong>12h</strong></div>
+        <div><span>Café</span><strong>7h30</strong></div>
+      </div>
+      <div class="way">
+        <svg viewBox="0 0 320 120" aria-hidden="true"><path d="M10 100C60 90 70 40 120 50s60 40 110 10 60-40 80-30" fill="none" stroke="#c4714f" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><circle cx="10" cy="100" r="6" fill="#243a34"/><circle cx="310" cy="30" r="7" fill="#c4714f"/><path d="M0 118 60 78l30 25 40-35 70 50z" fill="#8fa58b" opacity=".5"/></svg>
+        <p><strong>Como chegar:</strong> a 2h40 de São Paulo e 3h de Belo Horizonte pela serra. Os últimos 6 km são de terra batida, tranquilos para carro comum. Também buscamos na rodoviária.</p>
+      </div>
+    </div>
+    <div class="faq" id="faq">
+      <details open><summary>Aceitam animais de estimação?</summary><p>Sim, cães de até 10 kg nos chalés térreos, por R$ 90 na estadia. Pedimos que fiquem na guia nas áreas comuns, porque temos galinhas muito mal-humoradas.</p></details>
+      <details><summary>O café da manhã está incluso?</summary><p>Sempre. Servido das 7h30 às 10h, com pães, bolos, queijos e frutas da propriedade. Se preferir, levamos uma cesta ao seu quarto por um valor à parte.</p></details>
+      <details><summary>Qual a política de cancelamento?</summary><p>Cancelamento gratuito até 7 dias antes da entrada. Depois disso, o sinal vira crédito para uma nova data em até 12 meses.</p></details>
+      <details><summary>Funciona para quem tem criança?</summary><p>Muito. Temos horta, trilha curta, jogos de tabuleiro e berço sem custo. Crianças até 5 anos não pagam diária.</p></details>
+      <details><summary>Tem sinal de celular e Wi-Fi?</summary><p>Wi-Fi em toda a pousada. O sinal do celular varia conforme a operadora, o que muita gente considera um presente.</p></details>
+      <details><summary>Como funciona a reserva?</summary><p>Você monta a pré-reserva aqui e envia pelo WhatsApp. A recepção confirma a disponibilidade, e o sinal de 30% garante as datas.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div>
+      <p class="ft-brand">Serra <em>Mansa</em></p>
+      <p>Estrada do Moinho, km 7 · Serra da Mantiqueira<br>Recepção todos os dias, das 8h às 21h.</p>
+    </div>
+    <div class="ft-c">
+      <a class="btn btn-light" id="waFoot" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="ft-top" href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </div>
+  <p class="demo wrap">Site demonstrativo. Marca, endereço, números, preços e depoimentos são fictícios e foram criados apenas para exemplo de projeto. Nenhuma reserva real é feita aqui.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Pipoca · Veterinária & Pet Shop</title>
+<meta name="description" content="Carteirinha de vacinação digital, banho e tosa com horário marcado e um time que trata seu bicho como gente da família.">
+<meta name="theme-color" content="#ffc531">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#carteirinha">Pular para a carteirinha</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Casa Pipoca, início">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#0b4f4a"/><g fill="#ffc531"><ellipse cx="22" cy="28" rx="8" ry="6.5"/><ellipse cx="11.5" cy="20" rx="3.4" ry="4.4" transform="rotate(-18 11.5 20)"/><ellipse cx="17.5" cy="13.5" rx="3.4" ry="4.6" transform="rotate(-6 17.5 13.5)"/><ellipse cx="26.5" cy="13.5" rx="3.4" ry="4.6" transform="rotate(6 26.5 13.5)"/><ellipse cx="32.5" cy="20" rx="3.4" ry="4.4" transform="rotate(18 32.5 20)"/></g></svg>
+    <span>Casa Pipoca<small>veterinária &amp; pet shop</small></span>
+  </a>
+  <nav class="pill" aria-label="Seções">
+    <a href="#carteirinha" data-sec="carteirinha">Carteirinha</a>
+    <a href="#cuidados" data-sec="cuidados">Cuidados</a>
+    <a href="#banho" data-sec="banho">Banho e tosa</a>
+    <a href="#petshop" data-sec="petshop">Pet shop</a>
+    <a href="#equipe" data-sec="equipe">Equipe</a>
+    <a href="#contato" data-sec="contato">Contato</a>
+  </nav>
+  <div class="top-r">
+    <a class="btn btn-ink btn-sm" href="#banho">Agendar banho</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+  </div>
+  <i class="bar" id="bar"></i>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#inicio">Início</a>
+    <a href="#carteirinha">Carteirinha</a>
+    <a href="#cuidados">Cuidados</a>
+    <a href="#banho">Banho e tosa</a>
+    <a href="#petshop">Pet shop</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow"><span class="dot"></span> Bairro dos Ipês · desde 2011</p>
+      <h1 id="h1" class="split">Todo bicho merece colo, banho e carteirinha em dia.</h1>
+      <p class="lead" data-r>A Casa Pipoca é aquela veterinária onde o tutor senta no chão junto com o paciente. Consulta sem pressa, vacina sem drama e um pet shop que cheira a biscoito.</p>
+      <div class="cta" data-r>
+        <a class="btn btn-ink" href="#carteirinha">Ver a carteirinha do meu pet</a>
+        <a class="btn btn-ghost" href="#banho">Marcar banho e tosa</a>
+      </div>
+      <ul class="facts" data-r>
+        <li><b>24h</b> plantão de urgência</li>
+        <li><b>8 mil</b> peludos atendidos*</li>
+        <li><b>0</b> filas, só hora marcada</li>
+      </ul>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <svg class="badge" viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><circle cx="100" cy="100" r="98" fill="#ff6b57"/><text font-family="Bagel Fat One" font-size="19" fill="#fff7e8" letter-spacing="3"><textPath href="#circ">PLANTÃO 24H · AMOR EM DOBRO · </textPath></text><g fill="#fff7e8"><ellipse cx="100" cy="112" rx="17" ry="14"/><ellipse cx="76" cy="94" rx="7" ry="9" transform="rotate(-18 76 94)"/><ellipse cx="90" cy="80" rx="7" ry="9.5" transform="rotate(-6 90 80)"/><ellipse cx="110" cy="80" rx="7" ry="9.5" transform="rotate(6 110 80)"/><ellipse cx="124" cy="94" rx="7" ry="9" transform="rotate(18 124 94)"/></g></svg>
+      <div class="sun"></div>
+      <div class="bone b1"></div><div class="bone b2"></div>
+      <div class="peek peek-dog" data-face="dog"></div>
+      <div class="peek peek-cat" data-face="cat"></div>
+      <div class="wall"></div>
+    </div>
+  </div>
+  <div class="paws" aria-hidden="true"></div>
+</section>
+
+<div class="flow">
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true"><div class="marq-in"><span>banho</span><i></i><span>tosa</span><i></i><span>vacinas</span><i></i><span>consulta</span><i></i><span>exames</span><i></i><span>petiscos</span><i></i><span>ração</span><i></i><span>brinquedos</span><i></i><span>banho</span><i></i><span>tosa</span><i></i><span>vacinas</span><i></i><span>consulta</span><i></i><span>exames</span><i></i><span>petiscos</span><i></i><span>ração</span><i></i><span>brinquedos</span><i></i></div></div>
+
+<!-- CARTEIRINHA -->
+<section class="cart" id="carteirinha" aria-labelledby="h-cart">
+  <div class="cart-pin">
+    <div class="cart-l">
+      <p class="eyebrow light"><span class="dot"></span> Carteirinha digital</p>
+      <h2 id="h-cart" class="split">Quem é o seu bichinho?</h2>
+      <div class="seg" role="radiogroup" aria-label="Escolha a espécie">
+        <button type="button" role="radio" aria-checked="true" data-sp="dog"><span data-face="dog" class="mini"></span>Cachorro</button>
+        <button type="button" role="radio" aria-checked="false" data-sp="cat"><span data-face="cat" class="mini"></span>Gato</button>
+      </div>
+      <label class="fld">Nome do pet<input id="petName" type="text" value="Thor" maxlength="14" autocomplete="off"></label>
+      <div class="detail" id="vacDetail" aria-live="polite"></div>
+      <p class="hint" id="hint">Role a página para carimbar, ou toque em uma vacina.</p>
+    </div>
+    <div class="cart-r">
+      <article class="booklet" id="booklet" aria-label="Carteirinha de vacinação">
+        <div class="spine" aria-hidden="true"></div>
+        <header class="bk-head">
+          <div class="bk-photo" id="bkPhoto" aria-hidden="true"></div>
+          <div>
+            <small>Carteirinha de vacinação</small>
+            <strong id="bkName">Thor</strong>
+            <span id="bkSub">Cachorro · filhote</span>
+          </div>
+          <div class="bk-count" aria-live="polite"><b id="bkN">0</b>/<span id="bkT">6</span><small>carimbos</small></div>
+        </header>
+        <ol class="vac" id="vacList"></ol>
+        <footer class="bk-foot">Calendário de referência. A veterinária ajusta tudo ao histórico de cada pet.</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CUIDADOS: cards empilhados -->
+<section class="care" id="cuidados" aria-labelledby="h-care">
+  <div class="care-head">
+    <p class="eyebrow"><span class="dot"></span> Cuidados</p>
+    <h2 id="h-care" class="split">Cuidar também é tirar o medo do consultório.</h2>
+  </div>
+  <div class="stack">
+    <article class="scard c1">
+      <div class="sc-txt"><span class="num">01</span><h3>Consulta sem pressa</h3><p>Quarenta minutos de conversa, balança, petisco e muito carinho antes do estetoscópio. Sala separada para gatos, sem latido do outro lado da porta.</p><ul><li>Clínica geral e check-up anual</li><li>Retorno em até 15 dias sem custo</li></ul></div>
+      <div class="sc-art"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff7e8"/><path d="M52 62v36a30 30 0 0 0 60 0V62" fill="none" stroke="#12302d" stroke-width="7" stroke-linecap="round"/><path d="M82 128v14a28 28 0 0 0 56 0v-18" fill="none" stroke="#12302d" stroke-width="7" stroke-linecap="round"/><circle cx="138" cy="116" r="14" fill="#ff6b57" stroke="#12302d" stroke-width="6"/><circle cx="52" cy="58" r="7" fill="#12302d"/><circle cx="112" cy="58" r="7" fill="#12302d"/></svg></div>
+    </article>
+    <article class="scard c2">
+      <div class="sc-txt"><span class="num">02</span><h3>Vacinas e vermífugo</h3><p>Do primeiro esquema de filhote ao reforço anual. A gente avisa por mensagem quando a próxima dose estiver chegando, e carimba a carteirinha na hora.</p><ul><li>Vacinas importadas e nacionais</li><li>Lembrete automático de reforço</li></ul></div>
+      <div class="sc-art"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff7e8"/><g transform="rotate(-40 100 100)"><rect x="52" y="86" width="86" height="28" rx="8" fill="#cdeedd" stroke="#12302d" stroke-width="6"/><rect x="74" y="86" width="40" height="28" fill="#ffc531" stroke="#12302d" stroke-width="6"/><path d="M138 100h26M42 100H26M26 84v32" stroke="#12302d" stroke-width="6" stroke-linecap="round"/><path d="M164 100l14 0" stroke="#12302d" stroke-width="3" stroke-linecap="round"/></g></svg></div>
+    </article>
+    <article class="scard c3">
+      <div class="sc-txt"><span class="num">03</span><h3>Exames na casa</h3><p>Sangue, ultrassom e raio-x com o resultado ainda no mesmo dia. Você acompanha tudo pelo celular, com explicação em português, não em “veterinariês”.</p><ul><li>Laboratório próprio</li><li>Laudos explicados em linguagem simples</li></ul></div>
+      <div class="sc-art"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff7e8"/><g transform="rotate(20 100 100)"><rect x="82" y="38" width="36" height="110" rx="18" fill="#fff" stroke="#12302d" stroke-width="6"/><path d="M82 110h36v20a18 18 0 0 1-36 0z" fill="#ff6b57"/><rect x="74" y="32" width="52" height="12" rx="6" fill="#12302d"/></g><circle cx="56" cy="146" r="10" fill="#ffc531" stroke="#12302d" stroke-width="5"/><circle cx="148" cy="60" r="7" fill="#ffb8c6" stroke="#12302d" stroke-width="5"/></svg></div>
+    </article>
+    <article class="scard c4">
+      <div class="sc-txt"><span class="num">04</span><h3>Cirurgia e internação</h3><p>Centro cirúrgico com monitoramento e internação silenciosa. Boletim por vídeo pra você dormir tranquilo enquanto o seu peludo se recupera.</p><ul><li>Castração e cirurgias de rotina</li><li>Anestesia monitorada, com pré-exames</li></ul></div>
+      <div class="sc-art"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff7e8"/><rect x="48" y="78" width="104" height="44" rx="22" transform="rotate(-30 100 100)" fill="#ffc531" stroke="#12302d" stroke-width="6"/><g transform="rotate(-30 100 100)"><rect x="86" y="78" width="28" height="44" fill="#fff" stroke="#12302d" stroke-width="6"/><circle cx="100" cy="100" r="5" fill="#ff6b57"/></g></svg></div>
+    </article>
+    <article class="scard c5">
+      <div class="sc-txt"><span class="num">05</span><h3>Plantão 24 horas</h3><p>Engasgou na meia, comeu chocolate, madrugada de febre. Alguém de jaleco atende no telefone na primeira chamada e a equipe de plantão fica acordada por você.</p><ul><li>Atendimento de urgência todos os dias</li><li>Orientação por telefone enquanto você vem</li></ul></div>
+      <div class="sc-art"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff7e8"/><path d="M100 150s-44-26-44-58a24 24 0 0 1 44-12 24 24 0 0 1 44 12c0 32-44 58-44 58z" fill="#ff6b57" stroke="#12302d" stroke-width="6" stroke-linejoin="round"/><path d="M54 100h28l8-16 14 32 10-16h32" fill="none" stroke="#12302d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </article>
+  </div>
+</section>
+
+<!-- BANHO E TOSA -->
+<section class="spa" id="banho" aria-labelledby="h-spa">
+  <div class="spa-head">
+    <p class="eyebrow"><span class="dot"></span> Banho e tosa</p>
+    <h2 id="h-spa" class="split">Monte o dia de spa e escolha o horário.</h2>
+    <p class="lead">Quatro passos, nenhuma ligação. O pedido vai pronto pro nosso WhatsApp e a gente confirma em minutos.</p>
+  </div>
+  <div class="spa-grid">
+    <div class="steps">
+      <fieldset class="step"><legend><b>1</b> Porte do pet</legend>
+        <div class="opts three" id="optPorte" role="radiogroup" aria-label="Porte">
+          <button type="button" role="radio" aria-checked="false" data-v="P"><span class="sz s1"></span><strong>Pequeno</strong><small>até 10 kg</small></button>
+          <button type="button" role="radio" aria-checked="true" data-v="M"><span class="sz s2"></span><strong>Médio</strong><small>10 a 25 kg</small></button>
+          <button type="button" role="radio" aria-checked="false" data-v="G"><span class="sz s3"></span><strong>Grande</strong><small>acima de 25 kg</small></button>
+        </div>
+      </fieldset>
+      <fieldset class="step"><legend><b>2</b> Serviço</legend>
+        <div class="opts" id="optServ" role="radiogroup" aria-label="Serviço">
+          <button type="button" role="radio" aria-checked="false" data-v="banho"><strong>Banho</strong><small>shampoo, secagem e perfume leve</small><em data-price></em></button>
+          <button type="button" role="radio" aria-checked="true" data-v="tosa"><strong>Banho + tosa</strong><small>higiênica ou na máquina</small><em data-price></em></button>
+          <button type="button" role="radio" aria-checked="false" data-v="spa"><strong>Spa completo</strong><small>hidratação, escovação de dentes e laço</small><em data-price></em></button>
+        </div>
+      </fieldset>
+      <fieldset class="step"><legend><b>3</b> Dia</legend>
+        <div class="days" id="days" role="radiogroup" aria-label="Dia"></div>
+      </fieldset>
+      <fieldset class="step"><legend><b>4</b> Horário</legend>
+        <div class="slots" id="slots" role="radiogroup" aria-label="Horário"></div>
+        <p class="legend"><i class="free"></i> livre <i class="busy"></i> ocupado</p>
+      </fieldset>
+    </div>
+    <aside class="ticket" aria-label="Resumo do agendamento">
+      <div class="tub" id="tub" aria-hidden="true"></div>
+      <div class="ticket-b">
+        <small>Seu agendamento</small>
+        <h3 id="tkTitle">Thor, porte médio</h3>
+        <dl>
+          <div><dt>Serviço</dt><dd id="tkServ">—</dd></div>
+          <div><dt>Quando</dt><dd id="tkWhen">—</dd></div>
+          <div><dt>Duração</dt><dd id="tkDur">—</dd></div>
+        </dl>
+        <div class="total"><span>Total estimado</span><b id="tkPrice">R$ 0</b></div>
+        <a class="btn btn-coral wide" id="tkGo" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <p class="fine">Valores de exemplo. Pet com muito pelo embolado pode ter ajuste combinado antes.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- PET SHOP -->
+<section class="shop" id="petshop" aria-labelledby="h-shop">
+  <div class="shop-head">
+    <p class="eyebrow"><span class="dot"></span> Pet shop</p>
+    <h2 id="h-shop" class="split">Corredor com cheiro de biscoito.</h2>
+  </div>
+  <ul class="tiles">
+    <li class="t t1"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff7e8" stroke="#12302d" stroke-width="5" stroke-linejoin="round"><circle cx="30" cy="36" r="12"/><circle cx="24" cy="52" r="12"/><circle cx="90" cy="84" r="12"/><circle cx="96" cy="68" r="12"/><path d="M34 46l52 28-8 12-48-30z"/></g></svg><h3>Petiscos</h3><p>Ossinhos assados, bifinhos e mordedores naturais, sem corante.</p></li>
+    <li class="t t2"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M26 30h68l-6 78H32z" fill="#ffc531" stroke="#12302d" stroke-width="5" stroke-linejoin="round"/><path d="M34 30c0-12 8-18 26-18s26 6 26 18" fill="none" stroke="#12302d" stroke-width="5"/><circle cx="60" cy="68" r="16" fill="#fff7e8" stroke="#12302d" stroke-width="5"/><path d="M52 66h16M52 72h16" stroke="#12302d" stroke-width="4" stroke-linecap="round"/></svg><h3>Rações</h3><p>Linhas premium, veterinárias e a granel, com ajuda para escolher.</p></li>
+    <li class="t t3"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#ff6b57" stroke="#12302d" stroke-width="5"/><path d="M20 52c24 14 56 14 80 0M24 80c22-12 50-12 72 0" fill="none" stroke="#fff7e8" stroke-width="5"/><path d="M60 16v88" stroke="#fff7e8" stroke-width="5"/></svg><h3>Brinquedos</h3><p>Bolinhas, cordas e brinquedos de sniff para gastar energia.</p></li>
+    <li class="t t4"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M14 74c0-30 20-48 46-48s46 18 46 48z" fill="#ffb8c6" stroke="#12302d" stroke-width="5"/><path d="M14 74h92v14a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z" fill="#fff7e8" stroke="#12302d" stroke-width="5"/><circle cx="60" cy="86" r="8" fill="#12302d"/></svg><h3>Caminhas</h3><p>Tamanhos do filhote ao gigante, capa lavável e nada de cheiro de plástico.</p></li>
+    <li class="t t5"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="14" y="48" width="92" height="22" rx="11" fill="#cdeedd" stroke="#12302d" stroke-width="5"/><circle cx="60" cy="59" r="16" fill="#ffc531" stroke="#12302d" stroke-width="5"/><path d="M60 75v18" stroke="#12302d" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="98" r="7" fill="#ff6b57" stroke="#12302d" stroke-width="5"/></svg><h3>Passeio</h3><p>Coleiras, peitorais, guias e plaquinha gravada na hora.</p></li>
+    <li class="t t6"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 104V40l30-22 30 22v64" fill="#fff7e8" stroke="#12302d" stroke-width="5" stroke-linejoin="round"/><circle cx="60" cy="62" r="16" fill="#ffb8c6" stroke="#12302d" stroke-width="5"/><path d="M26 104h68" stroke="#12302d" stroke-width="5" stroke-linecap="round"/></svg><h3>Gatil</h3><p>Arranhadores, tocas, areia e fontinhas para os mais exigentes.</p></li>
+  </ul>
+</section>
+
+<!-- EQUIPE -->
+<section class="team" id="equipe" aria-labelledby="h-team">
+  <div class="team-head">
+    <p class="eyebrow light"><span class="dot"></span> Equipe</p>
+    <h2 id="h-team" class="split">Gente que senta no chão.</h2>
+  </div>
+  <div class="people">
+    <article class="p p1"><div class="av" data-av="1"></div><h3>Dra. Marina Teixeira</h3><span>Clínica geral e felinos</span><p>Fala baixinho com gato ansioso e já virou amiga de metade do bairro.</p></article>
+    <article class="p p2"><div class="av" data-av="2"></div><h3>Dr. Caio Bastos</h3><span>Cirurgia e ortopedia</span><p>Calmo como domingo. Explica a cirurgia desenhando no guardanapo.</p></article>
+    <article class="p p3"><div class="av" data-av="3"></div><h3>Dra. Luísa Okamoto</h3><span>Dermatologia e nutrição</span><p>Se a coceira tem mistério, ela descobre. Faz a dieta caber na rotina.</p></article>
+    <article class="p p4"><div class="av" data-av="4"></div><h3>Bia Sampaio</h3><span>Banho e tosa</span><p>Já tosou poodle com cara de gala e labrador que odeia secador. Todos saem sorrindo.</p></article>
+  </div>
+</section>
+
+<!-- RECADOS -->
+<section class="notes" id="recados" aria-labelledby="h-notes">
+  <div class="notes-head">
+    <p class="eyebrow"><span class="dot"></span> Recados</p>
+    <h2 id="h-notes" class="split">Os tutores falam. Os peludos abanam.</h2>
+  </div>
+  <div class="wall-notes">
+    <blockquote class="sticky n1"><p>“A Mel tinha pavor de veterinário. Aqui ela entrou abanando o rabo e saiu com adesivo de coragem.”</p><cite>Renata, tutora da Mel</cite></blockquote>
+    <blockquote class="sticky n2"><p>“Banho marcado pelo site, buscaram e entregaram no horário. Meu gato nem reclamou, o que já é milagre.”</p><cite>Otávio, tutor do Bolinha</cite></blockquote>
+    <blockquote class="sticky n3"><p>“Madrugada de sexta, Pudim comeu uvas. Atenderam na primeira chamada e me guiaram até aqui.”</p><cite>Camila, tutora do Pudim</cite></blockquote>
+    <blockquote class="sticky n4"><p>“A carteirinha digital salvou minha vida. Nunca mais perdi o reforço do Fred.”</p><cite>Seu Jorge, tutor do Fred</cite></blockquote>
+  </div>
+  <p class="fine center">Depoimentos fictícios, escritos para este site demonstrativo.</p>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato" aria-labelledby="h-contact">
+  <div class="ct-card">
+    <div>
+      <p class="eyebrow light"><span class="dot"></span> Vem conhecer</p>
+      <h2 id="h-contact" class="split">A porta está aberta, o biscoito também.</h2>
+      <a class="btn btn-sun" id="waMain" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <dl class="info">
+      <div><dt>Endereço</dt><dd>Rua das Paineiras, 128<br>Bairro dos Ipês (endereço fictício)</dd></div>
+      <div><dt>Clínica e pet shop</dt><dd>Seg a sáb · 8h às 19h<br>Dom · 9h às 14h</dd></div>
+      <div><dt>Banho e tosa</dt><dd>Seg a sáb · 8h às 17h</dd></div>
+      <div><dt>Plantão</dt><dd>Todos os dias, 24 horas</dd></div>
+    </dl>
+  </div>
+  <div class="faq">
+    <h3>Perguntas de tutor</h3>
+    <details><summary>Preciso levar a carteirinha de papel?</summary><p>Se tiver, ótimo, a gente digitaliza. Se perdeu, reconstruímos o histórico com a ajuda da clínica anterior.</p></details>
+    <details><summary>Meu pet tem medo. Como vocês fazem?</summary><p>Chegada sem fila, sala separada para gatos, petiscos e tempo. Se precisar, começamos só com uma visita de reconhecimento.</p></details>
+    <details><summary>Buscam e entregam o pet do banho?</summary><p>Sim, o táxi-dog atende alguns bairros próximos. Basta avisar no agendamento.</p></details>
+  </div>
+</section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand light" href="#inicio" aria-label="Casa Pipoca, voltar ao início"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#ffc531"/><g fill="#0b4f4a"><ellipse cx="22" cy="28" rx="8" ry="6.5"/><ellipse cx="11.5" cy="20" rx="3.4" ry="4.4" transform="rotate(-18 11.5 20)"/><ellipse cx="17.5" cy="13.5" rx="3.4" ry="4.6" transform="rotate(-6 17.5 13.5)"/><ellipse cx="26.5" cy="13.5" rx="3.4" ry="4.6" transform="rotate(6 26.5 13.5)"/><ellipse cx="32.5" cy="20" rx="3.4" ry="4.4" transform="rotate(18 32.5 20)"/></g></svg><span>Casa Pipoca<small>veterinária &amp; pet shop</small></span></a>
+    <p><strong>Site demonstrativo.</strong> A marca “Casa Pipoca”, os números (*), os depoimentos, os preços, o endereço e o telefone são fictícios e servem apenas para exemplificar um projeto. O calendário de vacinas é ilustrativo e não substitui a orientação de um médico-veterinário.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

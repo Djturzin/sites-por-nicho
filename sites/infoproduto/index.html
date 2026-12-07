@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lançamento 7D — Mentoria para infoprodutores e afiliados</title>
+<meta name="description" content="Método passo a passo para criar, lançar e escalar seu infoproduto em 7 dias de execução. Mentoria Lançamento 7D (site demonstrativo).">
+<meta name="theme-color" content="#07070d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Faixa de urgência fixa -->
+<div class="bar" id="bar" role="region" aria-label="Contagem regressiva da turma">
+  <div class="bar__in">
+    <span class="bar__txt"><span class="dot"></span>Turma de dezembro fecha em</span>
+    <div class="cd" id="cd" aria-live="off">
+      <span><b id="cdD">00</b><i>d</i></span><span><b id="cdH">00</b><i>h</i></span><span><b id="cdM">00</b><i>m</i></span><span><b id="cdS">00</b><i>s</i></span>
+    </div>
+    <span class="bar__vagas"><b id="vagas">23</b> vagas restantes</span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#topo" aria-label="Lançamento 7D"><span class="logo__mark">7D</span><span class="logo__t">Lançamento 7D</span></a>
+  <nav class="nav__links" aria-label="Seções">
+    <a href="#historia">História</a><a href="#metodo">Método</a><a href="#modulos">Módulos</a><a href="#oferta">Oferta</a><a href="#faq">Dúvidas</a>
+  </nav>
+  <a class="btn btn--sm nav__cta" href="#" data-buy>Quero minha vaga</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <a href="#historia">História</a><a href="#metodo">Método</a><a href="#modulos">Módulos</a><a href="#oferta">Oferta</a><a href="#comparativo">Comparativo</a><a href="#faq">Dúvidas</a>
+  <a class="btn btn--full" href="#" data-buy>Quero minha vaga</a>
+</div>
+
+<!-- trilho de capítulos -->
+<aside class="rail" id="rail" aria-label="Capítulos">
+  <a href="#topo" data-ch="topo"><i></i><span>Abertura</span></a>
+  <a href="#historia" data-ch="historia"><i></i><span>Cap. 1 · Problema</span></a>
+  <a href="#virada" data-ch="virada"><i></i><span>Cap. 2 · Virada</span></a>
+  <a href="#metodo" data-ch="metodo"><i></i><span>Cap. 3 · Método</span></a>
+  <a href="#modulos" data-ch="modulos"><i></i><span>Módulos</span></a>
+  <a href="#oferta" data-ch="oferta"><i></i><span>Oferta</span></a>
+  <a href="#comparativo" data-ch="comparativo"><i></i><span>Comparativo</span></a>
+  <a href="#faq" data-ch="faq"><i></i><span>Dúvidas</span></a>
+</aside>
+
+<main id="topo">
+
+<!-- ABERTURA / VSL -->
+<section class="hero" data-ch-sec="topo">
+  <canvas id="parts" aria-hidden="true"></canvas>
+  <div class="glow glow--a"></div><div class="glow glow--b"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow rv">Carta aberta para quem tem conhecimento e ainda não vende</p>
+      <h1 class="rv">Transforme o que você sabe em um <em>negócio digital</em> que vende.</h1>
+      <p class="lead rv">Método passo a passo para criar, lançar e escalar o seu infoproduto — sem depender de sorte, de milhares de seguidores ou de promessa milagrosa. Só estratégia, execução e acompanhamento de perto.</p>
+      <div class="hero__cta rv">
+        <a class="btn" href="#" data-buy>Quero entrar na mentoria <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#historia">Ler a história completa</a>
+      </div>
+      <ul class="chips rv"><li>Garantia de 7 dias</li><li>Comunidade ativa</li><li>Mentorias ao vivo</li></ul>
+    </div>
+
+    <div class="vsl rv" id="vsl">
+      <button class="vsl__screen" id="vslOpen" aria-label="Assistir à apresentação de 3 minutos">
+        <span class="vsl__bar"><i></i><i></i><i></i><em>apresentacao-lancamento-7d.mp4</em></span>
+        <span class="vsl__stage">
+          <span class="vsl__eq" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span>
+          <span class="vsl__play"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
+          <span class="vsl__cap">Assista antes de decidir <small>3 min · com legendas</small></span>
+        </span>
+        <span class="vsl__prog"><u></u></span>
+      </button>
+      <p class="vsl__note">Sem vídeo real nesta demonstração: o play abre o roteiro em legendas animadas.</p>
+    </div>
+  </div>
+  <a class="scrollhint" href="#historia" aria-label="Rolar para o capítulo 1"><span></span></a>
+</section>
+
+<!-- CAPÍTULO 1 -->
+<section class="chap chap--1" id="historia" data-ch-sec="historia">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V40C160 0 320 0 520 30s420 50 620 20c120-18 220-30 300-18V90Z"/></svg>
+  <div class="chap__in wrap">
+    <div class="chap__side">
+      <span class="chap__num">01</span>
+      <h2>O problema não era <em>falta de conteúdo.</em></h2>
+      <p class="chap__tag">Capítulo 1 · O problema</p>
+    </div>
+    <div class="chap__body story">
+      <p class="big rv">Eu tinha 11 mil seguidores, um caderno cheio de ideias e <strong>zero vendas.</strong></p>
+      <p class="rv">Em 2019 eu gravei meu primeiro curso. Passei quatro meses editando aula, ajustando capa, escolhendo cor de botão. No dia do lançamento, publiquei, esperei... e vendi para duas pessoas. Uma era minha tia. A outra pediu reembolso.</p>
+      <p class="rv">O pior não foi o dinheiro. Foi achar que o problema era <em>eu</em>. Que faltava talento, carisma, uma audiência maior. Fiz o que quase todo mundo faz: comprei mais um curso, assisti mais uma aula, esperei mais uma semana "para ficar pronto".</p>
+      <blockquote class="pull rv"><span>“Quem não tem método vira refém do próprio entusiasmo: começa animado, termina cansado.”</span></blockquote>
+      <p class="rv">Se você se identificou, olha se algum desses sinais é familiar:</p>
+      <ul class="signs">
+        <li class="rv"><b>Você sabe muito</b>, mas não consegue explicar em uma frase o que vende e para quem.</li>
+        <li class="rv"><b>Você posta todo dia</b>, recebe curtidas e elogios, mas pouca gente pergunta o preço.</li>
+        <li class="rv"><b>Você já gastou com tráfego</b> sem saber exatamente o que deu certo ou errado.</li>
+        <li class="rv"><b>Você adia o lançamento</b> esperando o produto ficar "perfeito".</li>
+      </ul>
+      <p class="rv">Nada disso é falha de caráter. É ausência de um <strong>processo</strong>. E processo se aprende.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 2 -->
+<section class="chap chap--2" id="virada" data-ch-sec="virada">
+  <div class="chap__in wrap">
+    <div class="chap__side">
+      <span class="chap__num">02</span>
+      <h2>A virada: <em>vender primeiro,</em> produzir depois.</h2>
+      <p class="chap__tag">Capítulo 2 · A virada</p>
+    </div>
+    <div class="chap__body story">
+      <p class="big rv">Parei de perguntar "o que eu gravo?" e comecei a perguntar <strong>"quem tem esse problema e quanto ele vale?"</strong></p>
+      <p class="rv">Em vez de montar o curso inteiro, desenhei uma oferta pequena, escrevi uma página simples e conversei com 30 pessoas. Vendi a turma antes de gravar a primeira aula. Foi a primeira vez que o dinheiro entrou antes do esforço.</p>
+
+      <div class="flip rv" id="flip" aria-label="Ordem antiga contra ordem nova">
+        <div class="flip__row flip__row--old"><span class="flip__tag">Antes</span><ol><li>Criar o curso</li><li>Montar a página</li><li>Juntar audiência</li><li>Torcer</li></ol></div>
+        <div class="flip__arrow" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="flip__row flip__row--new"><span class="flip__tag">Depois</span><ol><li>Validar a dor</li><li>Desenhar a oferta</li><li>Vender a turma</li><li>Produzir com cliente na mesa</li></ol></div>
+      </div>
+
+      <p class="rv">Repeti o processo com alunos e amigos. Funcionou para nutricionista, para coach, para quem ensina violão, para afiliado que nunca tinha criado nada. Não funcionou para todo mundo, e eu falo sobre isso com clareza dentro da mentoria: quem não executa, não colhe.</p>
+      <p class="rv">O que mudou foi a <strong>previsibilidade</strong>. Eu parei de lançar no escuro. Passei a saber, a cada etapa, qual número olhar e qual decisão tomar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPÍTULO 3 -->
+<section class="chap chap--3" id="metodo" data-ch-sec="metodo">
+  <div class="chap__in wrap">
+    <div class="chap__side">
+      <span class="chap__num">03</span>
+      <h2>O método <em>Lançamento 7D</em></h2>
+      <p class="chap__tag">Capítulo 3 · O método</p>
+      <p class="side__p">Sete dias de execução guiada. Não é "pronto em 7 dias": é uma semana de lançamento bem estruturada, com tudo que vem antes e depois preparado em módulos.</p>
+    </div>
+    <div class="chap__body">
+      <ol class="days" id="days">
+        <span class="days__line"><u id="daysLine"></u></span>
+        <li class="day rv"><span class="day__n">D1</span><div><h3>Diagnóstico do seu conhecimento</h3><p>Mapeamos o que você domina, o que já resolveu na vida real e onde existe gente disposta a pagar por isso.</p></div></li>
+        <li class="day rv"><span class="day__n">D2</span><div><h3>Promessa e público</h3><p>Uma frase clara, honesta e específica: para quem é, o que muda e em quanto tempo é razoável esperar.</p></div></li>
+        <li class="day rv"><span class="day__n">D3</span><div><h3>Oferta, preço e garantia</h3><p>Estruturamos produto, bônus, preço e garantia com base em conversas reais, não em achismo.</p></div></li>
+        <li class="day rv"><span class="day__n">D4</span><div><h3>Página e checkout</h3><p>Página de vendas enxuta e checkout testado. Você recebe modelos de copy para adaptar, não texto genérico.</p></div></li>
+        <li class="day rv"><span class="day__n">D5</span><div><h3>Aquecimento</h3><p>Conteúdo, lista e conversa direta com leads para criar interesse sem prometer o que não pode cumprir.</p></div></li>
+        <li class="day rv"><span class="day__n">D6</span><div><h3>Abertura do carrinho</h3><p>Dia de vender: aula de abertura, ofertas, objeções respondidas ao vivo e acompanhamento dos números.</p></div></li>
+        <li class="day rv"><span class="day__n">D7</span><div><h3>Fechamento e leitura dos dados</h3><p>Últimas horas, última chamada e, depois, a análise do que funcionou para repetir com mais precisão.</p></div></li>
+      </ol>
+      <p class="rv story__end">Para <strong>afiliados</strong> o caminho é parecido: escolher o produto certo, construir confiança com quem você recomenda e montar um funil próprio, sem ficar refém de uma única plataforma.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MÓDULOS -->
+<section class="mods" id="modulos" data-ch-sec="modulos">
+  <svg class="wave wave--flip" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V50C1260 90 1100 80 900 50S520 0 300 22 90 70 0 60Z"/></svg>
+  <div class="wrap mods__in">
+    <header class="sec-head rv">
+      <p class="eyebrow">O que tem dentro</p>
+      <h2>Seis módulos. <em>Um caminho só.</em></h2>
+      <p class="lead">Abra cada módulo e marque o que você já domina. Seu progresso mostra o tamanho do caminho que falta.</p>
+    </header>
+    <div class="mods__grid">
+      <div class="prog rv" id="prog">
+        <div class="prog__ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="r0"/><circle cx="60" cy="60" r="52" class="r1" id="ring"/></svg><b id="progN">0%</b></div>
+        <p>Você já domina <strong id="progT">0 de 22</strong> competências do método.</p>
+        <small>Dica: o que ficar vazio é exatamente o que a mentoria ensina.</small>
+      </div>
+      <div class="deck" id="deck">
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M1</span><span class="mod__t">Fundação da oferta<small>Quem compra, o que compra e por quê</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Escolher um problema que vale ser resolvido</span></label></li><li><label><input type="checkbox"><span>Definir o público com clareza (e quem fica de fora)</span></label></li><li><label><input type="checkbox"><span>Escrever a promessa em uma frase</span></label></li><li><label><input type="checkbox"><span>Validar com 10 conversas antes de produzir</span></label></li></ul></div></div>
+        </article>
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M2</span><span class="mod__t">Audiência que compra<small>Atrair gente qualificada, não só curtidas</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Montar uma lista de contatos própria</span></label></li><li><label><input type="checkbox"><span>Criar conteúdo que gera conversa, não só alcance</span></label></li><li><label><input type="checkbox"><span>Usar isca digital sem encher de gente fria</span></label></li></ul></div></div>
+        </article>
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M3</span><span class="mod__t">Página e copy de vendas<small>Texto humano que explica e convence</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Estrutura de página de vendas passo a passo</span></label></li><li><label><input type="checkbox"><span>Responder objeções sem pressão nem exagero</span></label></li><li><label><input type="checkbox"><span>Configurar checkout e pagamento</span></label></li><li><label><input type="checkbox"><span>Testar a página antes de abrir o carrinho</span></label></li></ul></div></div>
+        </article>
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M4</span><span class="mod__t">Lançamento em 7 dias<small>Aquecimento, abertura e fechamento</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Calendário diário do lançamento</span></label></li><li><label><input type="checkbox"><span>Aula de abertura e roteiro de lives</span></label></li><li><label><input type="checkbox"><span>Fechamento ético, com urgência real</span></label></li><li><label><input type="checkbox"><span>Painel de números para decidir rápido</span></label></li></ul></div></div>
+        </article>
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M5</span><span class="mod__t">Tráfego pago sem desperdício<small>Começar pequeno, medir e só então escalar</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Configurar campanhas e pixel corretamente</span></label></li><li><label><input type="checkbox"><span>Criar anúncios que atraem o público certo</span></label></li><li><label><input type="checkbox"><span>Ler custo por lead e por venda sem se enganar</span></label></li></ul></div></div>
+        </article>
+        <article class="mod" data-open="false">
+          <button class="mod__h" aria-expanded="false"><span class="mod__n">M6</span><span class="mod__t">Escala e vendas perpétuas<small>De pico de venda a receita mais previsível</small></span><span class="mod__i" aria-hidden="true"></span></button>
+          <div class="mod__b"><div><ul class="ck"><li><label><input type="checkbox"><span>Transformar o lançamento em funil perpétuo</span></label></li><li><label><input type="checkbox"><span>Automatizar atendimento e e-mails</span></label></li><li><label><input type="checkbox"><span>Estratégia para afiliados e parcerias</span></label></li><li><label><input type="checkbox"><span>Retenção e recompra de alunos</span></label></li></ul></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="oferta" data-ch-sec="oferta">
+  <div class="wrap offer__in">
+    <header class="sec-head rv">
+      <p class="eyebrow">O que você leva</p>
+      <h2>Veja tudo que entra na <em>sua mesa.</em></h2>
+    </header>
+    <div class="stack" id="stack">
+      <ul class="stack__list">
+        <li class="si"><span class="si__n">+</span><div><b>Método Lançamento 7D completo</b><small>6 módulos gravados, atualizados a cada turma</small></div><s data-v="1997">R$ 1.997</s></li>
+        <li class="si"><span class="si__n">+</span><div><b>Mentorias ao vivo semanais</b><small>Tire dúvidas e ajuste sua oferta com quem já passou por isso</small></div><s data-v="2400">R$ 2.400</s></li>
+        <li class="si"><span class="si__n">+</span><div><b>Modelos de copy, páginas e e-mails</b><small>Para adaptar à sua voz e ao seu nicho</small></div><s data-v="697">R$ 697</s></li>
+        <li class="si"><span class="si__n">+</span><div><b>Comunidade por 12 meses</b><small>Troca de verdade com quem está executando</small></div><s data-v="1188">R$ 1.188</s></li>
+        <li class="si"><span class="si__n">+</span><div><b>Bônus: auditoria da sua oferta</b><small>Revisão individual antes de abrir o carrinho</small></div><s data-v="497">R$ 497</s></li>
+      </ul>
+      <div class="stack__sum">
+        <div class="sum__row"><span>Valor somado</span><strong class="sum__tot" id="sumTot">R$ 0</strong></div>
+        <div class="sum__final" id="sumFinal">
+          <span class="sum__lbl">Seu investimento hoje</span>
+          <strong>R$ 997</strong>
+          <span class="sum__alt">à vista ou 12x de R$ 99,70</span>
+          <a class="btn btn--full" href="#" data-buy>Garantir minha vaga</a>
+          <small>Pagamento seguro · acesso imediato</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="guar rv">
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="seal__ring"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ" startOffset="0">GARANTIA INCONDICIONAL · 7 DIAS · GARANTIA INCONDICIONAL · 7 DIAS ·</textPath></text></svg>
+        <div class="seal__c"><b>7</b><span>dias</span></div>
+      </div>
+      <div class="guar__t">
+        <h3>Teste por 7 dias, sem risco.</h3>
+        <p>Entre, assista, converse com a comunidade. Se nos primeiros 7 dias você sentir que não é para você, basta um e-mail e devolvemos 100% do valor. Sem perguntas, sem constrangimento.</p>
+        <p class="guar__note">Importante: garantimos o seu direito de arrependimento, não resultados financeiros. Eles dependem da sua execução.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVO -->
+<section class="cmp" id="comparativo" data-ch-sec="comparativo">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <p class="eyebrow">Dois caminhos possíveis</p>
+      <h2>Sem método <em>×</em> com método</h2>
+    </header>
+    <div class="cmp__grid" id="cmp">
+      <div class="col col--bad">
+        <h3><span>✕</span> Sem método</h3>
+        <ul>
+          <li>Cria o curso inteiro antes de saber se alguém quer</li>
+          <li>Depende de viralizar para vender</li>
+          <li>Anúncio ligado sem saber o que medir</li>
+          <li>Lança sem calendário e perde força no meio</li>
+          <li>Ofertas sem garantia nem clareza de preço</li>
+          <li>Recomeça do zero a cada tentativa</li>
+        </ul>
+      </div>
+      <div class="col col--good">
+        <h3><span>✓</span> Com Lançamento 7D</h3>
+        <ul>
+          <li>Valida a dor e vende a turma antes de produzir</li>
+          <li>Constrói lista e conversa com quem já tem interesse</li>
+          <li>Mede custo por lead e por venda, decide com dados</li>
+          <li>Segue um calendário de 7 dias com tarefas diárias</li>
+          <li>Oferta organizada, com garantia e preço defendido</li>
+          <li>Aprende com cada lançamento e repete melhor</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" data-ch-sec="faq">
+  <div class="wrap faq__in">
+    <header class="sec-head faq__head rv">
+      <p class="eyebrow">Objeções honestas</p>
+      <h2>Ainda tem <em>dúvida?</em> Normal.</h2>
+      <p class="lead">Estas são as perguntas que mais recebemos antes de alguém entrar.</p>
+    </header>
+    <div class="faq__list" id="faqList">
+      <details class="q" name="faq"><summary>Preciso ter uma audiência grande?</summary><div><p>Não. Ensinamos a validar e vender com audiências pequenas e engajadas. Com algumas centenas de pessoas que realmente se interessam pelo seu tema já dá para fazer o primeiro teste.</p></div></details>
+      <details class="q" name="faq"><summary>Nunca vendi nada na internet. Consigo acompanhar?</summary><div><p>Sim. O método começa do zero, em ordem, e as mentorias ao vivo existem justamente para destravar quem está começando. Você não precisa saber de tecnologia ou design.</p></div></details>
+      <details class="q" name="faq"><summary>Funciona para qualquer nicho?</summary><div><p>Funciona para quem tem conhecimento que resolve um problema real. Há nichos mais difíceis que outros, e avaliamos o seu caso já no diagnóstico, com franqueza.</p></div></details>
+      <details class="q" name="faq"><summary>Isso serve para afiliado também?</summary><div><p>Serve. Há um módulo e aulas específicas para escolher produtos, construir confiança e montar seu funil de recomendação sem depender de um único canal.</p></div></details>
+      <details class="q" name="faq"><summary>Não tenho tempo. Dá para encaixar na rotina?</summary><div><p>Recomendamos de 1 a 2 horas por dia na semana de lançamento e um ritmo mais leve nas demais. Tudo fica gravado e você pode assistir quando puder.</p></div></details>
+      <details class="q" name="faq"><summary>Tem garantia?</summary><div><p>Sim, 7 dias incondicionais. Se não fizer sentido, devolvemos o valor integral, sem burocracia.</p></div></details>
+      <details class="q" name="faq"><summary>Os resultados são garantidos?</summary><div><p>Não, e desconfie de quem promete. Os resultados dependem da execução, do nicho e do mercado de cada aluno. Entregamos método, suporte e acompanhamento.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" data-ch-sec="faq">
+  <div class="glow glow--a"></div><div class="glow glow--b"></div>
+  <div class="wrap final__in">
+    <h2 class="rv">Seu primeiro lançamento <em>começa hoje.</em></h2>
+    <p class="lead rv">Entre na mentoria e receba o passo a passo para construir o seu negócio digital, com acompanhamento de gente de verdade.</p>
+    <a class="btn btn--lg rv" href="#" data-buy>Garantir minha vaga</a>
+    <p class="final__s rv"><b id="vagas2">23</b> vagas restantes · garantia de 7 dias</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="logo"><span class="logo__mark">7D</span><span class="logo__t">Lançamento 7D</span></div>
+    <p><strong>Site demonstrativo.</strong> Nomes, números, depoimentos, vagas, datas e valores exibidos aqui são ilustrativos e foram criados para fins de demonstração. Resultados variam de pessoa para pessoa e dependem de dedicação, nicho e mercado; não há garantia de ganhos. Os alertas de “entrou agora” são simulações.</p>
+    <p class="foot__c">© 2026 Lançamento 7D · Mentoria &amp; Lançamentos</p>
+  </div>
+</footer>
+
+<!-- prova social -->
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
+
+<a class="wa" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.9.92-3-.2-.31a8.2 8.2 0 1 1 6.86 3.74Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.09-.39-.12-.55.12s-.63.8-.78.96c-.14.17-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.17.04-.31-.02-.43s-.55-1.33-.76-1.82c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.3 3.8c1.6.69 2.23.75 3.03.63.49-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+</a>
+
+<!-- MODAL VSL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Roteiro da apresentação" hidden>
+  <div class="modal__bg" data-close></div>
+  <div class="modal__box">
+    <button class="modal__x" data-close aria-label="Fechar">✕</button>
+    <div class="modal__scr">
+      <span class="modal__lbl" id="mLbl">Capítulo 1</span>
+      <p class="capt" id="capt" aria-live="polite"></p>
+    </div>
+    <div class="modal__ctrl">
+      <button id="mPlay" class="cbtn" aria-label="Pausar"><svg id="icPause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg id="icPlay" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+      <div class="mbar" id="mBar"><u id="mFill"></u></div>
+      <span class="mtime" id="mTime">0:00 / 1:10</span>
+    </div>
+    <div class="modal__end" id="mEnd"><a class="btn" href="#" data-buy>Quero entrar na mentoria</a><button class="btn btn--ghost" id="mReplay">Ver de novo</button></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

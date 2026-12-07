@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sites por nicho — índice</title>
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--bg:#0b0b0e;--card:#14141a;--line:#ffffff1c;--mut:#9a9aa8}
+body{background:var(--bg);color:#fff;font-family:Inter,system-ui,sans-serif;padding:56px clamp(18px,4.5vw,64px) 80px}
+header{max-width:1500px;margin:0 auto 28px}
+h1{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.04em;line-height:1.02}
+header p{color:var(--mut);margin-top:12px;max-width:60ch}
+.bar{max-width:1500px;margin:0 auto 26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;color:#d6d6e0;font:inherit;font-size:.85rem;padding:.5rem .95rem;border-radius:999px;cursor:pointer}
+.chip.on{background:#fff;color:#0b0b0e;border-color:#fff}
+.search{margin-left:auto;background:var(--card);border:1px solid var(--line);color:#fff;font:inherit;padding:.55rem 1rem;border-radius:999px;min-width:220px}
+.count{color:var(--mut);font-size:.85rem}
+.grid{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:#ffffff55}
+.thumb{position:relative;aspect-ratio:16/10;background:var(--c,#222);overflow:hidden}
+.thumb iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .6s;background:#fff}
+.thumb iframe.ok{opacity:1}
+.thumb .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font-size:.8rem;color:#ffffffa0}
+.thumb .ph i{display:block;width:46px;height:46px;border-radius:50%;margin:0 auto 10px;background:var(--a,#888)}
+.info{padding:16px 18px 18px}
+.info b{font-size:1.08rem;letter-spacing:-.02em;display:block}
+.info small{display:block;color:var(--mut);margin-top:5px;font-size:.82rem;line-height:1.4}
+.tag{display:inline-block;margin-top:10px;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:#bdbdca;border:1px solid var(--line);padding:.2rem .55rem;border-radius:999px}
+.card.soon{opacity:.55;pointer-events:none}
+.card.soon .tag{color:#f2c46b;border-color:#f2c46b55}
+@media(max-width:560px){.search{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sites por nicho.</h1>
+  <p>Cada nicho com conceito, layout e interações próprios. As miniaturas são prévias ao vivo: clique para abrir o site completo.</p>
+</header>
+<div class="bar">
+  <div class="chips" id="chips"></div>
+  <input class="search" id="q" type="search" placeholder="Buscar nicho…" aria-label="Buscar nicho">
+  <span class="count" id="count"></span>
+</div>
+<main class="grid" id="grid"></main>
+
+<script>
+/* slug, categoria, título, marca · conceito, cor de fundo, cor de destaque */
+var S=[
+ ['advogado','Serviços','Advogado','Moura & Reis · O contrato: cláusulas e assinatura','#0a0c11','#c9a35b'],
+ ['saude','Saúde','Médico, dentista e psicólogo','Vida Plena · A jornada: linha que se desenha','#f5f0e8','#2f6f5e'],
+ ['beleza','Beleza e bem-estar','Nail, beleza e barbearia','Lumi Studio · Moodboard + cardápio com comanda','#fbeef0','#d63f8c'],
+ ['designer','Criativos','Designer','Atelier Pixel · Índice de projetos brutalista','#efeee8','#ff4d1a'],
+ ['musico','Criativos','Músico','Noite Sonora · O show em faixas, player fixo','#090612','#a855f7'],
+ ['fotografo','Criativos','Fotógrafo','Olhar Fixo · Folha de contato + íris','#0d0d0d','#f2b84b'],
+ ['personal','Saúde','Personal e nutricionista','Forja · O app do treino: monte seu plano','#0b0b0b','#c6ff3d'],
+ ['restaurante','Comida e comércio','Restaurante e confeitaria','Casa Alecrim · A mesa posta, bolo 3D interativo','#f6ecdc','#b5482a'],
+ ['imoveis','Serviços','Corretor de imóveis','Horizonte · A busca: filtros, mapa e simulador','#0d1727','#e6cf99'],
+ ['contador','Serviços','Contador e MEI','Contábil Claro · O livro-caixa, planilha viva','#f4f7f3','#0f5132'],
+ ['infoproduto','Comércio digital','Infoprodutor e afiliado','Página de venda com narrativa e prova','#101010','#ffb400'],
+ ['ecommerce','Comércio digital','E-commerce','Loja com vitrine e carrinho','#f7f7f4','#111111'],
+ ['hospital','Saúde','Hospital e clínica','Mapa dos andares, busca de especialidade e fila','#eaf3f6','#1b8aa6'],
+ ['psicologo','Saúde','Psicólogo e terapeuta','Quiz "como você está hoje?"','#f1ede6','#7a8f6e'],
+ ['dermato','Saúde','Dermatologista e estética','Antes e depois e mapa do rosto','#f7ece8','#c07a68'],
+ ['veterinario','Saúde','Veterinário e pet shop','Carteirinha de vacina e banho e tosa','#fff3e0','#ff7a3d'],
+ ['fisio','Saúde','Fisioterapeuta e pilates','Corpo clicável e grade de aulas','#e9f1ee','#2e7d6b'],
+ ['orto','Saúde','Ortodontista','Simulador de sorriso e linha do tempo','#eef4fb','#3b82f6'],
+ ['otica','Saúde','Óptica','Provador de armações e teste de visão','#f3f0ff','#6a4cff'],
+ ['arquiteto','Serviços','Arquiteto e interiores','Planta que vira projeto','#ecebe6','#222222'],
+ ['construtora','Serviços','Engenheiro e construtora','Obra em linha do tempo e orçamento por m²','#1a1d22','#f2a900'],
+ ['coach','Serviços','Coach e mentor','Teste de perfil e trilha de jornada','#fdf6ec','#e0603a'],
+ ['agencia','Serviços','Agência de marketing','Painel de resultados e cases empilhados','#0f0f12','#ff3d77'],
+ ['financas','Serviços','Consultor financeiro','Simulador de metas e cofrinhos','#eef6f0','#157f4a'],
+ ['idiomas','Serviços','Escola de idiomas','Palavra do dia em vários idiomas e quiz de nível','#fff7e6','#2f5bea'],
+ ['casamento','Eventos e viagens','Casamento e assessoria','Convite-envelope e orçamento por pacote','#fbf3ee','#b88a6a'],
+ ['buffet','Eventos e viagens','Buffet infantil e festas','Monte a festa por tema','#fff1f8','#ff5fa2'],
+ ['pousada','Eventos e viagens','Hotel e pousada','Reserva por quarto e tour 360°','#eef3ea','#5d7a4a'],
+ ['viagens','Eventos e viagens','Agência de viagens','Globo de destinos e passaporte','#0c1b2e','#4cc9f0'],
+ ['tatuagem','Criativos','Estúdio de tatuagem','Parede de flashes e simulador no corpo','#0b0b0b','#e8e1d3'],
+ ['academia','Saúde','Academia e crossfit','Grade de aulas e cronômetro de WOD','#111111','#ff4f1a'],
+ ['floricultura','Comida e comércio','Floricultura','Montador de buquê','#fdf1f3','#d96c8a'],
+ ['joalheria','Comida e comércio','Joalheria','Anel 3D configurável','#0c0b0e','#d8b46a'],
+ ['livraria','Comida e comércio','Livraria e sebo','Estante navegável de lombadas','#f1e7d6','#7a3b1d'],
+ ['cafeteria','Comida e comércio','Cafeteria especial','Origem dos grãos e métodos de preparo','#efe3d3','#5a3a22'],
+ ['bike','Comida e comércio','Loja de bicicletas','Configurador de bike','#eaf2f8','#ff6b00'],
+ ['escola-arte','Criativos','Escola de música e dança','Instrumento tocável e matrícula','#1a1033','#ffb703']
+];
+var grid=document.getElementById('grid'),chips=document.getElementById('chips'),q=document.getElementById('q'),count=document.getElementById('count');
+var cats=['Todos'].concat(S.map(function(s){return s[1]}).filter(function(c,i,a){return a.indexOf(c)===i}));
+var cat='Todos',cards=[];
+
+S.forEach(function(s){
+  var a=document.createElement('a');a.className='card soon';a.href='sites/'+s[0]+'/index.html';a.dataset.cat=s[1];a.dataset.txt=(s[2]+' '+s[3]).toLowerCase();
+  a.innerHTML='<div class="thumb" style="--c:'+s[4]+';--a:'+s[5]+'"><div class="ph"><span><i></i>carregando…</span></div></div><div class="info"><b>'+s[2]+'</b><small>'+s[3]+'</small><span class="tag">em breve</span></div>';
+  grid.appendChild(a);cards.push({el:a,slug:s[0],ready:false,iframe:null});
+});
+
+/* só marca como pronto quem já existe */
+cards.forEach(function(c){
+  fetch(c.el.href,{method:'HEAD'}).then(function(r){
+    if(!r.ok)throw 0;c.ready=true;c.el.classList.remove('soon');
+    c.el.querySelector('.tag').textContent=c.el.dataset.cat;
+    c.el.querySelector('.ph span').lastChild.textContent='abrindo prévia…';
+    io.observe(c.el);
+  }).catch(function(){c.el.querySelector('.ph span').lastChild.textContent='em construção'});
+});
+
+/* miniatura ao vivo: iframe 1280x800 reduzido, só enquanto visível */
+function fit(c){var t=c.el.querySelector('.thumb');if(c.iframe)c.iframe.style.transform='scale('+(t.clientWidth/1280)+')'}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  var c=cards.find(function(x){return x.el===e.target});if(!c||!c.ready)return;
+  var t=c.el.querySelector('.thumb');
+  if(e.isIntersecting&&!c.iframe){
+    var f=document.createElement('iframe');f.loading='lazy';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.title='Prévia: '+c.slug;
+    f.src='sites/'+c.slug+'/index.html';f.onload=function(){f.classList.add('ok')};
+    t.appendChild(f);c.iframe=f;fit(c);
+  }else if(!e.isIntersecting&&c.iframe){c.iframe.remove();c.iframe=null}
+})},{rootMargin:'200px'});
+new ResizeObserver(function(){cards.forEach(fit)}).observe(grid);
+
+cats.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='chip'+(c==='Todos'?' on':'');b.textContent=c;b.onclick=function(){cat=c;chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b)});apply()};chips.appendChild(b)});
+function apply(){var t=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=(cat==='Todos'||c.el.dataset.cat===cat)&&(!t||c.el.dataset.txt.indexOf(t)>-1);c.el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' sites'}
+q.addEventListener('input',apply);apply();
+</script>
+</body>
+</html>

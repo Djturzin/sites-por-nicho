@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumi Studio — Nail design, cabelo, barba e sobrancelha</title>
+<meta name="description" content="Monte seu ritual de cuidado: unhas, cabelo, barba e sobrancelha no Lumi Studio. Escolha os serviços, veja o total e reserve pelo WhatsApp.">
+<meta name="theme-color" content="#fbeef0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sprite de ilustrações (composições em SVG, sem fotos) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc0"/><stop offset="1" stop-color="#c8307e"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dc9a"/><stop offset="1" stop-color="#c9993a"/></linearGradient>
+    <pattern id="pStripe" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="9" height="18" fill="#c8307e"/><rect x="9" width="9" height="18" fill="#fffdfb"/></pattern>
+  </defs>
+  <symbol id="a-nail" viewBox="0 0 120 120">
+    <path d="M60 10c18 0 28 36 26 72 0 22-12 30-26 30S34 104 34 82c-2-36 8-72 26-72z" fill="url(#gPink)"/>
+    <ellipse cx="49" cy="48" rx="6" ry="22" fill="#fff" opacity=".5" transform="rotate(8 49 48)"/>
+    <g fill="#f4dc9a"><circle cx="68" cy="88" r="2.6"/><circle cx="58" cy="97" r="1.9"/><circle cx="72" cy="76" r="1.6"/><circle cx="52" cy="84" r="1.4"/></g>
+  </symbol>
+  <symbol id="a-spark" viewBox="0 0 120 120">
+    <path d="M60 12l9 36 36 9-36 9-9 36-9-36-36-9 36-9z" fill="url(#gGold)"/>
+    <path d="M96 12l4 14 14 4-14 4-4 14-4-14-14-4 14-4z" fill="#ffb3d1"/>
+    <path d="M24 78l3 10 10 3-10 3-3 10-3-10-10-3 10-3z" fill="#ffb3d1"/>
+  </symbol>
+  <symbol id="a-hair" viewBox="0 0 120 120">
+    <g fill="none" stroke-linecap="round" stroke-width="7">
+      <path d="M8 34c18-22 30 22 52 0s34 22 52 0" stroke="#3b1530"/>
+      <path d="M8 58c18-22 30 22 52 0s34 22 52 0" stroke="#c9993a"/>
+      <path d="M8 82c18-22 30 22 52 0s34 22 52 0" stroke="#c8307e"/>
+      <path d="M8 106c18-22 30 22 52 0s34 22 52 0" stroke="#fffdfb" opacity=".7"/>
+    </g>
+  </symbol>
+  <symbol id="a-color" viewBox="0 0 120 120">
+    <circle cx="44" cy="46" r="26" fill="#c8307e" opacity=".92"/>
+    <circle cx="78" cy="46" r="26" fill="#f4dc9a" opacity=".9"/>
+    <circle cx="60" cy="76" r="26" fill="#3b1530" opacity=".85"/>
+  </symbol>
+  <symbol id="a-barber" viewBox="0 0 120 120">
+    <rect x="42" y="22" width="36" height="76" rx="8" fill="url(#pStripe)" stroke="#3b1530" stroke-width="3"/>
+    <rect x="38" y="12" width="44" height="14" rx="7" fill="url(#gGold)"/>
+    <rect x="38" y="94" width="44" height="14" rx="7" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="a-steam" viewBox="0 0 120 120">
+    <rect x="22" y="72" width="76" height="26" rx="13" fill="#fffdfb"/>
+    <rect x="22" y="72" width="76" height="26" rx="13" fill="none" stroke="#c8307e" stroke-width="3"/>
+    <g fill="none" stroke="#c8307e" stroke-width="5" stroke-linecap="round"><path d="M40 62c-8-8 8-14 0-24"/><path d="M60 62c-8-8 8-14 0-24"/><path d="M80 62c-8-8 8-14 0-24"/></g>
+  </symbol>
+  <symbol id="a-brow" viewBox="0 0 120 120">
+    <path d="M16 46c16-20 48-26 88-8" fill="none" stroke="#3b1530" stroke-width="8" stroke-linecap="round"/>
+    <path d="M26 86c20-18 48-18 68 0-20 16-48 16-68 0z" fill="#fffdfb" stroke="#3b1530" stroke-width="3"/>
+    <circle cx="60" cy="86" r="8" fill="#c8307e"/><circle cx="57" cy="83" r="2.4" fill="#fff"/>
+  </symbol>
+  <symbol id="a-cafe" viewBox="0 0 120 120">
+    <path d="M26 56h56v20c0 14-10 24-28 24s-28-10-28-24z" fill="#fffdfb" stroke="#3b1530" stroke-width="3"/>
+    <path d="M82 62h8c10 0 10 18 0 18h-8" fill="none" stroke="#3b1530" stroke-width="3"/>
+    <ellipse cx="54" cy="56" rx="28" ry="5" fill="#8a4a2b"/>
+    <g fill="none" stroke="#c8307e" stroke-width="4" stroke-linecap="round"><path d="M42 44c-6-6 6-10 0-18"/><path d="M62 44c-6-6 6-10 0-18"/></g>
+  </symbol>
+  <symbol id="a-mirror" viewBox="0 0 120 120">
+    <rect x="54" y="80" width="12" height="32" rx="6" fill="url(#gGold)"/>
+    <circle cx="60" cy="50" r="36" fill="#fffdfb" stroke="url(#gGold)" stroke-width="7"/>
+    <path d="M44 38c6-8 14-11 22-10" fill="none" stroke="#ffb3d1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M74 56l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#c9993a"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#topo" data-go="#topo" aria-label="Lumi Studio, voltar ao topo"><i aria-hidden="true"></i>Lumi Studio</a>
+  <nav class="links" aria-label="Seções">
+    <a href="#moodboard" data-go="#moodboard">Moodboard</a>
+    <a href="#cardapio" data-go="#cardapio">Cardápio</a>
+    <a href="#agenda" data-go="#agenda">Agenda</a>
+    <a href="#bilhetes" data-go="#bilhetes">Bilhetes</a>
+  </nav>
+  <div class="nav-r">
+    <button class="ritual-pill" id="navRitual" type="button" aria-label="Ver meu ritual">
+      <span class="rp-t">Meu ritual</span><span class="rp-n" id="navCount">0</span>
+    </button>
+    <a class="btn sm nav-cta" href="#contato" data-go="#contato">Reservar</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu móvel">
+    <a href="#moodboard" data-go="#moodboard">Moodboard</a>
+    <a href="#cardapio" data-go="#cardapio">Cardápio</a>
+    <a href="#agenda" data-go="#agenda">Agenda</a>
+    <a href="#bilhetes" data-go="#bilhetes">Bilhetes</a>
+    <a class="btn" href="#contato" data-go="#contato">Reservar meu horário</a>
+  </nav>
+</header>
+
+<main id="topo">
+
+<!-- 1. HERO: colagem -->
+<section class="hero" aria-label="Apresentação">
+  <div class="hero-in">
+    <span class="eyebrow">Nail design · Cabelo · Barbearia · Sobrancelha</span>
+    <h1 data-split>Saia daqui se sentindo <em>a melhor versão</em> de você.</h1>
+    <p class="lead">Unhas impecáveis, cabelo alinhado, barba no ponto. Um estúdio pequeno, de portas abertas e café fresco, onde cada detalhe é pensado para você se olhar no espelho e sorrir.</p>
+    <div class="cta-row">
+      <a class="btn" href="#cardapio" data-go="#cardapio">Montar meu ritual</a>
+      <a class="btn ghost" href="#agenda" data-go="#agenda">Ver horários</a>
+    </div>
+    <ul class="chips" aria-label="Diferenciais">
+      <li>Agenda online 24h</li><li>Produtos premium</li><li>Café por nossa conta</li>
+    </ul>
+  </div>
+
+  <div class="hero-col" aria-hidden="true">
+    <div class="pw pw1" data-s="-.16"><figure class="pol" data-m="16" style="--r:-7deg"><div class="art t-pink ph"><img src="img/gel.jpg" alt="" loading="lazy" width="520" height="520"></div><figcaption>gel &amp; fibra</figcaption></figure></div>
+    <div class="pw pw2" data-s="-.34"><figure class="pol" data-m="26" style="--r:6deg"><div class="art t-nude swatch"><span style="--c:#c8307e"></span><span style="--c:#f4dc9a"></span><span style="--c:#7a2a5c"></span><span style="--c:#f1cdb8"></span></div><figcaption>paleta da semana</figcaption></figure></div>
+    <div class="pw pw3" data-s="-.12"><figure class="pol" data-m="18" style="--r:5deg"><div class="art t-lilac ph"><img src="img/corte.jpg" alt="" loading="lazy" width="520" height="520"></div><figcaption>corte &amp; forma</figcaption></figure></div>
+    <div class="pw pw4" data-s="-.3"><figure class="pol" data-m="28" style="--r:-6deg"><div class="art t-cream ph"><img src="img/barba.jpg" alt="" loading="lazy" width="520" height="520"></div><figcaption>barba na toalha</figcaption></figure></div>
+    <div class="pw pw5" data-s="-.22">
+      <div class="sticker" style="--r:-10deg"><svg viewBox="0 0 120 120" class="spin"><defs><path id="circ" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#circ" startOffset="0">agenda aberta • hoje tem encaixe • </textPath></text></svg><span>✦</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. MOODBOARD: bagunça vira ritual (sticky + scrub) -->
+<section class="mood" id="moodboard" aria-label="Moodboard do estúdio">
+  <div class="mood-in">
+    <div class="mood-head">
+      <span class="eyebrow">O estúdio, em recortes</span>
+      <h2 class="mood-h"><span class="h-a">Primeiro, a <em>bagunça boa</em> de referências.</span><span class="h-b">Depois, tudo <em>no seu lugar</em>.</span></h2>
+    </div>
+    <div class="mood-grid" id="moodGrid">
+      <article class="mc"><div class="art t-pink ph"><img src="img/gel.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Gel &amp; fibra</h3><p>Alongamento que dura semanas e não pesa.</p></article>
+      <article class="mc"><div class="art t-plum ph"><img src="img/nailart.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Nail art autoral</h3><p>Do minimalista ao cromado. Você manda a referência.</p></article>
+      <article class="mc"><div class="art t-lilac ph"><img src="img/corte.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Corte &amp; forma</h3><p>Pensado para o seu rosto, sua textura, sua rotina.</p></article>
+      <article class="mc"><div class="art t-gold ph"><img src="img/cor.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Coloração</h3><p>Raiz, mechas e brilho, com tempo de pose respeitado.</p></article>
+      <article class="mc"><div class="art t-cream ph"><img src="img/barba.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Barba</h3><p>Navalha, óleo e um alinhamento que muda a postura.</p></article>
+      <article class="mc"><div class="art t-pink ph"><img src="img/toalha.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Toalha quente</h3><p>Cinco minutos de silêncio bom antes da navalha.</p></article>
+      <article class="mc"><div class="art t-nude ph"><img src="img/sobrancelha.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Sobrancelha</h3><p>Henna, design e lamination. Olhar de quem acordou bem.</p></article>
+      <article class="mc"><div class="art t-lilac ph"><img src="img/cafe_b.jpg" alt="" loading="lazy" width="520" height="520"></div><h3>Café na casa</h3><p>Espresso, chá gelado ou água com limão. Sem pressa.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CARDÁPIO + ritual -->
+<section class="menu" id="cardapio" aria-label="Cardápio de serviços">
+  <div class="menu-wrap">
+    <div class="menu-main">
+      <span class="eyebrow">Cardápio de serviços</span>
+      <h2 data-split>Monte seu <em>ritual</em>, do seu jeito.</h2>
+      <p class="lead">Toque nos serviços que você quer e a conta vai somando ao lado. Sem surpresa no final, e você ainda leva a seleção pronta para o WhatsApp.</p>
+
+      <div class="presets" role="group" aria-label="Rituais prontos">
+        <span class="presets-l">Rituais prontos:</span>
+        <button type="button" class="chip" data-preset="noiva">Dia de noiva</button>
+        <button type="button" class="chip" data-preset="rei">Sexta de rei</button>
+        <button type="button" class="chip" data-preset="express">Reset express</button>
+      </div>
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"><i class="tab-ind" aria-hidden="true"></i></div>
+      <div class="panels" id="panels"></div>
+      <p class="fine">Valores e tempos ilustrativos. Fazemos avaliação rápida antes de qualquer serviço e ajustamos se precisar.</p>
+    </div>
+
+    <aside class="receipt-col" aria-label="Seu ritual">
+      <div class="receipt" id="receipt">
+        <div class="rc-top"><span class="rc-brand">Lumi Studio</span><span class="rc-sub">comanda do seu ritual</span></div>
+        <ul class="rc-list" id="rcList"></ul>
+        <div class="rc-empty" id="rcEmpty">Ainda está em branco. Escolha um serviço ao lado e ele aparece aqui, com a soma.</div>
+        <div class="rc-line"><span>Tempo de cadeira</span><b id="rcTime">—</b></div>
+        <div class="rc-line"><span>Horário</span><b id="rcSlot">a escolher</b></div>
+        <div class="rc-total"><span>Total estimado</span><b class="js-total">R$ 0</b></div>
+        <a class="btn wa-btn js-wa" href="#" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+        <button class="rc-link" type="button" data-go="#agenda">Escolher horário na agenda</button>
+        <button class="rc-link rc-clear" type="button" id="rcClear">Limpar seleção</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- 4. AGENDA da semana -->
+<section class="agenda" id="agenda" aria-label="Agenda da semana">
+  <div class="agenda-wrap">
+    <div class="agenda-txt">
+      <span class="eyebrow">Agenda da semana</span>
+      <h2 data-split>Escolha o dia. <em>A gente guarda a cadeira.</em></h2>
+      <p class="lead">Atendemos de terça a sábado, das 9h às 19h. Toque em um horário livre e ele entra na sua mensagem.</p>
+      <ul class="legend"><li><i class="lg free"></i>Livre</li><li><i class="lg on"></i>Seu horário</li><li><i class="lg off"></i>Ocupado</li></ul>
+      <div class="agenda-sum" id="agendaSum">
+        <div class="as-row"><span>Seu ritual</span><b id="asCount">nenhum serviço ainda</b></div>
+        <div class="as-row"><span>Horário</span><b id="asSlot">a escolher</b></div>
+        <div class="as-row big"><span>Total</span><b class="js-total">R$ 0</b></div>
+        <a class="btn wa-btn js-wa" href="#" target="_blank" rel="noopener">Confirmar pelo WhatsApp</a>
+      </div>
+    </div>
+    <div class="grid-wrap">
+      <div class="week" id="week" role="group" aria-label="Horários disponíveis"></div>
+      <p class="fine light">Sábado costuma lotar: se o seu horário já foi, chama que a gente tenta um encaixe. Disponibilidade de exemplo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BILHETES -->
+<section class="notes" id="bilhetes" aria-label="Depoimentos">
+  <div class="notes-wrap">
+    <span class="eyebrow">Mural da recepção</span>
+    <h2 data-split>Bilhetes que a gente <em>guarda</em>.</h2>
+    <div class="board" id="board">
+      <article class="note n1" style="--r:-3deg"><p>Minha unha durou três semanas perfeita. E o atendimento é um abraço do começo ao fim.</p><footer><b>Bianca R.</b><span>cliente de nail design</span></footer><button class="heart" type="button" aria-label="Curtir bilhete" aria-pressed="false"><i>♥</i><b>12</b></button></article>
+      <article class="note n2" style="--r:2.5deg"><p>Achei a barbearia que eu procurava há anos. O corte e o papo são de primeira.</p><footer><b>Thiago M.</b><span>corte e barba</span></footer><button class="heart" type="button" aria-label="Curtir bilhete" aria-pressed="false"><i>♥</i><b>9</b></button></article>
+      <article class="note n3" style="--r:-1.5deg"><p>Fui só tirar o cabelo da cara e saí me sentindo outra pessoa. Voltei no mês seguinte.</p><footer><b>Larissa P.</b><span>corte e coloração</span></footer><button class="heart" type="button" aria-label="Curtir bilhete" aria-pressed="false"><i>♥</i><b>17</b></button></article>
+      <article class="note n4" style="--r:3deg"><p>Fiz unhas e cabelo no dia do casamento, e cuidaram das madrinhas também. Chorei no espelho. De felicidade.</p><footer><b>Camila A.</b><span>pacote de noiva</span></footer><button class="heart" type="button" aria-label="Curtir bilhete" aria-pressed="false"><i>♥</i><b>31</b></button></article>
+      <article class="note n5" style="--r:-2.5deg"><p>Achava barbearia coisa de pose. Aqui é toalha quente, silêncio bom e ninguém me empurra produto.</p><footer><b>Rafael S.</b><span>barba na toalha</span></footer><button class="heart" type="button" aria-label="Curtir bilhete" aria-pressed="false"><i>♥</i><b>8</b></button></article>
+    </div>
+    <div class="stamps" aria-label="Números do estúdio (ilustrativos)">
+      <div class="stamp" style="--r:-6deg"><b data-count="6">6</b><span>anos de estúdio</span></div>
+      <div class="stamp" style="--r:4deg"><b data-count="15000" data-plus="1">15.000+</b><span>atendimentos</span></div>
+      <div class="stamp" style="--r:-3deg"><b data-count="4.9" data-dec="1">4,9★</b><span>nota média</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FINAL: contato + perguntas -->
+<section class="finale" id="contato" aria-label="Contato">
+  <div class="fin-wrap">
+    <div class="fin-main">
+      <span class="eyebrow">Fale com a gente</span>
+      <h2 data-split>Seu horário de <em>se amar</em> está aberto.</h2>
+      <p class="lead">Reserve em 30 segundos. A gente prepara tudo para você só aproveitar.</p>
+      <a class="btn big js-wa-generic" href="https://wa.me/5500000000000?text=Ol%C3%A1%21%20Quero%20reservar%20um%20hor%C3%A1rio%20no%20Lumi%20Studio." target="_blank" rel="noopener">Reservar meu horário</a>
+      <dl class="info">
+        <div><dt>Onde</dt><dd>Rua das Camélias, 128 — endereço ilustrativo</dd></div>
+        <div><dt>Quando</dt><dd>Terça a sábado, 9h às 19h</dd></div>
+        <div><dt>Pagamento</dt><dd>Pix, cartão em até 6x e carteiras digitais</dd></div>
+      </dl>
+    </div>
+    <div class="faq" aria-label="Perguntas frequentes">
+      <h3>Perguntas na recepção</h3>
+      <details><summary>Preciso agendar com antecedência?</summary><p>Recomendamos, principalmente nos fins de semana. Mas sempre tentamos encaixes: chama no WhatsApp.</p></details>
+      <details><summary>Quanto dura um alongamento?</summary><p>Em média 3 a 4 semanas, com manutenção. Passamos os cuidados certinhos para durar mais.</p></details>
+      <details><summary>Vocês atendem noivas?</summary><p>Sim! Pacotes de noiva e madrinhas, com teste prévio e atendimento no próprio dia.</p></details>
+      <details><summary>Posso levar uma referência?</summary><p>Deve! Print, foto, cor do vestido. A gente monta a paleta junto com você.</p></details>
+    </div>
+  </div>
+  <footer class="foot">
+    <p class="demo"><b>Site demonstrativo.</b> Lumi Studio é uma marca fictícia criada para apresentação. Preços, horários, números e depoimentos são ilustrativos e não representam clientes ou serviços reais. As fotografias são imagens de exemplo geradas por IA.</p>
+    <p class="copy">© Lumi Studio · demonstração</p>
+  </footer>
+</section>
+</main>
+
+<!-- Fixos -->
+<div class="cart" id="cart" aria-live="polite" aria-hidden="true">
+  <button type="button" class="cart-sum" id="cartSum"><span class="cart-n" id="cartN">0</span><span class="cart-t"><small>seu ritual</small><b class="js-total">R$ 0</b></span></button>
+  <a class="btn sm js-wa" href="#" target="_blank" rel="noopener" tabindex="-1">Agendar</a>
+</div>
+<a class="wa-fab" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.36 4 14.96c0 2.3.67 4.5 1.9 6.4L4 29l7.85-1.85a12.1 12.1 0 0 0 4.2.76C22.7 27.9 28 22.54 28 15.94 28 9.36 22.7 3 16.04 3Zm0 22.1c-1.3 0-2.58-.3-3.7-.84l-.5-.25-4.66 1.1 1.17-4.5-.3-.5a9.1 9.1 0 0 1-1.4-4.84c0-5.04 4.17-9.14 9.3-9.14 5.07 0 9.1 4.4 9.1 9.1 0 5.04-4.1 9.87-9.01 9.87Zm5.1-6.9c-.28-.14-1.65-.8-1.9-.9-.26-.1-.44-.14-.63.14-.18.27-.72.9-.88 1.08-.16.18-.32.2-.6.07-.27-.14-1.17-.43-2.22-1.35-.82-.72-1.37-1.6-1.53-1.88-.16-.27-.02-.42.12-.56.12-.12.27-.32.4-.48.14-.16.18-.27.27-.46.1-.18.05-.34-.02-.48-.07-.14-.63-1.5-.86-2.06-.23-.54-.46-.47-.63-.48h-.54c-.18 0-.48.07-.73.34-.25.27-.96.93-.96 2.28 0 1.34.98 2.64 1.12 2.82.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.58.66.2 1.25.18 1.72.1.52-.08 1.62-.66 1.85-1.3.23-.64.23-1.18.16-1.3-.07-.12-.25-.18-.52-.32Z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

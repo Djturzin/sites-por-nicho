@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Vivara · Clínicas Integradas</title>
+<meta name="description" content="Encontre a especialidade certa, descubra em que andar ela fica e acompanhe a fila de atendimento em tempo real. Site demonstrativo.">
+<meta name="theme-color" content="#eaf3f0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#especialidades">Pular para as especialidades</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Casa Vivara, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0c2b33"/><path d="M16 9h8v7h7v8h-7v7h-8v-7H9v-8h7z" fill="#7fe0c3"/><circle cx="20" cy="20" r="3.2" fill="#ff6a4d"/></svg>
+    <span>Casa Vivara<small>clínicas integradas</small></span>
+  </a>
+  <nav class="pill" aria-label="Seções">
+    <a href="#especialidades" data-sec="especialidades">Especialidades</a>
+    <a href="#predio" data-sec="predio">Prédio</a>
+    <a href="#fila" data-sec="fila">Fila ao vivo</a>
+    <a href="#jornada" data-sec="jornada">Sua visita</a>
+    <a href="#agendar" data-sec="agendar">Agendar</a>
+  </nav>
+  <div class="top-r">
+    <span class="live-chip" aria-hidden="true"><i></i><b data-live-pa>14</b> min no PA</span>
+    <a class="btn btn-coral btn-sm" href="#agendar">Agendar consulta</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+  </div>
+  <i class="bar" id="bar"></i>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#inicio">Início</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#predio">Mapa do prédio</a>
+    <a href="#fila">Fila ao vivo</a>
+    <a href="#jornada">Sua visita</a>
+    <a href="#agendar">Agendar</a>
+  </nav>
+  <p>Pronto-atendimento 24h<br>Em emergência, ligue 192 (SAMU)</p>
+</div>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Casa%20Vivara." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.700l-3.800 1.200 1.200-3.700A10.600 10.600 0 0 1 16 5.400zm-4.300 5.800c-.4 0-.8.2-1.100.600-.4.500-1.100 1.300-1.100 2.800s1.100 3.100 1.300 3.300c.2.200 2.300 3.600 5.600 4.900 2.800 1.100 3.300.9 3.900.8.600-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.7-.5l-2-1c-.3-.1-.5-.2-.7.200l-.9 1.100c-.2.200-.4.200-.7.100-.4-.2-1.500-.6-2.800-1.700-1-.9-1.700-2-1.900-2.400-.2-.4 0-.6.200-.8l.5-.6c.2-.2.200-.4.400-.6.1-.2.100-.5 0-.7l-.9-2.100c-.2-.6-.5-.5-.7-.5z"/></svg>
+</a>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <svg class="ecg" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true"><path id="ecgPath" d="M0 120H380l30-10 24 10h60l22-70 34 150 30-110 24 30h90l24-14 24 14h250l30-10 24 10h60l22-70 34 150 30-110 24 30H1600" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="hero-in">
+    <div class="hero-l">
+      <p class="eyebrow"><span class="dot"></span> Pronto-atendimento aberto agora</p>
+      <h1 class="h-split"><span class="ln"><span>Cuidado</span></span> <span class="ln"><span>que sabe</span></span> <span class="ln"><span>o seu <em>nome.</em></span></span></h1>
+      <p class="lead">Digite o que está sentindo ou a especialidade que procura. A gente mostra em que andar ela fica, quanto tempo a fila está levando e como chegar até lá, sem corredor sem fim.</p>
+      <ul class="hero-stats" aria-label="Números da clínica (fictícios)">
+        <li><b data-count="13">0</b><span>especialidades</span></li>
+        <li><b data-count="7">0</b><span>andares</span></li>
+        <li><b>24h</b><span>pronto-atendimento</span></li>
+      </ul>
+    </div>
+    <div class="hero-r">
+      <form class="finder" id="finder" role="search" autocomplete="off">
+        <label for="q0">O que você está procurando?</label>
+        <div class="finder-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <input id="q0" type="search" placeholder="Ex.: dor no joelho, coração, pele…" enterkeyhint="search">
+          <button class="btn btn-ink" type="submit">Buscar</button>
+        </div>
+        <p class="try">Experimente:</p>
+        <div class="chips" id="heroChips">
+          <button type="button" class="chip" data-q="dor no joelho">dor no joelho</button>
+          <button type="button" class="chip" data-q="criança com febre">criança com febre</button>
+          <button type="button" class="chip" data-q="manchas na pele">manchas na pele</button>
+          <button type="button" class="chip" data-q="check-up do coração">check-up do coração</button>
+          <button type="button" class="chip" data-q="dor de cabeça">dor de cabeça</button>
+        </div>
+        <div class="finder-live" aria-hidden="true">
+          <span><i class="pulse"></i> Agora no PA</span>
+          <strong><b data-live-pa-people>6</b> pessoas · espera de <b data-live-pa>14</b> min</strong>
+        </div>
+      </form>
+      <p class="warn-mini">Em emergência, não espere: ligue <b>192</b> ou venha direto ao pronto-atendimento.</p>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#especialidades" aria-label="Ir para as especialidades"><span></span></a>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section class="spec" id="especialidades">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow dark">01 · Especialidades</p>
+      <h2>Sem saber por onde começar? <em>Comece por aqui.</em></h2>
+    </div>
+    <div class="spec-tools">
+      <div class="finder-row light">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <label class="sr" for="q1">Buscar especialidade ou sintoma</label>
+        <input id="q1" type="search" placeholder="Buscar especialidade ou sintoma" autocomplete="off">
+        <button class="clear" id="qClear" type="button" aria-label="Limpar busca" hidden>×</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por tipo">
+        <button class="chip on" data-f="all" aria-pressed="true">Todas</button>
+        <button class="chip" data-f="consulta" aria-pressed="false">Consultas</button>
+        <button class="chip" data-f="urgencia" aria-pressed="false">Urgência</button>
+        <button class="chip" data-f="exame" aria-pressed="false">Exames</button>
+        <button class="chip" data-f="reab" aria-pressed="false">Reabilitação</button>
+      </div>
+    </div>
+    <div class="spec-grid-wrap">
+      <aside class="detail" id="detail" aria-live="polite" aria-label="Detalhes da especialidade"></aside>
+      <div>
+        <p class="count" id="count" role="status"></p>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>Não encontramos isso por aqui. Tente outra palavra, como "coração", "gravidez" ou "olho", ou <a href="#agendar">fale com a recepção</a>.</p>
+      </div>
+    </div>
+    <p class="note">As indicações de especialidade são orientações gerais de navegação e não substituem avaliação médica.</p>
+  </div>
+</section>
+
+<!-- PRÉDIO -->
+<section class="building" id="predio">
+  <div class="b-pin">
+    <div class="wrap b-grid">
+      <div class="b-info">
+        <p class="eyebrow dark">02 · Mapa do prédio</p>
+        <h2>Um prédio em corte, <em>sem labirinto.</em></h2>
+        <p class="lead-d">Escolha um andar no painel do elevador. Role a página e o elevador sobe sozinho; clique numa sala para ver o caminho.</p>
+        <div class="floor-card" id="floorCard" aria-live="polite"></div>
+      </div>
+      <div class="b-view">
+        <div class="elev-panel" id="elevPanel" role="group" aria-label="Painel do elevador: escolha o andar"></div>
+        <div class="b-svg-wrap"><svg id="bSvg" viewBox="0 0 440 560" role="img" aria-label="Prédio da clínica em corte, com sete níveis do subsolo ao 5º andar"></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILA -->
+<section class="queue" id="fila">
+  <div class="wrap">
+    <div class="sec-head light">
+      <p class="eyebrow mint">03 · Fila ao vivo</p>
+      <h2>Veja a fila antes de sair de casa. <em>Ou da sala de espera.</em></h2>
+      <p class="sim">Painel de demonstração com dados simulados, atualizado a cada poucos segundos.</p>
+    </div>
+    <div class="q-board">
+      <div class="q-tabs" role="tablist" aria-label="Tipo de atendimento" id="qTabs"></div>
+      <div class="q-main">
+        <div class="q-now" aria-live="off">
+          <p class="q-lab">Chamando agora</p>
+          <div class="q-num" id="qNum">P-213</div>
+          <p class="q-room" id="qRoom">Sala 08 · Triagem</p>
+          <div class="q-meta">
+            <div><span>Espera média</span><b id="qWait">14 min</b></div>
+            <div><span>Na fila</span><b id="qPeople">6</b></div>
+            <div><span>Atendidos hoje</span><b id="qDone">182</b></div>
+          </div>
+        </div>
+        <div class="q-next">
+          <p class="q-lab">Próximas senhas</p>
+          <ol id="qList"></ol>
+          <div class="spark"><span>Espera nas últimas 2 horas</span><svg id="spark" viewBox="0 0 240 56" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+        </div>
+        <div class="q-ticket">
+          <p class="q-lab">Pegue sua senha virtual</p>
+          <p class="q-hint">Você espera onde quiser e a gente avisa quando estiver chegando a sua vez.</p>
+          <button class="btn btn-coral" id="qTake" type="button">Pegar senha agora</button>
+          <div class="my-ticket" id="myTicket" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JORNADA -->
+<section class="journey" id="jornada">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow dark">04 · Sua visita</p>
+      <h2>Do portão à alta, <em>sem se perder.</em></h2>
+    </div>
+    <div class="stack">
+      <article class="card c1">
+        <span class="n">01</span>
+        <div><h3>Chegue ou agende</h3><p>Marque pelo site, WhatsApp ou venha direto ao pronto-atendimento. Quem agenda recebe um QR code que abre a catraca e já avisa a recepção.</p></div>
+        <svg viewBox="0 0 160 120" aria-hidden="true"><rect x="22" y="14" width="116" height="92" rx="14" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 40h116" stroke="currentColor" stroke-width="3"/><circle cx="52" cy="27" r="4" fill="currentColor"/><rect x="42" y="56" width="26" height="26" rx="5" fill="currentColor"/><rect x="78" y="56" width="26" height="8" rx="4" fill="currentColor" opacity=".5"/><rect x="78" y="72" width="40" height="8" rx="4" fill="currentColor" opacity=".5"/></svg>
+      </article>
+      <article class="card c2">
+        <span class="n">02</span>
+        <div><h3>Triagem sem pressa</h3><p>Uma enfermeira conversa com você, mede sinais vitais e explica para onde vai e por quê. Você vê sua posição na fila do celular.</p></div>
+        <svg viewBox="0 0 160 120" aria-hidden="true"><path d="M20 62h30l12-30 22 66 14-36h42" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="62" r="8" fill="currentColor"/></svg>
+      </article>
+      <article class="card c3">
+        <span class="n">03</span>
+        <div><h3>Atendimento com tempo</h3><p>Consultas de 30 a 40 minutos, prontuário único entre especialidades e exames no mesmo prédio, para você não ter que repetir a sua história.</p></div>
+        <svg viewBox="0 0 160 120" aria-hidden="true"><circle cx="60" cy="42" r="18" fill="currentColor"/><path d="M26 104c0-22 15-36 34-36s34 14 34 36" fill="currentColor" opacity=".55"/><circle cx="112" cy="50" r="14" fill="currentColor" opacity=".8"/><path d="M90 104c2-17 12-26 24-26s20 9 22 26" fill="currentColor" opacity=".35"/></svg>
+      </article>
+      <article class="card c4">
+        <span class="n">04</span>
+        <div><h3>Cuidado depois da alta</h3><p>Resumo em linguagem simples, lembretes de remédio e um número de WhatsApp para dúvidas nos dias seguintes. Retorno já sai marcado.</p></div>
+        <svg viewBox="0 0 160 120" aria-hidden="true"><path d="M80 104S22 72 22 40c0-14 11-24 24-24 14 0 26 8 34 22 8-14 20-22 34-22 13 0 24 10 24 24 0 32-58 64-58 64z" fill="currentColor"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="voices" id="depoimentos" aria-label="Depoimentos (fictícios)">
+  <div class="wrap"><p class="eyebrow dark">05 · Quem passou por aqui</p></div>
+  <div class="marquee" id="marquee">
+    <div class="track" id="track"></div>
+  </div>
+  <p class="note c">Depoimentos fictícios, criados para este site demonstrativo.</p>
+</section>
+
+<!-- AGENDAR -->
+<section class="book" id="agendar">
+  <div class="wrap book-grid">
+    <div class="book-l">
+      <p class="eyebrow mint">06 · Agendar</p>
+      <h2>Escolha a especialidade. <em>A gente liga de volta.</em></h2>
+      <p class="lead-l">Preencha rapidinho e a central retorna em até 1 hora útil para confirmar horário e orientar documentos. Este formulário é só uma demonstração e não envia dados.</p>
+      <dl class="info">
+        <div><dt>Pronto-atendimento</dt><dd>24 horas, todos os dias</dd></div>
+        <div><dt>Consultas e exames</dt><dd>Seg a sex 7h–20h · Sáb 8h–14h</dd></div>
+        <div><dt>Central</dt><dd>(00) 0000-0000</dd></div>
+      </dl>
+    </div>
+    <form class="form" id="bookForm" novalidate>
+      <div class="f"><label for="fEsp">Especialidade</label><select id="fEsp" required></select></div>
+      <div class="f"><label for="fNome">Seu nome</label><input id="fNome" type="text" autocomplete="name" required placeholder="Como podemos te chamar?"></div>
+      <div class="f"><label for="fTel">WhatsApp ou telefone</label><input id="fTel" type="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></div>
+      <fieldset class="f seg"><legend>Melhor período</legend>
+        <label><input type="radio" name="per" value="manhã" checked><span>Manhã</span></label>
+        <label><input type="radio" name="per" value="tarde"><span>Tarde</span></label>
+        <label><input type="radio" name="per" value="noite"><span>Fim do dia</span></label>
+      </fieldset>
+      <button class="btn btn-coral wide" type="submit">Pedir retorno</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <strong>Casa Vivara · Clínicas Integradas</strong>
+      <p>Av. dos Ipês, 1000 · Centro · Cidade Exemplo</p>
+    </div>
+    <p class="demo"><b>Site demonstrativo.</b> Marca, endereço, médicos, números, filas e depoimentos são fictícios e servem apenas para ilustrar um modelo de site. Nada aqui é orientação médica; em caso de urgência, ligue 192.</p>
+    <a href="#inicio" class="to-top">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

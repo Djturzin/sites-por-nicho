@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cofre Claro — Planejamento financeiro sem jargão</title>
+<meta name="description" content="Planejamento financeiro pessoal em português claro. Simule suas metas, monte seus cofrinhos e converse com uma consultora que não vende produto. Site demonstrativo.">
+<meta name="theme-color" content="#14261f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#simulador">Ir para o simulador</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Cofre Claro, início">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ffd66b"/><path d="M9 17a7 7 0 0 1 14 0v3a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3z" fill="#14261f"/><rect x="13" y="9" width="6" height="2" rx="1" fill="#14261f"/></svg>
+    <span>Cofre Claro</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#como">Como funciona</a>
+    <a href="#simulador">Simulador</a>
+    <a href="#cofrinhos">Cofrinhos</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#faq">Dúvidas</a>
+  </nav>
+  <a class="btn btn-sm" href="#simulador" data-go>Simular minha meta</a>
+</header>
+
+<main id="inicio">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Planejamento financeiro pessoal</p>
+      <h1><span class="ln"><span>Seu dinheiro</span></span> <span class="ln"><span><em>com destino</em>,</span></span> <span class="ln"><span>sem complicação.</span></span></h1>
+      <p class="lead">Eu sou a Helena. Ajudo gente comum a transformar “um dia eu consigo” em número, prazo e valor por mês. Sem jargão, sem empurrar produto e sem prometer milagre.</p>
+      <div class="cta-row">
+        <a class="btn" href="#simulador" data-go>Simular minha meta</a>
+        <a class="btn btn-ghost" data-wa="Oi, Helena! Vi o site e quero conversar sobre meu planejamento." href="#contato">Falar no WhatsApp</a>
+      </div>
+      <ul class="trust" aria-label="Diferenciais">
+        <li><b>0%</b> de comissão em produto</li>
+        <li><b>1ª conversa</b> sem custo</li>
+        <li><b>100%</b> em português claro</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="piggy" viewBox="0 0 420 330" role="img">
+        <ellipse cx="205" cy="298" rx="140" ry="14" fill="#14261f" opacity=".12"/>
+        <g class="pig-body">
+          <path d="M76 168c-20-6-34 4-34 18 0 11 10 17 20 12" fill="none" stroke="#e5513a" stroke-width="9" stroke-linecap="round"/>
+          <rect x="120" y="232" width="40" height="58" rx="16" fill="#e5513a"/>
+          <rect x="250" y="232" width="40" height="58" rx="16" fill="#e5513a"/>
+          <ellipse cx="205" cy="174" rx="138" ry="98" fill="#ff6b4a"/>
+          <path d="M150 100l-6-42 44 26z" fill="#e5513a"/>
+          <path d="M155 94l-3-24 24 15z" fill="#ffb7a6"/>
+          <ellipse cx="338" cy="182" rx="34" ry="27" fill="#ff8d73"/>
+          <ellipse cx="328" cy="182" rx="5" ry="8" fill="#14261f" opacity=".75"/><ellipse cx="348" cy="182" rx="5" ry="8" fill="#14261f" opacity=".75"/>
+          <circle cx="292" cy="142" r="7" fill="#14261f"/><circle cx="294" cy="140" r="2.2" fill="#fff"/>
+          <circle cx="282" cy="176" r="14" fill="#ff9b85" opacity=".8"/>
+          <rect x="168" y="78" width="74" height="11" rx="5.5" fill="#14261f"/>
+          <path d="M150 160c20 40 70 58 110 40" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
+        </g>
+        <g class="coin c1"><circle r="22" fill="#ffd66b" stroke="#14261f" stroke-width="3"/><text y="6" text-anchor="middle" font-size="16" font-weight="800" fill="#14261f" font-family="Bricolage Grotesque,sans-serif">R$</text></g>
+        <g class="coin c2"><circle r="22" fill="#ffd66b" stroke="#14261f" stroke-width="3"/><text y="6" text-anchor="middle" font-size="16" font-weight="800" fill="#14261f" font-family="Bricolage Grotesque,sans-serif">R$</text></g>
+        <g class="coin c3"><circle r="22" fill="#ffd66b" stroke="#14261f" stroke-width="3"/><text y="6" text-anchor="middle" font-size="16" font-weight="800" fill="#14261f" font-family="Bricolage Grotesque,sans-serif">R$</text></g>
+      </svg>
+      <div class="tag t1"><small>Reserva de emergência</small><b data-count="68" data-suf="%">68%</b><i style="--w:68%"></i></div>
+      <div class="tag t2"><small>Viagem em família</small><b>+ R$ 450/mês</b></div>
+      <div class="tag t3"><small>Entrada do apê</small><b data-count="31" data-suf="%">31%</b><i style="--w:31%"></i></div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="mq"><span>Meta com nome</span><span>Prazo com data</span><span>Valor que cabe no bolso</span><span>Sem promessa de ganho</span><span>Meta com nome</span><span>Prazo com data</span><span>Valor que cabe no bolso</span><span>Sem promessa de ganho</span></div></div>
+</section>
+
+<!-- COMO FUNCIONA (cartas sobrepostas) -->
+<section class="how" id="como">
+  <div class="wrap how-grid">
+    <div class="how-head">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Três conversas. Um plano que você realmente segue.</h2>
+      <p>Planilha bonita que ninguém abre não ajuda. Por isso o plano cabe numa página e conversa com a sua rotina.</p>
+    </div>
+    <div class="stack">
+      <article class="card c-a" style="--i:0">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="38" height="26" rx="9" fill="#ffd66b" stroke="#14261f" stroke-width="2.5"/><path d="M16 36v9l10-9z" fill="#ffd66b" stroke="#14261f" stroke-width="2.5" stroke-linejoin="round"/><rect x="22" y="26" width="36" height="24" rx="9" fill="#bfe3cf" stroke="#14261f" stroke-width="2.5"/><path d="M48 50v8l-9-8z" fill="#bfe3cf" stroke="#14261f" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 36h20M30 42h12" stroke="#14261f" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <span class="n">01</span>
+        <h3>A gente conversa</h3>
+        <p>Você conta o que quer conquistar e como é o seu mês de verdade, com parcelas, imprevistos e tudo. Sem julgamento e sem aula de economia.</p>
+      </article>
+      <article class="card c-b" style="--i:1">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="#fff" stroke="#14261f" stroke-width="2.5"/><circle cx="32" cy="32" r="16" fill="#ff6b4a" stroke="#14261f" stroke-width="2.5"/><circle cx="32" cy="32" r="7" fill="#ffd66b" stroke="#14261f" stroke-width="2.5"/><path d="M32 32L53 11M47 8l6 3-3 6" stroke="#14261f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="n">02</span>
+        <h3>Cada sonho ganha número</h3>
+        <p>Viramos a meta em valor, prazo e quanto guardar por mês. Se não fechar a conta, ajustamos o prazo ou o tamanho do sonho. Nada de culpa.</p>
+      </article>
+      <article class="card c-c" style="--i:2">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="42" rx="8" fill="#fff" stroke="#14261f" stroke-width="2.5"/><path d="M8 24h48" stroke="#14261f" stroke-width="2.5"/><path d="M20 8v10M44 8v10" stroke="#14261f" stroke-width="2.5" stroke-linecap="round"/><path d="M19 40l8 8 18-18" fill="none" stroke="#1f5a46" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="n">03</span>
+        <h3>Vira rotina, não força de vontade</h3>
+        <p>Deixamos o guardar no automático, com revisão a cada trimestre. A vida muda, e o plano muda junto.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULADOR -->
+<section class="sim" id="simulador">
+  <div class="wrap">
+    <div class="sim-head">
+      <p class="eyebrow light">Simulador de metas</p>
+      <h2>Quanto você precisa guardar por mês para chegar lá?</h2>
+      <p>Mexa nos controles e veja a curva se redesenhar. É uma simulação educativa, feita para você entender a conta antes de decidir qualquer coisa.</p>
+    </div>
+
+    <div class="chips" role="group" aria-label="Metas de exemplo">
+      <button type="button" class="chip is-on" data-preset="reserva">Reserva de emergência</button>
+      <button type="button" class="chip" data-preset="viagem">Viagem dos sonhos</button>
+      <button type="button" class="chip" data-preset="apto">Entrada do apê</button>
+      <button type="button" class="chip" data-preset="carro">Trocar de carro</button>
+    </div>
+
+    <div class="sim-grid">
+      <form class="panel controls" id="simForm" onsubmit="return false" aria-label="Controles do simulador">
+        <label class="fld"><span class="lb">Nome da meta</span>
+          <input type="text" id="f-name" value="Reserva de emergência" maxlength="32" autocomplete="off"></label>
+        <div class="fld" data-f="goal" data-min="1000" data-max="500000" data-step="500">
+          <label for="f-goal"><span class="lb">Quanto custa o sonho</span><span class="num"><i>R$</i><input type="number" inputmode="numeric" id="f-goal" min="1000" max="500000" step="500"></span></label>
+          <input type="range" aria-label="Valor da meta" data-r>
+        </div>
+        <div class="fld" data-f="init" data-min="0" data-max="200000" data-step="500">
+          <label for="f-init"><span class="lb">Quanto já tenho separado</span><span class="num"><i>R$</i><input type="number" inputmode="numeric" id="f-init" min="0" max="200000" step="500"></span></label>
+          <input type="range" aria-label="Valor já guardado" data-r>
+        </div>
+        <div class="fld" data-f="months" data-min="6" data-max="240" data-step="1">
+          <label for="f-months"><span class="lb">Em quantos meses</span><span class="num"><input type="number" inputmode="numeric" id="f-months" min="6" max="240" step="1"><i>meses</i></span></label>
+          <input type="range" aria-label="Prazo em meses" data-r>
+          <small class="hint" id="monthsHint"></small>
+        </div>
+        <div class="fld" data-f="aporte" data-min="50" data-max="10000" data-step="50">
+          <label for="f-aporte"><span class="lb">Quanto guardo por mês</span><span class="num"><i>R$</i><input type="number" inputmode="numeric" id="f-aporte" min="50" max="10000" step="50"></span></label>
+          <input type="range" aria-label="Aporte mensal" data-r>
+        </div>
+        <div class="fld" data-f="rate" data-min="0" data-max="14" data-step="0.5">
+          <label for="f-rate"><span class="lb">Rendimento hipotético ao ano</span><span class="num"><input type="number" inputmode="decimal" id="f-rate" min="0" max="14" step="0.5"><i>%</i></span></label>
+          <input type="range" aria-label="Rendimento hipotético ao ano" data-r>
+          <small class="hint">Número só para simular. Não é previsão nem promessa de ganho. Zere para ver só o que você guardou.</small>
+        </div>
+      </form>
+
+      <div class="out">
+        <div class="panel result" aria-live="polite">
+          <div class="res-top">
+            <div class="jarbox" id="jarMain" aria-hidden="true"></div>
+            <div class="res-txt">
+              <p class="res-lab" id="resLab">Em 2 anos você junta</p>
+              <p class="res-big" id="resBig">R$ 0</p>
+              <p class="badge" id="badge">—</p>
+            </div>
+          </div>
+          <dl class="stats">
+            <div><dt>Do seu bolso</dt><dd id="sBolso">—</dd></div>
+            <div><dt>Rendimento hipotético</dt><dd id="sRend">—</dd></div>
+            <div><dt>Para fechar no prazo</dt><dd id="sNeed">—</dd></div>
+            <div><dt>Com esse aporte, chega em</dt><dd id="sWhen">—</dd></div>
+          </dl>
+        </div>
+
+        <div class="panel chart-card">
+          <div class="legend"><span><i class="lg a"></i>O que você guarda</span><span><i class="lg b"></i>Com rendimento hipotético</span><span><i class="lg c"></i>Meta</span></div>
+          <div class="chart" id="chartBox">
+            <svg id="chart" viewBox="0 0 720 340" role="img" aria-labelledby="chartT chartD" preserveAspectRatio="xMidYMid meet">
+              <title id="chartT">Evolução do valor guardado ao longo do tempo</title>
+              <desc id="chartD">Gráfico de linhas com a evolução simulada do saldo comparada à meta.</desc>
+              <defs>
+                <clipPath id="reveal"><rect id="revealRect" x="0" y="0" width="0" height="340"/></clipPath>
+                <linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3cf" stop-opacity=".95"/><stop offset="1" stop-color="#bfe3cf" stop-opacity=".15"/></linearGradient>
+                <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b4a" stop-opacity=".28"/><stop offset="1" stop-color="#ff6b4a" stop-opacity="0"/></linearGradient>
+              </defs>
+              <g id="grid"></g>
+              <g clip-path="url(#reveal)">
+                <path id="areaB" fill="url(#gB)"/>
+                <path id="areaA" fill="url(#gA)"/>
+                <path id="lineA" fill="none" stroke="#1f5a46" stroke-width="2.5" stroke-linejoin="round"/>
+                <path id="lineB" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g id="goalG"><line id="goalLine" stroke="#14261f" stroke-width="2" stroke-dasharray="7 6"/><text id="goalTxt" font-size="13" font-weight="600" fill="#14261f" text-anchor="end"></text></g>
+              <g id="mark" opacity="0"><circle r="9" fill="#ffd66b" stroke="#14261f" stroke-width="3"/><text id="markTxt" y="-16" text-anchor="middle" font-size="13" font-weight="600" fill="#14261f"></text></g>
+              <g id="scrub" opacity="0"><line id="scrubL" y1="20" y2="300" stroke="#14261f" stroke-width="1.5" stroke-dasharray="3 4"/><circle id="scrubA" r="5" fill="#1f5a46" stroke="#fff" stroke-width="2"/><circle id="scrubB" r="6" fill="#ff6b4a" stroke="#fff" stroke-width="2"/></g>
+              <rect id="hit" x="0" y="0" width="720" height="340" fill="transparent"/>
+            </svg>
+            <div class="tip" id="tip" role="status" hidden></div>
+          </div>
+          <p class="chart-note">Toque ou passe o mouse sobre o gráfico para ver mês a mês.</p>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-coral" id="saveGoal">Guardar no meu cofrinho</button>
+          <button type="button" class="btn btn-light" id="shareGoal">Mandar essa simulação pra Helena</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mine panel" id="mine" aria-live="polite">
+      <div class="mine-head"><h3>Meus cofrinhos</h3><p id="mineTotal">Salve uma simulação para vê-la aqui.</p></div>
+      <ul id="mineList" class="mine-list"></ul>
+    </div>
+
+    <p class="disc"><b>Importante:</b> este simulador é uma ferramenta educativa. Ele faz contas com os números que você digita e <b>não é aconselhamento financeiro</b>, recomendação de investimento nem promessa de rentabilidade. Rendimentos reais variam, podem ser negativos e há impostos e taxas. Para decidir onde aplicar, consulte um profissional habilitado.</p>
+  </div>
+</section>
+
+<!-- 3 COFRINHOS (scroll scrub) -->
+<section class="cof" id="cofrinhos">
+  <div class="cof-track">
+    <div class="cof-sticky">
+      <div class="wrap cof-in">
+        <div class="cof-copy">
+          <p class="eyebrow">Um ponto de partida</p>
+          <h2>Cada real <em>tem um cofrinho</em>.</h2>
+          <div class="cof-cap" id="cofCap" aria-live="polite">
+            <p class="on" data-i="0"><b>Hoje.</b> O que paga a vida: moradia, mercado, contas. Primeiro cofrinho, porque sem ele o resto não para em pé.</p>
+            <p data-i="1"><b>Amanhã.</b> O colchão para imprevistos. Quando o carro quebra ou o trabalho aperta, é ele que segura.</p>
+            <p data-i="2"><b>Sonhos.</b> Viagem, casa, estudo. O que sobra de verdade vira meta com nome e prazo.</p>
+          </div>
+          <p class="mini">Proporções variam para cada pessoa. É um jeito de organizar a cabeça, não uma regra nem recomendação.</p>
+        </div>
+        <div class="cof-jars" id="cofJars" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="serv" id="atendimento">
+  <div class="wrap">
+    <div class="serv-head">
+      <p class="eyebrow">Atendimento</p>
+      <h2>Escolha o tamanho da ajuda.</h2>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <p class="pl-k">Para começar</p>
+        <h3>Conversa de 1 hora</h3>
+        <p class="price">R$ 0</p>
+        <ul><li>Entendo seu momento e seus objetivos</li><li>Mostro onde o dinheiro está indo</li><li>Você sai com os próximos 3 passos</li></ul>
+        <a class="btn btn-ghost" data-wa="Oi, Helena! Quero agendar a conversa de 1 hora." href="#contato">Quero agendar</a>
+      </article>
+      <article class="plan feat">
+        <p class="pl-k">Mais escolhido</p>
+        <h3>Plano de 90 dias</h3>
+        <p class="price">R$ 490<small> único</small></p>
+        <ul><li>Mapa das suas metas com valor e prazo</li><li>Orçamento que cabe na sua vida</li><li>Reserva de emergência montada</li><li>2 encontros de ajuste</li></ul>
+        <a class="btn" data-wa="Oi, Helena! Tenho interesse no Plano de 90 dias." href="#contato">Quero esse</a>
+      </article>
+      <article class="plan">
+        <p class="pl-k">Para manter o ritmo</p>
+        <h3>Acompanhamento</h3>
+        <p class="price">R$ 190<small> /mês</small></p>
+        <ul><li>Revisão mensal de metas</li><li>Ajuda em decisões grandes</li><li>Canal direto para dúvidas</li></ul>
+        <a class="btn btn-ghost" data-wa="Oi, Helena! Quero saber do acompanhamento mensal." href="#contato">Saber mais</a>
+      </article>
+    </div>
+    <p class="fine">Valores fictícios, para fins de demonstração. Não vendo nem recomendo produtos financeiros específicos.</p>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="about-art" aria-hidden="true">
+      <svg viewBox="0 0 360 400">
+        <rect x="14" y="14" width="332" height="372" rx="34" fill="#f6f1e7" stroke="#14261f" stroke-width="3"/>
+        <circle cx="290" cy="80" r="40" fill="#ffd66b"/>
+        <path d="M30 384c0-86 60-114 150-114s150 28 150 114z" fill="#1f5a46"/>
+        <path d="M150 272l30 46 30-46z" fill="#f6f1e7"/>
+        <rect x="162" y="228" width="36" height="46" rx="16" fill="#d9a07c"/>
+        <ellipse cx="180" cy="190" rx="52" ry="60" fill="#e8b48f"/>
+        <path d="M124 188c-6-52 30-84 70-78 40 4 60 38 50 84-8-24-16-40-36-48-22 14-52 18-84 42z" fill="#3a2418"/>
+        <path d="M124 188c-6 40 2 66 10 76-12-22-14-52-10-76z" fill="#3a2418"/>
+        <circle cx="160" cy="196" r="4.5" fill="#14261f"/><circle cx="200" cy="196" r="4.5" fill="#14261f"/>
+        <path d="M162 222c10 10 26 10 36 0" fill="none" stroke="#14261f" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="146" cy="214" r="8" fill="#ff9b85" opacity=".55"/><circle cx="214" cy="214" r="8" fill="#ff9b85" opacity=".55"/>
+        <g transform="translate(250 300) rotate(-8)"><rect width="78" height="52" rx="8" fill="#fff" stroke="#14261f" stroke-width="3"/><path d="M12 38l14-12 12 8 14-18 14 10" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </svg>
+      <span class="stamp">Ilustração</span>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">Quem vai te atender</p>
+      <h2>Helena Moura, consultora que explica até o que parece difícil.</h2>
+      <p>Vim de dentro de banco e saí justamente por isso: cansei de ver gente comprando o que não entendia. Hoje eu só cobro pelo meu tempo. Não ganho comissão de nenhum produto, então não tenho o que vender além de clareza.</p>
+      <p>Meu critério é simples: se eu não consigo explicar numa conversa de mesa de bar, não vou te recomendar fazer.</p>
+      <div class="nums">
+        <div><b data-count="340">340</b><span>pessoas e famílias atendidas</span></div>
+        <div><b data-count="12" data-suf=" anos">12 anos</b><span>de mercado financeiro</span></div>
+        <div><b data-count="0" data-suf="%">0%</b><span>de comissão em produtos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="quotes" id="depoimentos">
+  <div class="wrap">
+    <p class="eyebrow">Quem já conversou</p>
+    <h2>Menos medo do extrato.</h2>
+    <div class="q-grid">
+      <figure class="q q1"><blockquote>“Eu fugia do app do banco. Em duas conversas já sabia pra onde ia cada real e, melhor, parei de sentir culpa por gastar com o que importa.”</blockquote><figcaption><i class="av" style="--c:#ffd66b">M</i><span><b>Marcela T.</b>Designer, 34 anos</span></figcaption></figure>
+      <figure class="q q2"><blockquote>“Queria juntar pra entrada do apartamento e achava impossível. Ver o gráfico com o prazo real mudou o jogo: virou conta, não sonho.”</blockquote><figcaption><i class="av" style="--c:#bfe3cf">R</i><span><b>Rafael &amp; Bia</b>Casal, 29 e 31 anos</span></figcaption></figure>
+      <figure class="q q3"><blockquote>“Ela nunca me empurrou nada. Disse: ‘isso eu não posso recomendar, mas vou te mostrar como comparar’. Confiança vem daí.”</blockquote><figcaption><i class="av" style="--c:#cfe6f2">J</i><span><b>Seu Jorge A.</b>Comerciante, 52 anos</span></figcaption></figure>
+    </div>
+    <p class="fine">Depoimentos fictícios, criados para este site demonstrativo.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Dúvidas</p><h2>Perguntas que todo mundo faz.</h2></div>
+    <div class="acc">
+      <details><summary>Vocês dizem onde investir?</summary><p>Não. Eu ajudo você a entender suas metas, organizar o orçamento e comparar opções com critério. Recomendar um produto específico exige análise do seu perfil por profissional habilitado e eu deixo isso muito claro em cada conversa.</p></details>
+      <details><summary>O simulador garante que vou chegar na meta?</summary><p>Não. Ele só faz contas com os números que você coloca, inclusive o rendimento hipotético. Na vida real o rendimento varia, pode ser menor ou negativo, e existem impostos e taxas.</p></details>
+      <details><summary>Preciso ter muito dinheiro para começar?</summary><p>Não. Boa parte das pessoas que me procura está começando com R$ 100 ou R$ 200 por mês. O hábito pesa mais do que o valor inicial.</p></details>
+      <details><summary>Como é o atendimento?</summary><p>Por videochamada ou presencial, você escolhe. Tudo que combinamos fica numa página simples que você leva para casa.</p></details>
+      <details><summary>Meus dados ficam seguros?</summary><p>Você só me passa o que quiser. O simulador deste site roda no seu navegador: os números que você digita não são enviados para lugar nenhum.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <h2>Vamos colocar um <em>número</em> no seu sonho?</h2>
+      <p>Conte rapidinho o que você quer conquistar. Eu respondo pelo WhatsApp, normalmente no mesmo dia.</p>
+    </div>
+    <form class="panel cform" id="cform" onsubmit="return false">
+      <label class="fld"><span class="lb">Seu nome</span><input type="text" id="c-name" autocomplete="given-name" placeholder="Como posso te chamar?"></label>
+      <label class="fld"><span class="lb">O que você quer conquistar?</span>
+        <select id="c-goal"><option>Montar minha reserva de emergência</option><option>Planejar uma viagem</option><option>Comprar imóvel ou carro</option><option>Organizar as dívidas</option><option>Ainda não sei, quero conversar</option></select></label>
+      <label class="fld"><span class="lb">Quer contar mais? <em>(opcional)</em></span><textarea id="c-msg" rows="3" placeholder="Ex.: ganho R$ 4.000 e queria guardar mais"></textarea></label>
+      <button type="submit" class="btn btn-coral" id="c-send">Enviar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><b>Cofre Claro</b><span>Planejamento financeiro pessoal</span></div>
+    <p class="foot-disc"><b>Site demonstrativo.</b> A marca “Cofre Claro”, a consultora, os números, preços e depoimentos são fictícios. As simulações têm caráter exclusivamente educativo e não constituem aconselhamento financeiro, oferta, recomendação de investimento ou promessa de rentabilidade.</p>
+    <p class="foot-c">© 2026 Cofre Claro (fictício) · <a href="#top" data-go>Voltar ao topo</a></p>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="Oi, Helena! Vim pelo site do Cofre Claro." href="#contato" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.300 0 .5l-.3.400-.4.500c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.800.9c.3.100.5.200.5.300.1.100.1.600-.1 1.200z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

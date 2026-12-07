@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contábil Claro — Contabilidade para MEI e pequenas empresas</title>
+<meta name="description" content="Contabilidade que fala sua língua: termômetro do MEI, comparador de regimes, calendário de obrigações e planos transparentes.">
+<meta name="theme-color" content="#fbfcf7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head><body>
+<a class="skip" href="#termometro">Ir para o conteúdo</a>
+
+<header class="fbar" id="top">
+  <a class="brand" href="#inicio" aria-label="Contábil Claro, início"><i><svg viewBox="0 0 16 16" fill="none" stroke="#7ee0a4" stroke-width="2.2" stroke-linecap="round"><path d="M3 13V8M8 13V3M13 13V6"/></svg></i>Contábil Claro</a>
+  <div class="ref mono" id="cellref">A1</div>
+  <div class="fx mono"><b>fx</b><span id="fxtext">=BEM_VINDO()</span></div>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#termometro">Termômetro</a><a href="#regimes">Regimes</a><a href="#calendario">Calendário</a><a href="#planos">Planos</a><a href="#balanco">Combinado</a><a href="#extrato">Extrato</a>
+  </nav>
+  <a class="go" href="#fechamento">Falar com o contador</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  <div class="prog" id="prog"></div>
+</header>
+
+<a class="wa" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cont%C3%A1bil%20Claro." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.1.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z"/></svg></a>
+
+<nav class="tabs" id="tabs" aria-label="Abas da planilha">
+  <a href="#inicio" class="on">Início</a><a href="#termometro">Termômetro</a><a href="#regimes">Regimes</a><a href="#calendario">Calendário</a><a href="#planos">Planos</a><a href="#balanco">Combinado</a><a href="#extrato">Extrato</a><a href="#fechamento">Fechamento</a>
+</nav>
+
+<main>
+<!-- HERO -->
+<section class="sheet hero" id="inicio" data-ref="A1" data-fx="=CONTABILIDADE(sua_língua)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap"><div class="grid">
+    <div>
+      <div class="kick">Contabilidade · MEI · Pequenas empresas</div>
+      <h1 aria-label="Contabilidade que fala sua língua e cuida do seu CNPJ."><span class="ln"><span>Contabilidade</span></span><span class="ln"><span>que fala <em>sua</em></span></span><span class="ln"><span><em>língua</em> e cuida</span></span><span class="ln"><span>do seu CNPJ.</span></span></h1>
+      <p class="lead rv">Abertura, impostos, nota fiscal e declarações sem burocracia e sem susto. Aqui você brinca com os números antes de falar com a gente: mexa no termômetro, compare regimes e veja o calendário do seu mês.</p>
+      <div class="ctas rv"><a class="btn" href="#termometro">Testar o termômetro do MEI <span aria-hidden="true">→</span></a><a class="btn ghost" href="#planos">Ver planos</a></div>
+      <div class="chips rv"><span>Atendimento humano</span><span>Impostos em dia</span><span>Planos a partir de R$ 99</span></div>
+    </div>
+    <div class="cell ledger rv" aria-label="Exemplo de livro-caixa ilustrativo">
+      <div class="hd"><span>LIVRO-CAIXA · MAR/2026</span><b>exemplo ilustrativo</b></div>
+      <table><tbody id="hl"></tbody></table>
+      <div class="chart"><svg viewBox="0 0 360 90" role="img" aria-label="Barras de faturamento mensal ilustrativo" id="herochart"></svg></div>
+      <div class="tot"><span>Saldo do mês</span><b class="num" id="hsum">R$ 0,00</b></div>
+      <div class="float-note">DAS lembrado antes do dia 20</div>
+    </div>
+  </div></div>
+</section>
+
+<!-- TERMOMETRO -->
+<section class="sheet" id="termometro" data-ref="B4" data-fx="=TERMÔMETRO_MEI(faturamento)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap"><div class="split">
+    <div class="sticky">
+      <div class="kick">Ferramenta 01</div>
+      <h2>O termômetro <em>do MEI</em></h2>
+      <p class="lead">Quanto você já faturou neste ano? Digite e veja o quão perto está do teto do MEI, antes que o susto venha pela Receita.</p>
+      <label class="field"><span>Faturamento acumulado no ano</span>
+        <div class="money"><b>R$</b><input id="fat" inputmode="numeric" value="46.000" autocomplete="off"></div></label>
+      <input type="range" id="fatr" min="0" max="110000" step="500" value="46000" aria-label="Ajustar faturamento">
+      <p class="note"><b>*</b> Limite de referência ilustrativo: R$ 81.000 por ano (R$ 6.750 por mês, em média). Confirme sempre as regras vigentes.</p>
+    </div>
+    <div class="cell">
+      <div class="thermo">
+        <svg viewBox="0 0 150 380" role="img" aria-label="Termômetro de faturamento" id="th">
+          <defs><clipPath id="tc"><rect x="52" y="12" width="46" height="300" rx="23"/></clipPath></defs>
+          <rect x="52" y="12" width="46" height="318" rx="23" fill="#eef5ee" stroke="#0b2a1d" stroke-width="3"/>
+          <circle cx="75" cy="335" r="34" fill="#eef5ee" stroke="#0b2a1d" stroke-width="3"/>
+          <circle cx="75" cy="335" r="26" fill="#0f5132" id="bulb"/>
+          <rect x="62" y="312" width="26" height="30" fill="#0f5132" id="stem"/>
+          <rect x="62" y="312" width="26" height="0" fill="#0f5132" id="fill" rx="13" transform="translate(0,0)"/>
+          <g id="ticks" font-family="JetBrains Mono" font-size="10" fill="#4d6a5c"></g>
+          <line x1="38" x2="118" y1="30" y2="30" stroke="#b3261e" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <text x="2" y="12" font-family="JetBrains Mono" font-size="9.5" fill="#b3261e" font-weight="700">LIMITE</text>
+        </svg>
+        <div>
+          <div class="verdict" id="verdict"><h3 id="vt">Tranquilo</h3><p id="vp"></p></div>
+          <div class="stats">
+            <div><small>Usado do limite</small><b id="s1">0%</b></div>
+            <div><small>Ainda cabe</small><b id="s2">R$ 0</b></div>
+            <div><small>Meses restantes</small><b id="s3">0</b></div>
+            <div><small>Média possível/mês</small><b id="s4">R$ 0</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- REGIMES -->
+<section class="sheet" id="regimes" data-ref="C9" data-fx="=COMPARAR(MEI; SIMPLES)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap"><div class="split">
+    <div class="sticky">
+      <div class="kick">Ferramenta 02</div>
+      <h2>MEI ou <em>Simples?</em></h2>
+      <p class="lead">Estimativa rápida de quanto cada regime costaria por mês para a sua faixa de faturamento. Não é recomendação, é um ponto de partida para a conversa.</p>
+      <div class="field"><span>Tipo de atividade</span><br><div class="seg" role="group" aria-label="Tipo de atividade"><button aria-pressed="true" data-t="serv">Serviços</button><button aria-pressed="false" data-t="com">Comércio</button></div></div>
+      <label class="field"><span>Faturamento médio mensal: <b class="mono" id="mv">R$ 5.000</b></span>
+        <input type="range" id="mr" min="1000" max="60000" step="500" value="5000"></label>
+    </div>
+    <div class="cell">
+      <div class="mono" style="font-size:12px;color:var(--mut)">ESTIMATIVA MENSAL · ILUSTRATIVA</div>
+      <div class="cmp">
+        <div class="opt" id="oMei"><h3>MEI</h3><div class="v num" id="vMei">R$ 0</div><div class="sm" id="smMei"></div><div class="bar"><i id="bMei"></i></div></div>
+        <div class="opt" id="oSim"><h3>Simples Nacional</h3><div class="v num" id="vSim">R$ 0</div><div class="sm" id="smSim"></div><div class="bar alt"><i id="bSim"></i></div></div>
+      </div>
+      <p id="cmpmsg" style="margin-top:22px;font-size:16px;font-weight:500"></p>
+      <p class="note"><b>*</b> Valores simplificados com base em tabelas de referência (Anexo I e III) e DAS fixo do MEI, sem considerar pró-labore, folha ou fator r. Uma simulação, não substitui orientação contábil.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- CALENDARIO -->
+<section class="sheet" id="calendario" data-ref="D14" data-fx="=VENCIMENTOS(mês)" style="--stick:1">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kick">Ferramenta 03</div>
+    <h2>Calendário de <em>obrigações</em></h2>
+    <p class="lead">Toque nos dias marcados para ver o que vence e como a gente cuida. Datas de exemplo, que variam conforme o seu caso.</p>
+    <div class="cal">
+      <div>
+        <div class="calhd"><button id="prev" aria-label="Mês anterior">‹</button><h3 id="cm">mês</h3><button id="next" aria-label="Próximo mês">›</button></div>
+        <div class="days" id="cg"></div>
+        <div class="legend"><span><i></i>Mensal</span><span><i class="y"></i>Anual</span></div>
+      </div>
+      <div class="panel" aria-live="polite" id="cp"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="sheet lift" id="planos" data-ref="E20" data-fx="=SOMA(plano)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kick">Planos</div>
+    <h2>Preço em <em>planilha</em>, sem letra miúda</h2>
+    <p class="lead">Tudo o que está incluso, linha por linha. Passe o mouse (ou toque) para destacar a linha que importa.</p>
+    <div class="tw"><table class="plans" id="plans">
+      <thead><tr><th>Serviço</th><th><small>MEI</small>Essencial</th><th class="hl"><small>Mais escolhido</small>Crescer</th><th><small>Empresas</small>Completo</th></tr></thead>
+      <tbody>
+        <tr class="price"><td>Mensalidade</td><td>R$ 99<small>/mês</small></td><td class="hl">R$ 199<small>/mês</small></td><td>R$ 399<small>/mês</small></td></tr>
+        <tr><td>Guia DAS e lembretes</td><td class="y">✓</td><td class="hl y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Declaração anual (DASN/DEFIS)</td><td class="y">✓</td><td class="hl y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Emissão de notas fiscais</td><td class="n">—</td><td class="hl y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Relatório mensal em linguagem simples</td><td class="n">—</td><td class="hl y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Folha de pagamento</td><td class="n">—</td><td class="hl">até 2 pessoas</td><td>até 10 pessoas</td></tr>
+        <tr><td>Planejamento tributário</td><td class="n">—</td><td class="hl">semestral</td><td>trimestral</td></tr>
+        <tr><td>Atendimento</td><td>WhatsApp</td><td class="hl">WhatsApp + vídeo</td><td>Contador dedicado</td></tr>
+      </tbody>
+      <tfoot><tr><td></td><td><a class="btn ghost" href="https://wa.me/5500000000000?text=Quero%20o%20plano%20Essencial" target="_blank" rel="noopener">Quero este</a></td><td class="hl"><a class="btn" href="https://wa.me/5500000000000?text=Quero%20o%20plano%20Crescer" target="_blank" rel="noopener">Quero este</a></td><td><a class="btn ghost" href="https://wa.me/5500000000000?text=Quero%20o%20plano%20Completo" target="_blank" rel="noopener">Quero este</a></td></tr></tfoot>
+    </table></div>
+    <p class="note"><b>*</b> Valores de demonstração. Abertura de CNPJ e regularizações atrasadas são orçadas à parte.</p>
+  </div>
+</section>
+
+<!-- DEBITO / CREDITO -->
+<section class="sheet dc" id="balanco" data-ref="F26" data-fx="=DÉBITO − CRÉDITO = 0">
+  <div class="pin"><div class="wrap" style="width:100%">
+    <div class="kick">Combinado</div>
+    <h2>Você entrega <em>pouco</em>. A gente faz o resto.</h2>
+    <p class="lead">Um acordo justo, escrito como livro contábil: de um lado o que precisamos de você; do outro, tudo o que fica por nossa conta. No fim, as contas fecham.</p>
+    <div class="dcg">
+      <div class="col db"><h4><span>Débito · você entrega</span><span>até dia 5</span></h4>
+        <div class="row"><span>Notas e extratos do mês</span><span class="m">−10 min</span></div>
+        <div class="row"><span>Aviso de contratação ou mudança</span><span class="m">−1 msg</span></div>
+        <div class="row"><span>Dúvidas, mesmo as “bobas”</span><span class="m">−1 áudio</span></div>
+        <div class="row"><span>Pagar a guia no vencimento</span><span class="m">−1 Pix</span></div>
+      </div>
+      <div class="col cr"><h4><span>Crédito · a gente faz</span><span>o resto do mês</span></h4>
+        <div class="row"><span>Conferir e classificar cada lançamento</span><span class="m">+ horas</span></div>
+        <div class="row"><span>Calcular o imposto certo, sem excesso</span><span class="m">+ economia</span></div>
+        <div class="row"><span>Enviar a guia e lembrar antes do prazo</span><span class="m">+ paz</span></div>
+        <div class="row"><span>Declarações no prazo, explicadas em português</span><span class="m">+ clareza</span></div>
+      </div>
+    </div>
+    <div class="bal"><span class="mono" style="font-size:12px;color:#a9c6b6">BALANÇA</span><div class="track" aria-hidden="true"><i id="balL"></i><i class="r" id="balR"></i></div><b id="balT">Saldo: R$ 0,00 · em equilíbrio</b></div>
+  </div></div>
+</section>
+
+<!-- BALANCETE -->
+<section class="sheet lift" id="numeros" data-ref="G31" data-fx="=BALANCETE(ano)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kick">Balancete ilustrativo</div>
+    <h2>O ano inteiro <em>numa vista</em></h2>
+    <p class="lead">Exemplo de painel mensal que você recebe: faturamento, imposto e o que sobra. Os números abaixo são fictícios, só para mostrar como fica.</p>
+    <div class="chartbox">
+      <div class="cell"><svg viewBox="0 0 640 300" id="yc" role="img" aria-label="Gráfico de barras: faturamento e imposto por mês, ilustrativo"></svg>
+        <div class="chartlegend"><span><i style="background:#0f5132"></i>Faturamento</span><span><i style="background:#7ee0a4"></i>Imposto pago</span><span><i style="background:none;border-top:2px dashed #b3261e;height:0;width:16px;border-radius:0;vertical-align:3px"></i>Média do teto MEI</span></div></div>
+      <div class="kpis">
+        <div class="cell"><div class="big"><span class="cnt" data-n="1200">0</span>+</div><small>empresas e MEIs atendidos</small></div>
+        <div class="cell"><div class="big"><span class="cnt" data-n="15">0</span></div><small>anos de experiência contábil</small></div>
+        <div class="cell"><div class="big"><span class="cnt" data-n="0">0</span></div><small>multas por atraso em clientes que seguem o plano</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRATO -->
+<section class="sheet" id="extrato" data-ref="H38" data-fx="=EXTRATO(depoimentos)">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kick">Extrato de lançamentos</div>
+    <h2>Empreendedores que <em>dormem em paz</em></h2>
+    <p class="lead">Cada depoimento virou um lançamento. Clique para ler. (Relatos ilustrativos, escritos para esta demonstração.)</p>
+    <div class="ext" id="ext"><div class="th"><span>Data</span><span>Histórico</span><span>Categoria</span><span style="text-align:right">Crédito</span></div></div>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="sheet close" id="fechamento" data-ref="I45" data-fx="=FECHAR_MÊS()">
+  <div class="gutter" aria-hidden="true"></div>
+  <div class="wrap"><div class="grid">
+    <div>
+      <div class="kick">Fechamento</div>
+      <h2>Seu CNPJ <em>em boas mãos.</em></h2>
+      <p class="lead">Fale com a gente e receba um diagnóstico gratuito da sua situação em até 24 horas, por WhatsApp e sem compromisso.</p>
+      <p style="margin-top:30px"><a class="btn" href="https://wa.me/5500000000000?text=Quero%20meu%20diagn%C3%B3stico%20gratuito" target="_blank" rel="noopener">Pedir diagnóstico gratuito <span aria-hidden="true">→</span></a></p>
+    </div>
+    <div class="faq">
+      <details><summary>Quanto custa a contabilidade para MEI?</summary><p>Planos a partir de R$ 99/mês com declaração anual, DAS e suporte. Sem taxas escondidas.</p></details>
+      <details><summary>Vocês abrem o meu CNPJ?</summary><p>Sim, cuidamos de tudo, inclusive alvará e inscrições necessárias.</p></details>
+      <details><summary>Posso trocar de contador?</summary><p>Claro. Cuidamos da transição e você não perde nenhum prazo.</p></details>
+      <details><summary>Atendem em todo o Brasil?</summary><p>Sim, 100% online, com atendimento por WhatsApp e videochamada.</p></details>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Contábil Claro</b> · Site demonstrativo, criado para fins de apresentação. Todos os números, depoimentos, cálculos, prazos e valores são ilustrativos e não substituem a orientação de um contador. Regras e limites tributários mudam: confirme sempre a legislação vigente.</p>
+  <p class="mono">WhatsApp: 55 00 00000-0000 (placeholder)</p>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body></html>

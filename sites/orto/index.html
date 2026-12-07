@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prumo Ortodontia — seu sorriso no lugar, no seu tempo</title>
+<meta name="description" content="Ortodontia leve e sem pressa: veja seu sorriso se alinhar no simulador, acompanhe cada etapa do tratamento e agende uma avaliação.">
+<meta name="theme-color" content="#f1f7f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#simulador">Ir para o simulador</a>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#topo" aria-label="Prumo Ortodontia — início">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#0c2a3b"/><path d="M9 11c0-3 2-4.5 4-4.5 1.2 0 2 .5 3 .5s1.800-.5 3-.5c2 0 4 1.500 4 4.500 0 5-1.500 9-2.500 13-.4 1.500-1.600 1.500-2 0l-1-4.500c-.3-1-1.700-1-2 0l-1 4.500c-.4 1.500-1.600 1.500-2 0C10.500 20 9 16 9 11z" fill="#9fe5cf"/></svg>
+    <span>prumo<em>ortodontia</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#simulador">Simulador</a>
+    <a href="#jornada">Jornada</a>
+    <a href="#aparelhos">Aparelhos</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-coral hdr-cta" href="#agendar" data-wa="Oi! Quero agendar uma avaliação ortodôntica.">Agendar avaliação</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+
+<main id="topo">
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-in">
+    <p class="eyebrow"><span class="dot"></span> Ortodontia sem drama · Belo Horizonte, MG</p>
+    <h1 class="h-xl" aria-label="Seu sorriso no prumo, sem pressa e sem susto.">
+      <span class="ln"><span>Seu sorriso</span></span>
+      <span class="ln"><span>no <b class="prumo">prumo<svg class="lvl" viewBox="0 0 200 22" aria-hidden="true"><rect x="2" y="3" width="196" height="16" rx="8" fill="#fff" stroke="#0c2a3b" stroke-width="2"/><rect x="88" y="6" width="24" height="10" rx="5" fill="#9fe5cf" class="bubble"/><path d="M84 3v16M116 3v16" stroke="#0c2a3b" stroke-width="1.500"/></svg></b>,</span></span>
+      <span class="ln"><span><i>sem pressa e sem susto.</i></span></span>
+    </h1>
+    <p class="lead">Aparelho fixo, estético ou alinhador transparente: a gente planeja cada milímetro e te mostra o caminho antes de começar — com consulta que cabe na sua rotina.</p>
+    <div class="hero-cta">
+      <a class="btn btn-ink" href="#simulador">Ver meu sorriso alinhar <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-ghost" href="#agendar" data-wa="Oi! Quero agendar uma avaliação ortodôntica.">Falar no WhatsApp</a>
+    </div>
+    <ul class="hero-badges" aria-label="Diferenciais">
+      <li><b>1ª avaliação</b> sem compromisso</li>
+      <li><b>Escaneamento 3D</b> sem massinha</li>
+      <li><b>Parcelas</b> que cabem no mês</li>
+    </ul>
+  </div>
+  <div class="row" id="heroRow" aria-hidden="true"></div>
+  <div class="scrollcue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marq" aria-hidden="true"><div class="marq-t"><span>alinhar</span><i>✦</i><span>sem dor demais</span><i>✦</i><span>no seu tempo</span><i>✦</i><span>sorrir de boca aberta</span><i>✦</i><span>alinhar</span><i>✦</i><span>sem dor demais</span><i>✦</i><span>no seu tempo</span><i>✦</i><span>sorrir de boca aberta</span><i>✦</i></div></div>
+
+<!-- ============ SIMULADOR ============ -->
+<section class="sim" id="simulador">
+  <div class="wrap sim-grid">
+    <div class="sim-copy">
+      <p class="eyebrow"><span class="dot"></span> Simulador</p>
+      <h2 class="h-lg">Arraste o tempo.<br><i>Veja os dentes se acertarem.</i></h2>
+      <p class="lead">Uma prévia ilustrativa de como o alinhamento acontece mês a mês. No consultório, o seu plano é desenhado com escaneamento 3D — aqui é só para você sentir o caminho.</p>
+
+      <fieldset class="seg" id="caseSeg">
+        <legend>Ponto de partida</legend>
+        <label><input type="radio" name="caso" value="0" checked><span>Dentes apinhados</span></label>
+        <label><input type="radio" name="caso" value="1"><span>Dentes espaçados</span></label>
+        <label><input type="radio" name="caso" value="2"><span>Desnível e giro</span></label>
+      </fieldset>
+      <fieldset class="seg" id="appSeg">
+        <legend>Tipo de aparelho</legend>
+        <label><input type="radio" name="app" value="metal" checked><span>Fixo metálico</span></label>
+        <label><input type="radio" name="app" value="ceramic"><span>Fixo estético</span></label>
+        <label><input type="radio" name="app" value="aligner"><span>Alinhador</span></label>
+      </fieldset>
+      <p class="fine">Ilustração didática. Resultados e prazos variam de pessoa para pessoa e só são definidos após avaliação clínica.</p>
+    </div>
+
+    <div class="sim-stage">
+      <div class="mouthcard">
+        <svg id="mouth" viewBox="0 0 800 420" role="img" aria-label="Ilustração de uma arcada dentária superior que se alinha conforme o tempo de tratamento avança">
+          <defs>
+            <clipPath id="mclip"><path id="mpath" d="M50 215C190 40 610 40 750 215 640 392 160 392 50 215Z"/></clipPath>
+            <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffefb"/><stop offset=".7" stop-color="#fbf6ec"/><stop offset="1" stop-color="#eadfcf"/></linearGradient>
+            <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f9"/><stop offset=".5" stop-color="#aab6c0"/><stop offset="1" stop-color="#e4eaee"/></linearGradient>
+            <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e4ea"/></linearGradient>
+          </defs>
+          <path d="M50 215C190 40 610 40 750 215 640 392 160 392 50 215Z" fill="#a8415a"/>
+          <g clip-path="url(#mclip)">
+            <rect x="0" y="0" width="800" height="420" fill="#8a3149"/>
+            <ellipse cx="400" cy="330" rx="170" ry="60" fill="#c0607a" opacity=".55"/>
+            <g id="lower"></g>
+            <path id="gum" fill="#f598a6"/>
+            <g id="teeth"></g>
+            <path id="wire" fill="none" stroke="#c9d3da" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="brk"></g>
+          </g>
+          <path d="M50 215C190 40 610 40 750 215 640 392 160 392 50 215Z" fill="none" stroke="#ff6a55" stroke-width="24" stroke-linejoin="round"/>
+          <path d="M50 215C190 40 610 40 750 215 640 392 160 392 50 215Z" fill="none" stroke="#ff8f7d" stroke-width="3" opacity=".6" transform="translate(0 -10)"/>
+        </svg>
+        <div class="badge-month" aria-hidden="true"><b id="monthBig">0</b><span>meses</span></div>
+      </div>
+
+      <div class="ctrl">
+        <div class="ctrl-top">
+          <label for="tr" class="ctrl-l">Tempo de tratamento</label>
+          <button class="btn btn-ink btn-sm" id="play" type="button" aria-label="Reproduzir a animação do tratamento">▶ Reproduzir</button>
+        </div>
+        <input type="range" id="tr" min="0" max="100" value="0" step="1" aria-valuetext="Mês 0 de 18">
+        <div class="ticks" aria-hidden="true"><span>Hoje</span><span>6 meses</span><span>12 meses</span><span>18 meses</span></div>
+        <div class="stat">
+          <div><small>Alinhamento</small><b id="pct">0%</b><div class="bar"><i id="barfill"></i></div></div>
+          <p id="phase" aria-live="polite">Ponto de partida: é daqui que a gente começa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JORNADA (sticky horizontal) ============ -->
+<section class="jor" id="jornada">
+  <div class="jor-pin">
+    <div class="jor-head wrap">
+      <p class="eyebrow"><span class="dot"></span> A jornada</p>
+      <h2 class="h-lg">Do primeiro oi<br><i>até o sorriso de foto.</i></h2>
+    </div>
+    <div class="jor-prog" aria-hidden="true"><i id="jprog"></i></div>
+    <div class="jor-track" id="jtrack">
+      <article class="step"><span class="n">01</span><div class="ico"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#cfe8ff"/><path d="M26 40c0-9 6-13 14-13s14 4 14 13-6 16-14 16-14-7-14-16z" fill="#fff" stroke="#0c2a3b" stroke-width="3"/><path d="M33 40h14" stroke="#ff6a55" stroke-width="3.500" stroke-linecap="round"/></svg></div><h3>Conversa e avaliação</h3><p>Você conta o que incomoda e o que sonha. Fazemos exame clínico e fotos, sem pressa e sem jargão.</p><em>Semana 0 · 40 min</em></article>
+      <article class="step"><span class="n">02</span><div class="ico"><svg viewBox="0 0 80 80"><rect x="12" y="22" width="56" height="38" rx="10" fill="#ffd76a"/><circle cx="40" cy="41" r="12" fill="#fff" stroke="#0c2a3b" stroke-width="3"/><circle cx="40" cy="41" r="4" fill="#0c2a3b"/><rect x="28" y="14" width="24" height="10" rx="4" fill="#0c2a3b"/></svg></div><h3>Escaneamento 3D</h3><p>Um scanner de mão copia a sua boca em minutos. Nada de massinha, nada de ânsia.</p><em>Semana 0 · 10 min</em></article>
+      <article class="step"><span class="n">03</span><div class="ico"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#9fe5cf"/><path d="M18 52c8-4 10-18 22-18s14 12 22 18" fill="none" stroke="#0c2a3b" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="46" r="4" fill="#ff6a55"/><circle cx="40" cy="34" r="4" fill="#ff6a55"/><circle cx="54" cy="46" r="4" fill="#ff6a55"/></svg></div><h3>Plano e simulação</h3><p>Você vê o plano em tela: etapas, tempo estimado e o resultado esperado. Só segue se fizer sentido.</p><em>Semana 1</em></article>
+      <article class="step"><span class="n">04</span><div class="ico"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#ffc9bf"/><rect x="20" y="30" width="40" height="22" rx="8" fill="#fff" stroke="#0c2a3b" stroke-width="3"/><rect x="26" y="36" width="8" height="8" rx="2" fill="#aab6c0" stroke="#0c2a3b" stroke-width="2"/><rect x="36" y="36" width="8" height="8" rx="2" fill="#aab6c0" stroke="#0c2a3b" stroke-width="2"/><rect x="46" y="36" width="8" height="8" rx="2" fill="#aab6c0" stroke="#0c2a3b" stroke-width="2"/><path d="M24 40h32" stroke="#0c2a3b" stroke-width="2"/></svg></div><h3>Colocação do aparelho</h3><p>Em cerca de uma hora o aparelho está no lugar. Você sai com kit, orientações e nosso contato direto.</p><em>Semana 2 · 60 min</em></article>
+      <article class="step"><span class="n">05</span><div class="ico"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#cfe8ff"/><path d="M40 18v22l14 8" fill="none" stroke="#0c2a3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="40" cy="40" r="4" fill="#ff6a55"/></svg></div><h3>Ajustes mensais</h3><p>Visitas rápidas, a cada 4 a 8 semanas, para trocar fios ou alinhadores e conferir se tudo anda no ritmo.</p><em>Meses 1 a 16</em></article>
+      <article class="step"><span class="n">06</span><div class="ico"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#ffd76a"/><path d="M22 38c4 14 32 14 36 0" fill="none" stroke="#0c2a3b" stroke-width="4" stroke-linecap="round"/><circle cx="31" cy="30" r="3" fill="#0c2a3b"/><circle cx="49" cy="30" r="3" fill="#0c2a3b"/></svg></div><h3>Contenção e festa</h3><p>Tiramos o aparelho, tiramos a foto e entregamos a contenção que mantém tudo no lugar.</p><em>Mês 18 em diante</em></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APARELHOS (stacked sticky) ============ -->
+<section class="apar" id="aparelhos">
+  <div class="wrap">
+    <div class="apar-head">
+      <p class="eyebrow"><span class="dot"></span> Opções</p>
+      <h2 class="h-lg">Cada boca,<br><i>um caminho.</i></h2>
+    </div>
+    <div class="stack">
+      <article class="card c1" style="--i:0">
+        <div class="card-t"><span class="tag">Clássico e eficiente</span><h3>Aparelho fixo metálico</h3><p>O mais indicado para casos complexos e o mais acessível. Hoje com bráquetes pequenos, leves e elásticos coloridos se você quiser.</p><ul><li>Atua em quase todos os casos</li><li>Menor custo do tratamento</li><li>Sem depender de disciplina de uso</li></ul></div>
+        <svg class="card-i" viewBox="0 0 320 200" aria-hidden="true"><path d="M20 120c20-60 60-80 140-80s120 20 140 80" fill="none" stroke="#0c2a3b" stroke-width="3" opacity=".2"/><g id="ill1"></g></svg>
+      </article>
+      <article class="card c2" style="--i:1">
+        <div class="card-t"><span class="tag">Discreto</span><h3>Aparelho fixo estético</h3><p>Bráquetes de cerâmica ou safira que quase somem no sorriso. Mesma mecânica do metálico, com muito mais discrição.</p><ul><li>Cor translúcida, combina com o dente</li><li>Ótimo para fotos e apresentações</li><li>Exige cuidado extra com café e vinho</li></ul></div>
+        <svg class="card-i" viewBox="0 0 320 200" aria-hidden="true"><g id="ill2"></g></svg>
+      </article>
+      <article class="card c3" style="--i:2">
+        <div class="card-t"><span class="tag">Invisível</span><h3>Alinhadores transparentes</h3><p>Placas feitas sob medida, trocadas a cada 10 ou 14 dias. Tira para comer e escovar, coloca de volta e segue a vida.</p><ul><li>Praticamente invisíveis</li><li>Higiene como sempre foi</li><li>Uso de 22 horas por dia faz a diferença</li></ul></div>
+        <svg class="card-i" viewBox="0 0 320 200" aria-hidden="true"><g id="ill3"></g></svg>
+      </article>
+      <article class="card c4" style="--i:3">
+        <div class="card-t"><span class="tag">Para crianças</span><h3>Ortopedia e prevenção</h3><p>Aos 6 a 10 anos dá para guiar o crescimento dos ossos da face. Menos tratamento depois, mais conforto agora.</p><ul><li>Expansores e placas lúdicas</li><li>Consulta com cara de brincadeira</li><li>Acompanhamento até a troca dos dentes</li></ul></div>
+        <svg class="card-i" viewBox="0 0 320 200" aria-hidden="true"><g id="ill4"></g></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NÚMEROS ============ -->
+<section class="nums" id="numeros">
+  <div class="wrap">
+    <h2 class="h-lg">Gente que voltou<br><i>a sorrir de boca aberta.</i></h2>
+    <div class="nums-g">
+      <div class="num"><b data-count="4800" data-suf="+">0</b><span>sorrisos alinhados</span></div>
+      <div class="num"><b data-count="16" data-suf=" meses">0</b><span>duração média dos casos</span></div>
+      <div class="num"><b data-count="12" data-suf=" anos">0</b><span>de consultório aberto</span></div>
+      <div class="num"><b data-count="97" data-suf="%">0</b><span>recomendariam a um amigo</span></div>
+    </div>
+    <p class="fine light">Números fictícios, para fins de demonstração.</p>
+  </div>
+</section>
+
+<!-- ============ EQUIPE ============ -->
+<section class="eq" id="equipe">
+  <div class="wrap">
+    <div class="eq-head"><p class="eyebrow"><span class="dot"></span> Quem cuida de você</p><h2 class="h-lg">Gente de carne, osso<br><i>e muito café.</i></h2></div>
+    <div class="eq-g">
+      <article class="pro"><svg viewBox="0 0 200 220" aria-hidden="true"><rect width="200" height="220" rx="26" fill="#9fe5cf"/><path d="M30 220c4-50 36-66 70-66s66 16 70 66z" fill="#fff"/><path d="M82 154l18 30 18-30" fill="#cfe8ff"/><rect x="88" y="124" width="24" height="34" rx="10" fill="#e8b79a"/><ellipse cx="100" cy="98" rx="38" ry="44" fill="#f0c4a8"/><path d="M60 92c-6-40 24-56 46-52 28 4 42 24 34 56-6-22-18-30-44-30-14 0-28 8-36 26z" fill="#3b2418"/><circle cx="86" cy="100" r="3.500" fill="#0c2a3b"/><circle cx="114" cy="100" r="3.500" fill="#0c2a3b"/><path d="M88 118c8 8 16 8 24 0" fill="none" stroke="#0c2a3b" stroke-width="3" stroke-linecap="round"/></svg><h3>Dra. Helena Raposo</h3><p>Ortodontista · fundadora<br><small>Especialista em casos de adultos e alinhadores.</small></p></article>
+      <article class="pro"><svg viewBox="0 0 200 220" aria-hidden="true"><rect width="200" height="220" rx="26" fill="#ffd76a"/><path d="M30 220c4-50 36-66 70-66s66 16 70 66z" fill="#0c2a3b"/><rect x="88" y="124" width="24" height="34" rx="10" fill="#b57d5a"/><ellipse cx="100" cy="98" rx="38" ry="44" fill="#c58b66"/><path d="M62 88c2-30 24-42 40-42s36 10 38 42c-8-14-20-18-38-18s-30 6-40 18z" fill="#1d1410"/><circle cx="86" cy="100" r="3.500" fill="#0c2a3b"/><circle cx="114" cy="100" r="3.500" fill="#0c2a3b"/><path d="M88 118c8 8 16 8 24 0" fill="none" stroke="#0c2a3b" stroke-width="3" stroke-linecap="round"/><rect x="66" y="92" width="30" height="20" rx="8" fill="none" stroke="#0c2a3b" stroke-width="3"/><rect x="104" y="92" width="30" height="20" rx="8" fill="none" stroke="#0c2a3b" stroke-width="3"/></svg><h3>Dr. Caetano Brito</h3><p>Odontopediatra e ortopedista facial<br><small>Cuida das crianças com muita paciência e piadas ruins.</small></p></article>
+      <article class="pro"><svg viewBox="0 0 200 220" aria-hidden="true"><rect width="200" height="220" rx="26" fill="#ffc9bf"/><path d="M30 220c4-50 36-66 70-66s66 16 70 66z" fill="#ff6a55"/><rect x="88" y="124" width="24" height="34" rx="10" fill="#f3d2bd"/><ellipse cx="100" cy="98" rx="38" ry="44" fill="#f7dcc9"/><path d="M58 100c-10-50 20-62 42-62s54 14 42 62c-2-20-10-40-42-40S60 80 58 100z" fill="#d8a85a"/><circle cx="86" cy="100" r="3.500" fill="#0c2a3b"/><circle cx="114" cy="100" r="3.500" fill="#0c2a3b"/><path d="M88 118c8 8 16 8 24 0" fill="none" stroke="#0c2a3b" stroke-width="3" stroke-linecap="round"/></svg><h3>Marina Duarte</h3><p>Coordenadora de pacientes<br><small>Resolve agenda, parcelas e dúvidas por WhatsApp.</small></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section class="dep" id="depoimentos">
+  <div class="wrap"><h2 class="h-lg">O que dizem<br><i>depois do “tirar”.</i></h2></div>
+  <div class="dep-rail" tabindex="0" aria-label="Depoimentos de pacientes (fictícios)">
+    <blockquote class="q q1"><p>“Tinha vergonha até de rir em foto de grupo. No quinto mês já peguei a Helena avisando que eu estava sorrindo mais.”</p><footer><i>Bruna, 29</i> · alinhadores</footer></blockquote>
+    <blockquote class="q q2"><p>“Achei que ia ser sofrimento. Foi desconforto de dois dias depois de cada ajuste e só. E a equipe responde mesmo no zap.”</p><footer><i>Rodrigo, 41</i> · fixo estético</footer></blockquote>
+    <blockquote class="q q3"><p>“Meu filho de 8 anos pedia para voltar na consulta. Nunca imaginei escrever isso sobre dentista.”</p><footer><i>Patrícia, mãe do Davi</i> · ortopedia</footer></blockquote>
+    <blockquote class="q q4"><p>“O simulador me convenceu: vi onde ia chegar antes de pagar a primeira parcela. Transparência rara.”</p><footer><i>Leandro, 35</i> · fixo metálico</footer></blockquote>
+    <blockquote class="q q5"><p>“Terminei em 14 meses, um a menos que o previsto. A contenção virou parte da minha rotina de dormir.”</p><footer><i>Camila, 33</i> · alinhadores</footer></blockquote>
+  </div>
+  <p class="fine wrap">Depoimentos fictícios, escritos para demonstração.</p>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="faq" id="duvidas">
+  <div class="wrap faq-g">
+    <div><p class="eyebrow"><span class="dot"></span> Dúvidas</p><h2 class="h-lg">O que todo mundo<br><i>pergunta primeiro.</i></h2></div>
+    <div class="faq-l">
+      <details><summary>Dói colocar o aparelho?</summary><p>A colocação em si não dói. Nos primeiros dois ou três dias pode haver sensibilidade ao mastigar; alimentos macios e, se precisar, um analgésico indicado por nós resolvem.</p></details>
+      <details><summary>Com que idade posso começar?</summary><p>Não existe idade máxima. Para crianças, a avaliação costuma ser ideal entre 6 e 8 anos; adolescentes e adultos tratam normalmente, inclusive com alinhadores.</p></details>
+      <details><summary>Quanto tempo dura o tratamento?</summary><p>Em geral de 12 a 24 meses, dependendo do caso. Depois da avaliação você recebe uma estimativa real, não um número de vitrine.</p></details>
+      <details><summary>Posso parcelar?</summary><p>Sim. Trabalhamos com mensalidades fixas, sem juros escondidos, e você vê o plano completo antes de decidir.</p></details>
+      <details><summary>E depois que tirar o aparelho?</summary><p>Entra a contenção, fixa ou removível. É ela que segura o resultado — a gente combina o plano de retornos para os primeiros dois anos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AGENDAR ============ -->
+<section class="cta" id="agendar">
+  <div class="wrap cta-in">
+    <div>
+      <h2 class="h-lg">Bora marcar<br><i>a primeira conversa?</i></h2>
+      <p class="lead">Conte um pouco sobre você e a gente continua no WhatsApp. Sem robô, sem pressão.</p>
+    </div>
+    <form class="form" id="form">
+      <label>Seu nome<input name="nome" autocomplete="given-name" required placeholder="Como te chamamos?"></label>
+      <label>Para quem é o tratamento?
+        <select name="quem"><option>Para mim</option><option>Para meu filho ou filha</option><option>Para outra pessoa</option></select>
+      </label>
+      <label>O que mais te incomoda?
+        <select name="foco"><option>Dentes tortos ou apinhados</option><option>Espaços entre os dentes</option><option>Mordida (cruzada, aberta, profunda)</option><option>Ainda não sei — quero avaliação</option></select>
+      </label>
+      <button class="btn btn-coral" type="submit">Continuar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-t"><b>prumo<em>ortodontia</em></b><nav aria-label="Rodapé"><a href="#simulador">Simulador</a><a href="#jornada">Jornada</a><a href="#aparelhos">Aparelhos</a><a href="#duvidas">Dúvidas</a></nav></div>
+    <p>Rua dos Alinhados, 123 · sala 45 · Belo Horizonte, MG · seg a sex, 8h às 19h · sáb, 8h às 12h</p>
+    <p class="demo"><b>Site demonstrativo.</b> Prumo Ortodontia é uma marca fictícia. Nomes, números, depoimentos, endereço e profissionais são inventados e servem apenas para ilustrar um projeto de site. O simulador é uma ilustração didática e não substitui avaliação clínica.</p>
+  </div>
+</footer>
+
+<a class="wa" href="#agendar" data-wa="Oi! Vim pelo site e queria tirar uma dúvida." aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 4a12 12 0 0 0-10.300 18L4 28l6.200-1.600A12 12 0 1 0 16 4z" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round"/><path d="M11.500 10.500c.5 3.800 4.600 8 9 9l1.600-2-3-1.500-1.200 1c-1.200-.5-2.600-1.900-3-3l1-1.200-1.500-3z" fill="#fff"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
