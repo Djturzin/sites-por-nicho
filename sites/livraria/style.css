@@ -94,7 +94,7 @@ main{position:relative}
 .clube-head{max-width:900px;margin:0 auto 6vh}
 .clube-head h2 em{color:var(--oxblood)}
 .stack{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:22vh}
-.card{position:sticky;top:calc(var(--hh) + 18px);background:#fffaf0;border:1px solid rgba(20,35,29,.14);border-radius:22px;padding:clamp(20px,3.4vw,42px);display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,44px);align-items:center;box-shadow:0 24px 50px -24px rgba(20,35,29,.45);min-height:380px;transform-origin:top center}
+.card{position:sticky;top:calc(var(--hh) + 18px);background:#fffaf0;--card-r:22px;--card-pad:clamp(20px,3.4vw,42px);--card-bw:1px;border:var(--card-bw) solid rgba(20,35,29,.14);border-radius:var(--card-r);padding:var(--card-pad);display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,44px);align-items:center;box-shadow:0 24px 50px -24px rgba(20,35,29,.45);min-height:380px;transform-origin:top center}
 .card.c2{top:calc(var(--hh) + 40px);background:#f6ecd5}
 .card.c3{top:calc(var(--hh) + 62px);background:var(--ink);color:var(--paper);border-color:transparent}
 .card.c3 .tag{color:var(--brass)}
@@ -211,6 +211,7 @@ main{position:relative}
   .door svg{margin:0 auto;width:150px}
 }
 @media (min-width:900px){:root{--u:min(.152vh,1.9px)}}
+@media (max-width:640px){.card .chips li,.card.c3 .btn{border-radius:max(6px,calc(var(--card-r) - var(--card-pad) - var(--card-bw)))}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition-duration:.01ms!important}
   .card{position:relative;top:auto!important}

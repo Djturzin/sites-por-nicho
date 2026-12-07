@@ -2,6 +2,7 @@
   --cement:#ECE9E1;--cement2:#DEDACE;--ink:#10140F;--volt:#CFFF2E;--flame:#FF4D1C;--petrol:#0E2B2E;--sky:#BFE3F2;--pink:#FFB6CB;
   --f-d:'Big Shoulders Display','Arial Narrow',sans-serif;--f-b:'Hanken Grotesk',system-ui,sans-serif;--f-m:'Space Mono',ui-monospace,monospace;
   --pad:clamp(18px,4vw,56px);--hh:68px;
+  --r-card:28px;--pad-card:clamp(22px,3.4vw,48px);--r-total:22px;--r-sched:28px;--pad-sched:clamp(18px,3vw,34px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto;overflow-x:clip}
@@ -66,7 +67,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 /* modelos stack */
 .modelos{padding:clamp(70px,10vw,140px) 0 0}
 .stack{max-width:1400px;margin:0 auto;padding:0 var(--pad)}
-.card{position:sticky;top:calc(var(--hh) + 14px + var(--i)*26px);min-height:min(66vh,560px);margin-bottom:28px;border:2px solid var(--ink);border-radius:28px;display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding:clamp(22px,3.4vw,48px);box-shadow:0 14px 0 -6px rgba(16,20,15,.18);overflow:hidden;transform-origin:50% 0}
+.card{position:sticky;top:calc(var(--hh) + 14px + var(--i)*26px);min-height:min(66vh,560px);margin-bottom:28px;border:2px solid var(--ink);border-radius:var(--r-card);display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding:var(--pad-card);box-shadow:0 14px 0 -6px rgba(16,20,15,.18);overflow:hidden;transform-origin:50% 0}
 .card .num{font-family:var(--f-d);font-weight:900;font-size:clamp(70px,11vw,160px);line-height:.8;opacity:.9;-webkit-text-stroke:2px var(--ink);color:transparent}
 .card h3{font-family:var(--f-d);font-weight:900;font-size:clamp(40px,6vw,84px);text-transform:uppercase;line-height:.9;margin:10px 0 12px}
 .card p.desc{max-width:42ch}
@@ -95,7 +96,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .stage-bike{position:relative;z-index:2;width:96%;margin-top:6%}
 .stage-bike svg{display:block;width:100%;height:auto}
 .stage-floor{position:absolute;left:0;right:0;bottom:0;height:17%;background:repeating-linear-gradient(135deg,var(--cement2) 0 14px,#d3cfc2 14px 28px);border-top:2px solid var(--ink);z-index:1}
-.total-card{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:2px solid var(--ink);border-radius:22px;padding:16px 20px;background:var(--volt);box-shadow:5px 5px 0 var(--ink)}
+.total-card{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:2px solid var(--ink);border-radius:var(--r-total);padding:16px 20px;background:var(--volt);box-shadow:5px 5px 0 var(--ink)}
 .total{font-family:var(--f-d);font-weight:900;font-size:clamp(40px,5vw,64px);line-height:1}
 .cfg-panel{display:flex;flex-direction:column;gap:16px}
 .step{border:2px solid var(--ink);border-radius:22px;padding:18px 18px 20px;background:var(--cement);min-width:0}
@@ -142,7 +143,7 @@ input[type=range]{width:100%;accent-color:var(--flame);height:34px}
 .gear svg{width:100%;animation:spin 20s linear infinite}
 .rm .gear svg{animation:none}
 @keyframes spin{to{transform:rotate(360deg)}}
-.sched{background:var(--cement);color:var(--ink);border:2px solid var(--volt);border-radius:28px;padding:clamp(18px,3vw,34px);display:flex;flex-direction:column;gap:18px;box-shadow:8px 8px 0 var(--volt)}
+.sched{background:var(--cement);color:var(--ink);border:2px solid var(--volt);border-radius:var(--r-sched);padding:var(--pad-sched);display:flex;flex-direction:column;gap:18px;box-shadow:8px 8px 0 var(--volt)}
 .s-step{border:0;min-width:0}
 .s-step legend,.legend-like{font-family:var(--f-d);font-weight:900;font-size:24px;text-transform:uppercase;display:block;margin-bottom:8px}
 .svc{display:grid;gap:8px}
@@ -230,7 +231,9 @@ input[type=range]{width:100%;accent-color:var(--flame);height:34px}
   .days{gap:4px}.day b{font-size:22px}
   .cfg-stage{aspect-ratio:600/330}
   .stage-bike{width:100%;margin-top:3%}
-  .total-card{padding:12px 14px}.total-card .btn{width:100%}
+  .total-card{padding:12px 14px}.total-card .btn{width:100%;border-radius:max(6px,calc(var(--r-total) - 12px - 2px))}
+  .card .btn{border-radius:max(6px,calc(var(--r-card) - var(--pad-card) - 2px))}
+  .sched .btn-big{border-radius:max(6px,calc(var(--r-sched) - var(--pad-sched) - 2px))}
   .hero{padding-top:calc(var(--hh) + 28px)}
   .ol{-webkit-text-stroke-width:1.8px}
   .route .km{font-size:64px}

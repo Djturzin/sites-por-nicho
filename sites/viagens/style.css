@@ -183,7 +183,7 @@ h2{font-size:clamp(2.5rem,7.4vw,5.6rem)}
 #stMsg{font-size:.9rem;color:rgba(16,40,58,.82)}
 .slots{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.5vw,18px)}
 .slot{position:relative}
-.slot button{display:block;width:100%;aspect-ratio:1;border:0;background:transparent;padding:0;cursor:pointer;border-radius:12px;position:relative}
+.slot button{display:block;width:100%;aspect-ratio:1;border:0;background:transparent;padding:0;cursor:pointer;border-radius:50%;position:relative}
 .slot .ghost{position:absolute;inset:6%;border:2px dashed rgba(16,40,58,.35);border-radius:50%;display:grid;place-items:center;text-align:center;font-family:var(--type);font-size:.72rem;line-height:1.15;color:rgba(16,40,58,.55);padding:6px;transition:border-color .2s,color .2s,background .2s}
 .slot button:hover .ghost{border-color:var(--ember);color:var(--ember2);background:rgba(228,87,46,.06)}
 .slot svg{position:absolute;inset:0;width:100%;height:100%}
@@ -209,7 +209,7 @@ h2{font-size:clamp(2.5rem,7.4vw,5.6rem)}
 .stack{max-width:1180px;margin:0 auto;display:grid;gap:0}
 .way{position:sticky;top:calc(var(--hdr) + 18px + var(--i,0)*16px);height:min(520px,76vh);margin-bottom:clamp(30px,6vw,70px)}
 .way:nth-child(1){--i:0}.way:nth-child(2){--i:1}.way:nth-child(3){--i:2}.way:nth-child(4){--i:3}
-.way-in{height:100%;display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,44px);align-items:center;padding:clamp(18px,3vw,40px);border:2px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);transform-origin:center top;overflow:hidden}
+.way-in{height:100%;display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,44px);align-items:center;--r-way:24px;--way-pad:clamp(18px,3vw,40px);padding:var(--way-pad);border:2px solid var(--ink);border-radius:var(--r-way);box-shadow:8px 8px 0 var(--ink);transform-origin:center top;overflow:hidden}
 .way-in{position:relative;--dim:0}
 .way-in::after{content:"";position:absolute;inset:0;background:var(--ink);opacity:var(--dim);pointer-events:none;border-radius:inherit}
 .w1 .way-in{background:var(--paper)}
@@ -226,6 +226,7 @@ h2{font-size:clamp(2.5rem,7.4vw,5.6rem)}
 @media(max-width:760px){
   .way{height:auto;min-height:0;position:sticky;top:calc(var(--hdr) + 10px + var(--i,0)*12px)}
   .way-in{grid-template-columns:1fr;gap:14px;align-content:start}
+  .w1 li:nth-child(1),.w2 li:nth-child(4),.w3 li:nth-child(3),.w4 li:nth-child(1){border-bottom-left-radius:max(6px,calc(var(--r-way) - var(--way-pad) - 2px))}
   .way svg{order:-1;max-height:150px}
   .way h3{font-size:2.3rem;margin-bottom:8px}
   .way p{font-size:.95rem;line-height:1.5;margin-bottom:10px}

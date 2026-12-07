@@ -284,6 +284,9 @@ a{color:inherit}
   .svc{grid-template-columns:1fr}
   .btn{padding:14px 20px}
   .quiz,.book{box-shadow:6px 6px 0 var(--ink)}
+  .tags li{border-radius:max(6px,calc(var(--r) - 24px - 2px))}
+  .qlevel{border-radius:max(6px,calc(32px - 22px - 3px))}
+  #bkGo{border-radius:max(6px,calc(32px - 20px - 3px))}
   .bubble.b2{right:0}
   .marquee{margin-top:-10px}
 }

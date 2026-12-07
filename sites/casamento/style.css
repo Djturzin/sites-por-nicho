@@ -276,6 +276,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   :root{--hd:62px}
   .brand{font-size:23px}.brand svg{width:30px;height:30px}
   .pk{grid-template-columns:1fr}
+  .pk-c,.lc span,.ex span{border-radius:max(6px,calc(22px - 18px - 1px))}
   .lc{grid-template-columns:1fr}
   .mani-n{grid-template-columns:1fr 1fr}.mani-n>div:last-child{grid-column:1/-1}
   .mc{grid-template-columns:1fr;min-height:0;top:calc(var(--hd) + 10px + var(--i)*14px)}

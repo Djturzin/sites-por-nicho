@@ -22,3 +22,13 @@ Abra o índice e clique em um cartão. É preciso estar online (as bibliotecas v
 - Todas as marcas, números, depoimentos e endereços são fictícios. WhatsApp é placeholder (`5500000000000`).
 - As fotos do fotógrafo, restaurante, beleza e imóveis são imagens de exemplo geradas por IA.
 - O bolo 3D do restaurante é procedural em Three.js (`sites/restaurante/cake3d.js`).
+
+## Raio aninhado (regra do projeto)
+
+Elemento arredondado dentro de outro arredondado deve ser **concêntrico**:
+
+```
+raio-interno = max(6px, raio-externo − padding − borda)
+```
+
+No CSS: `border-radius: max(6px, calc(var(--r) - var(--pad) - var(--bw, 0px)))`. Para checar todos os sites, abra `tools/scan-radius.html` (ou `?sites=slug1,slug2`) com o servidor rodando; ele lista quem passou do raio ideal.

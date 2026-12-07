@@ -99,7 +99,7 @@ section{position:relative}
 .stack-head{position:sticky;top:120px}
 .stack-head h2{margin-bottom:20px}
 .cards{display:flex;flex-direction:column;gap:0}
-.card{position:sticky;top:calc(110px + var(--i,0)*22px);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(16px,2.6vw,36px);align-items:center;padding:clamp(24px,3.4vw,44px);border-radius:30px;margin-bottom:34vh;min-height:300px;box-shadow:0 30px 60px -34px rgba(31,47,43,.4);transform-origin:50% 0}
+.card{position:sticky;top:calc(110px + var(--i,0)*22px);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(16px,2.6vw,36px);align-items:center;--r:30px;--pad:clamp(24px,3.4vw,44px);padding:var(--pad);border-radius:var(--r);margin-bottom:34vh;min-height:300px;box-shadow:0 30px 60px -34px rgba(31,47,43,.4);transform-origin:50% 0}
 .card:last-child{margin-bottom:6vh}
 .c1{--i:0;background:#fbe9dc}.c2{--i:1;background:#e6e1f4}.c3{--i:2;background:#d8eadf}
 .card .num{font-family:var(--serif);font-size:clamp(46px,6vw,88px);line-height:1;opacity:.35;align-self:start}
@@ -249,6 +249,7 @@ section{position:relative}
   body{font-size:16px}
   .card{grid-template-columns:1fr;min-height:0;margin-bottom:22vh;top:calc(84px + var(--i,0)*16px)}
   .card .art{display:none}
+  .card .tags li{border-radius:max(6px,calc(var(--r) - var(--pad)))}
   .card .num{font-size:40px}
   .srv-btn{grid-template-columns:34px 1fr 34px;gap:10px}
   .s-m{display:none}

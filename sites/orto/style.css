@@ -84,10 +84,10 @@ i,em{font-style:normal}
 .sim-stage{position:relative}
 .mouthcard{position:relative;border-radius:var(--r);background:linear-gradient(160deg,var(--sky),var(--mint2));padding:clamp(14px,3vw,34px);overflow:hidden}
 .mouthcard svg{width:100%;height:auto;overflow:visible}
-.badge-month{position:absolute;right:16px;top:16px;width:92px;height:92px;border-radius:50%;background:var(--sun);display:grid;place-content:center;text-align:center;transform:rotate(8deg);box-shadow:0 10px 24px -12px rgba(12,42,59,.6)}
+.badge-month{position:absolute;right:calc(var(--r) + 8px);top:calc(var(--r) + 8px);width:92px;height:92px;border-radius:50%;background:var(--sun);display:grid;place-content:center;text-align:center;transform:rotate(8deg);box-shadow:0 10px 24px -12px rgba(12,42,59,.6)}
 .badge-month b{font-family:var(--f1);font-size:38px;line-height:1;font-weight:800}
 .badge-month span{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-.ctrl{margin-top:18px;background:var(--bg);border-radius:var(--r);padding:22px clamp(18px,3vw,30px) 26px}
+.ctrl{--pad:clamp(18px,3vw,30px);margin-top:18px;background:var(--bg);border-radius:var(--r);padding:22px var(--pad) 26px}
 .ctrl-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
 .ctrl-l{font-weight:600}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:999px;background:linear-gradient(90deg,var(--coral) var(--p,0%),#d3e2dd var(--p,0%));cursor:pointer}
@@ -118,7 +118,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 .apar{padding:clamp(70px,10vw,140px) 0 clamp(60px,8vw,110px)}
 .apar-head{margin-bottom:clamp(30px,5vw,60px)}
 .stack{display:block}
-.card{position:sticky;top:calc(var(--hh) + 14px + var(--i)*20px);display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;border-radius:var(--r);padding:clamp(24px,4vw,52px);margin-bottom:36px;min-height:min(420px,70vh);box-shadow:0 30px 50px -36px rgba(12,42,59,.55);border:1px solid rgba(12,42,59,.06)}
+.card{position:sticky;top:calc(var(--hh) + 14px + var(--i)*20px);display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;border-radius:var(--r);--pad:clamp(24px,4vw,52px);padding:var(--pad);margin-bottom:36px;min-height:min(420px,70vh);box-shadow:0 30px 50px -36px rgba(12,42,59,.55);border:1px solid rgba(12,42,59,.06)}
 .c1{background:#fff}.c2{background:var(--mint2)}.c3{background:#ffe9e3}.c4{background:#fff6d4}
 .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:6px 12px;border-radius:999px}
 .card h3{font-family:var(--f1);font-size:clamp(28px,3.6vw,48px);line-height:1;letter-spacing:-.03em;margin:16px 0 12px}
@@ -172,7 +172,7 @@ details p{padding:0 0 20px;color:var(--ink2);max-width:60ch}
 .cta .h-lg i{color:var(--ink)}
 .cta .lead{color:#fff4f0}
 .cta-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
-.form{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(12,42,59,.7)}
+.form{--pad:clamp(22px,3vw,36px);background:#fff;color:var(--ink);border-radius:var(--r);padding:var(--pad);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(12,42,59,.7)}
 .form label{display:grid;gap:6px;font-size:14px;font-weight:600}
 .form input,.form select{border:2px solid rgba(12,42,59,.15);background:var(--bg);border-radius:14px;padding:13px 14px;font-weight:400}
 .form input:focus,.form select:focus{border-color:var(--ink);outline:0}
@@ -209,7 +209,7 @@ details p{padding:0 0 20px;color:var(--ink2);max-width:60ch}
 @media (max-width:640px){
   body{font-size:16px}
   .stat{grid-template-columns:1fr;gap:14px}
-  .badge-month{width:70px;height:70px;right:10px;top:10px}
+  .badge-month{width:70px;height:70px}
   .badge-month b{font-size:28px}
   .jor-pin{min-height:0;padding-bottom:60px}
   .jor-track{width:auto;flex-direction:column;padding:0 20px}
@@ -219,6 +219,9 @@ details p{padding:0 0 20px;color:var(--ink2);max-width:60ch}
   .scrollcue{display:none}
   .hero-cta .btn{width:100%}
   .q2,.q4{transform:none}
+  .ctrl .btn{border-radius:max(6px,calc(var(--r) - var(--pad)))}
+  .card .tag{border-radius:max(6px,calc(var(--r) - var(--pad) - 1px))}
+  .form .btn{border-radius:max(6px,calc(var(--r) - var(--pad)))}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
