@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A caneta é para mim?</title>
+<meta name="claude:search" content="Quiz educativo em português sobre canetas GLP-1. A pessoa responde nove perguntas rápidas, uma por tela, e recebe um resumo com pontos de atenção e perguntas para levar ao médico. Visual creme, dourado e marrom, com ilustrações e etiquetas inclinadas. Questionário, triagem, teste.">
+<meta name="description" content="Nove perguntas rápidas para saber o que conversar com seu médico antes de usar um GLP-1.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="A caneta é para mim? Faça o quiz">
+<meta property="og:description" content="Nove perguntas rápidas sobre GLP-1 para levar ao seu médico.">
+<meta property="og:url" content="https://djturzin.github.io/sites-por-nicho/quiz-glp1/"><meta property="og:image" content="https://djturzin.github.io/sites-por-nicho/quiz-glp1/img/previa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2)}
+:root{color-scheme:light;--bg:#F7EFE4;--ink:#2A2017;--gold:#C9A227;--card:#FFFBF2;--soft:#6B563C;--red:#A03F2B;--olive:#5A6330}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Poppins,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+button,a.bt{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+main{max-width:1080px;min-height:100vh;min-height:100svh;margin:auto;padding:20px 20px 28px;display:flex;flex-direction:column}
+.top{font-size:14px;text-align:center;color:#80610C;font-weight:500}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border:0;border-radius:999px;background:var(--ink);color:var(--card);font-weight:500;font-size:18px;text-decoration:none}
+.bt.g{background:var(--gold);color:var(--ink)}
+.bt.l{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.bt:disabled{opacity:.4;cursor:default}
+.tag{position:absolute;background:var(--gold);padding:6px 14px;font-weight:500;font-size:clamp(15px,2vw,21px);white-space:nowrap;box-shadow:0 4px 10px #2a201730}
+.nota{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="top">Connexa Mulheres | live 17/12, 19h</p>
+
+<style>
+#ini{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+#ini h1{font-weight:500;font-size:clamp(48px,6.9vw,80px);line-height:1.02;letter-spacing:-.045em;margin-bottom:22px}
+#ini h1{white-space:nowrap}#ini h1 b{display:block;padding-left:.45em}
+#ini .tx p{max-width:30em;margin-bottom:20px}
+#ini .pic{position:relative;align-self:end}
+#ini .pic img{display:block;width:100%;max-height:74vh;object-fit:contain;object-position:bottom;position:relative}
+.star{position:absolute;width:34%;left:-2%;top:2%;fill:var(--gold)}
+@media(max-width:720px){#ini{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:22px}#ini .pic{max-width:330px;margin:auto;width:100%}#ini .pic img{max-height:40vh}#ini h1{margin-bottom:14px}#ini .tx p{margin-bottom:14px}}
+</style>
+<section id="ini">
+  <div class="tx">
+    <h1 tabindex="-1">a caneta é <b>para mim?</b></h1>
+    <p>Nove perguntas rápidas para saber o que conversar com seu médico antes de usar um GLP-1, como semaglutida ou tirzepatida.</p>
+    <p><button class="bt" id="go">Começar</button></p>
+    <p class="nota">Conteúdo educativo, não substitui consulta. Suas respostas não são enviadas nem guardadas.</p>
+  </div>
+  <div class="pic"><svg class="star" viewBox="-100 -100 200 200" aria-hidden="true"><path id="st"/></svg>
+    <img src="img/mulher1.webp" alt="Ilustração de mulher sorrindo com uma tigela de salada">
+    <span class="tag" style="right:0;top:16%;transform:rotate(7deg)">40+</span><span class="tag" style="left:0;bottom:30%;transform:rotate(-7deg)">menopausa</span></div>
+</section>
+
+<style>
+#per{flex:1;display:flex;flex-direction:column;padding-top:16px}
+.bar{height:8px;background:#E6D8BF;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.n{font-size:15px;margin:10px 0 0;color:var(--soft)}
+#per .g{flex:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px;align-items:center;padding:14px 0}
+#per h2{font-weight:700;font-size:clamp(25px,3.7vw,42px);line-height:1.14;letter-spacing:-.03em;margin-bottom:8px;outline:none}
+#per .g img{width:100%;max-height:56vh;object-fit:contain}
+#ops{display:grid;gap:10px;margin-top:18px}
+#ops button{display:flex;align-items:center;gap:14px;text-align:left;min-height:56px;padding:12px 18px;border:2px solid var(--gold);border-radius:16px;background:var(--card);font-weight:500;line-height:1.3}
+#ops button::before{content:"";flex:none;width:20px;height:20px;border:2px solid var(--ink);border-radius:50%}
+#ops.v button::before{border-radius:5px}
+#ops button[aria-pressed=true]{background:var(--gold)}#ops button[aria-pressed=true]::before{background:var(--ink);box-shadow:inset 0 0 0 3px var(--gold)}
+@media(hover:hover){#ops button:hover{border-color:var(--ink)}}
+.nav{display:flex;justify-content:space-between;gap:12px}
+@media(max-width:720px){#per .g{grid-template-columns:minmax(0,1fr);gap:0;align-items:start}#per .g img{order:-1;height:15vh;max-height:130px;width:auto;margin:0 auto 10px}}
+</style>
+<section id="per" hidden>
+  <div class="bar" aria-hidden="true"><i id="pb"></i></div><p class="n" id="pn"></p>
+  <div class="g"><div><h2 id="pt" tabindex="-1"></h2><p id="pa" class="nota"></p><div id="ops" role="group" aria-labelledby="pt"></div></div><img id="pi" alt=""></div>
+  <div class="nav"><button class="bt l" id="vo">Voltar</button><button class="bt" id="co">Continuar</button></div>
+</section>
+
+<style>
+#res{padding-top:18px;display:grid;gap:30px}
+.hd{border-radius:28px;padding:clamp(24px,5vw,52px);color:var(--card);background:var(--olive)}
+.hd.pare{background:var(--red)}.hd.cuidado,.hd.semindicacao{background:var(--gold);color:var(--ink)}
+.hd h2{font-weight:700;font-size:clamp(34px,6vw,66px);line-height:1.04;letter-spacing:-.04em;margin-bottom:14px;outline:none}
+.hd p{max-width:34em;font-size:18px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px}
+#res h3{font-size:24px;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+#res ul{list-style:none}#res li{padding:14px 0;border-bottom:2px solid var(--gold)}#res li b{display:block}
+.mi{background:var(--ink);color:var(--card);border-radius:28px;padding:clamp(24px,4vw,40px);display:grid;gap:18px;justify-items:start}
+.ac{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<section id="res" hidden>
+  <div class="hd" id="hd"><h2 id="rt" tabindex="-1"></h2><p id="rx"></p></div>
+  <div class="duo"><div id="pts"><h3>O que apareceu</h3><ul id="rl"></ul></div><div><h3>Leve para a consulta</h3><ul id="rq"></ul></div></div>
+  <div class="mi"><h3>Ficou com dúvida?</h3><p id="ct"></p><a class="bt g" id="cl" target="_blank" rel="noopener"></a></div>
+  <div class="ac"><button class="bt" id="cp">Copiar meu resumo</button><button class="bt l" id="re">Refazer</button></div>
+  <p class="nota" id="ms" role="status"></p>
+  <p class="nota">Conteúdo educativo baseado na bula da tirzepatida (Mounjaro). Outras canetas podem ter regras diferentes. Este quiz não é diagnóstico nem receita. Não comece, pare ou mude a dose sem falar com seu médico.</p>
+</section>
+</main>
+<script src="textos.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),Q=window.QUIZ,P=Q.perguntas;let s={v:'ini',i:0,r:{}};
+const e=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('st').setAttribute('d','M'+Array.from({length:18},(_,i)=>{const r=i%2?46:96,a=Math.PI*i/9;return (r*Math.sin(a)).toFixed(1)+' '+(-r*Math.cos(a)).toFixed(1)}).join('L')+'Z');
+const ach=()=>P.flatMap(p=>(s.r[p.id]||[]).map(k=>p.opcoes[k]).filter(o=>o&&o.nivel));
+const niv=a=>['pare','cuidado','semindicacao'].find(n=>a.some(o=>o.nivel===n))||'ok';
+function draw(foco){
+  for(const k of['ini','per','res'])$(k).hidden=s.v!==k;
+  if(s.v==='per'){const p=P[s.i],m=s.r[p.id]||[];
+    $('pb').style.width=(s.i+1)/P.length*100+'%';$('pn').textContent=`Pergunta ${s.i+1} de ${P.length}`;
+    $('pt').textContent=p.titulo;$('pa').textContent=p.ajuda||'';$('pi').src='img/'+p.img+'.webp';
+    $('ops').className=p.varias?'v':'';
+    $('ops').innerHTML=p.opcoes.map((o,k)=>`<button type="button" data-k="${k}" aria-pressed="${m.includes(k)}">${e(o.t)}</button>`).join('');
+    $('co').disabled=!m.length;$('co').textContent=s.i===P.length-1?'Ver resultado':'Continuar'}
+  if(s.v==='res'){const a=ach(),n=niv(a),R=Q.resultados[n],ord=['pare','cuidado','semindicacao','info'];
+    $('hd').className='hd '+n;$('rt').textContent=R.titulo;$('rx').textContent=R.texto;
+    a.sort((x,y)=>ord.indexOf(x.nivel)-ord.indexOf(y.nivel));$('pts').hidden=!a.length;
+    $('rl').innerHTML=a.map(o=>`<li><b>${e(o.aviso)}</b>${e(o.porque)}</li>`).join('');
+    $('rq').innerHTML=Q.levar.map(t=>`<li>${e(t)}</li>`).join('');
+    const c=Q.contato,z=String(c.whatsapp||'').replace(/\D/g,'');$('ct').textContent=z?c.textoWhatsapp:c.texto;$('cl').textContent=z?c.botaoWhatsapp:c.botao;$('cl').href=z?`https://wa.me/${z}?text=${encodeURIComponent(c.mensagem)}`:c.link;$('ms').textContent=''}
+  if(foco){scrollTo(0,0);({ini:$('ini').querySelector('h1'),per:$('pt'),res:$('rt')})[s.v].focus({preventScroll:true})}
+}
+$('go').onclick=()=>{s.v='per';s.i=0;draw(1)};
+$('ops').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const p=P[s.i],k=+b.dataset.k;let m=s.r[p.id]||[];
+  if(!p.varias)m=[k];else if(p.opcoes[k].nenhuma)m=m.includes(k)?[]:[k];else{m=m.filter(x=>!p.opcoes[x].nenhuma);m=m.includes(k)?m.filter(x=>x!==k):[...m,k]}
+  s.r[p.id]=m;draw();$('ops').children[k].focus({preventScroll:true})};
+$('co').onclick=()=>{if(s.i<P.length-1)s.i++;else s.v='res';draw(1)};
+$('vo').onclick=()=>{if(s.i)s.i--;else s.v='ini';draw(1)};
+$('re').onclick=()=>{s={v:'ini',i:0,r:{}};draw(1)};
+$('cp').onclick=async()=>{const a=ach(),t=[Q.resultados[niv(a)].titulo,'',...a.map(o=>`- ${o.aviso}: ${o.porque}`),'','Perguntas para a consulta:',...Q.levar.map(x=>'- '+x),'','Conteúdo educativo, não substitui consulta.'].join('\n');
+  try{await navigator.clipboard.writeText(t);$('ms').textContent='Resumo copiado. Cole no WhatsApp ou nas notas para levar à consulta.'}catch{$('ms').textContent='Não consegui copiar aqui. Tire um print da tela.'}};
+const h=window.claude&&window.claude.hot,go=d=>{if(d&&d.r&&['ini','per','res'].includes(d.v))s=d;draw()};
+if(h&&h.snapshot)h.snapshot(()=>s);
+if(h&&h.ready)h.ready(go);else go(h&&h.data);
+}
+</script>
+</body>
+</html>
