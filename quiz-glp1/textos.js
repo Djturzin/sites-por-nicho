@@ -4,7 +4,7 @@
 window.QUIZ = {
   contato: {
     /* Número com 55 e DDD, só dígitos. Exemplo: "5521999999999". Vazio = usa o link abaixo. */
-    whatsapp: "",
+    whatsapp: "5521971082526",
     mensagem: "Oi! Fiz o quiz da caneta e fiquei com uma dúvida.",
     botaoWhatsapp: "Chamar no WhatsApp",
     textoWhatsapp: "Mande sua pergunta direto no WhatsApp. Ela também pode ser respondida na live de quinta, 17/12, às 19h.",
